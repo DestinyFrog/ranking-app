@@ -1,0 +1,180 @@
+<script lang="ts">
+	// Modal única de adicionar/editar um Topic da Source (une old/AddTopic.svelte e
+	// old/TopicEditor.svelte, que duplicavam a mesma lógica de zoom/enquadramento — seção 8 das
+	// notas pede para extrair isso num componente único).
+	import ImageEditor from './ImageEditor.svelte'
+	import { imageFromClipboard, isExternalUrl, isPlaceholder } from '#lib/domain/image'
+	import type { Topic } from '#lib/domain/types'
+
+	let {
+		topic,
+		onSave,
+		onDelete,
+		onClose
+	}: {
+		topic: Topic | null
+		onSave: (input: { name: string; img: string; zoom?: number; ox?: number; oy?: number; tags?: string[] }) => void
+		onDelete?: () => void
+		onClose: () => void
+	} = $props()
+
+	let name = $state(topic?.name ?? '')
+	let img = $state(topic && !isPlaceholder(topic.img) ? topic.img : '')
+	let zoom = $state(topic?.zoom ?? 1)
+	let ox = $state(topic?.ox ?? 50)
+	let oy = $state(topic?.oy ?? 0)
+	let tags = $state((topic?.tags ?? []).join(', '))
+	let nameInput: HTMLInputElement | undefined = $state()
+
+	const parseTags = (s: string) =>
+		s
+			.split(',')
+			.map((t) => t.trim())
+			.filter(Boolean)
+
+	async function onimgpaste(ev: ClipboardEvent) {
+		const v = await imageFromClipboard(ev)
+		if (!v) return
+		ev.preventDefault()
+		img = v
+	}
+
+	// colar várias linhas no nome cria um tópico por linha (só faz sentido ao adicionar)
+	function onnamepaste(ev: ClipboardEvent) {
+		if (topic) return
+		const text = ev.clipboardData?.getData('text') ?? ''
+		if (!/\r?\n/.test(text)) return
+		ev.preventDefault()
+		const lines = text.split(/\r?\n/).filter((l) => l.trim())
+		for (const line of lines) onSave({ name: line, img: '' })
+		onClose()
+	}
+
+	function submit(ev: SubmitEvent) {
+		ev.preventDefault()
+		if (!name.trim()) return nameInput?.focus()
+		onSave({ name, img, zoom, ox, oy, tags: parseTags(tags) })
+		onClose()
+	}
+
+	function remove() {
+		if (!topic || !confirm(`Excluir "${topic.name}"?`)) return
+		onDelete?.()
+		onClose()
+	}
+
+	async function copyLink() {
+		try {
+			await navigator.clipboard.writeText(img)
+			alert('Link copiado!')
+		} catch {
+			prompt('Copie o link:', img)
+		}
+	}
+</script>
+
+<svelte:window onkeydown={(e) => e.key === 'Escape' && onClose()} />
+
+<!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
+<div class="backdrop" onpointerdown={(e) => e.stopPropagation()} onclick={(e) => e.target === e.currentTarget && onClose()}>
+	<form class="card" onsubmit={submit}>
+		<h2>{topic ? 'Editar tópico' : 'Novo tópico'}</h2>
+		{#if img}
+			<ImageEditor {img} bind:zoom bind:ox bind:oy />
+		{/if}
+		<label>Nome <input bind:this={nameInput} bind:value={name} onpaste={onnamepaste} placeholder={topic ? '' : 'Várias linhas coladas criam vários tópicos'} /></label>
+		<label
+			>Imagem
+			<span class="img">
+				<input bind:value={img} onpaste={onimgpaste} placeholder="Cole uma imagem ou link" />
+				{#if img}<button type="button" onclick={() => (img = '')} aria-label="Remover imagem">×</button>{/if}
+			</span>
+		</label>
+		{#if img && isExternalUrl(img)}
+			<button type="button" onclick={copyLink}>Copiar link da imagem</button>
+		{/if}
+		<label>Tags de busca (separadas por vírgula) <input bind:value={tags} placeholder="ex: protagonista, arco 2" /></label>
+		<div class="actions">
+			{#if topic}<button type="button" class="danger" onclick={remove}>Excluir</button>{/if}
+			<span></span>
+			<button type="button" onclick={onClose}>Cancelar</button>
+			<button type="submit" class="primary">{topic ? 'Salvar' : 'Adicionar'}</button>
+		</div>
+	</form>
+</div>
+
+<style>
+	.backdrop {
+		position: fixed;
+		inset: 0;
+		z-index: 100000;
+		display: grid;
+		place-items: center;
+		background: rgb(0 0 0 / 0.55);
+	}
+	.card {
+		display: flex;
+		flex-direction: column;
+		gap: 10px;
+		box-sizing: border-box;
+		width: min(320px, 90vw);
+		max-height: 90vh;
+		overflow-y: auto;
+		padding: 16px;
+		background: var(--color-surface);
+		color: var(--color-text);
+		border: var(--border-width) solid var(--color-accent);
+		border-radius: var(--radius);
+	}
+	h2 {
+		font-size: 16px;
+		margin: 0;
+	}
+	label {
+		display: flex;
+		flex-direction: column;
+		gap: 4px;
+		font-size: 12px;
+	}
+	.img {
+		display: flex;
+		gap: 2px;
+	}
+	input {
+		width: 100%;
+		min-width: 0;
+		box-sizing: border-box;
+		padding: 6px;
+		background: var(--color-surface-dark);
+		color: var(--color-text);
+		border: var(--border-width) solid var(--color-accent);
+		border-radius: var(--radius);
+	}
+	.actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 6px;
+		align-items: center;
+	}
+	.actions span {
+		flex: 1;
+	}
+	button {
+		padding: 6px 10px;
+		cursor: pointer;
+		color: var(--color-text);
+		background: var(--color-surface-dark);
+		border: var(--border-width) solid var(--color-accent);
+		border-radius: var(--radius);
+	}
+	.img button {
+		padding: 0 8px;
+	}
+	.primary {
+		background: var(--color-accent) !important;
+	}
+	.danger {
+		border-color: #c0392b;
+		color: #ff8a7a;
+	}
+</style>
