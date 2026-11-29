@@ -58,7 +58,9 @@
 		const el = (ev.currentTarget as HTMLElement).closest('.sidebar') as HTMLElement
 		const rect = el.getBoundingClientRect()
 		const w = sidebar.side === 'left' ? ev.clientX - rect.left : rect.right - ev.clientX
-		sidebar.width = Math.min(420, Math.max(160, w))
+		// nunca deixa menos de ~140px pro módulo (onde os tópicos são soltos), mesmo numa tela estreita
+		const maxForViewport = window.innerWidth - 140
+		sidebar.width = Math.min(390, maxForViewport, Math.max(130, w))
 	}
 	function endResize() {
 		if (!resizing) return
@@ -153,6 +155,14 @@
 	}
 	.sidebar.right {
 		order: 2;
+	}
+	@media (max-width: 760px) {
+		/* a largura/lado é uma preferência salva do desktop; numa tela de celular ela não pode
+		   comer a área do módulo (onde o tópico é solto) — por isso um teto à parte aqui, além do
+		   clamp já aplicado ao redimensionar (ui-prefs.svelte.ts / onResizeMove) */
+		.sidebar {
+			max-width: min(60vw, 210px);
+		}
 	}
 	.toolbar {
 		display: flex;

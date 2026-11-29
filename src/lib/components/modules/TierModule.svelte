@@ -180,4 +180,14 @@
 		color: var(--color-text);
 		cursor: pointer;
 	}
+	@media (max-width: 760px) {
+		/* numa tela estreita, 110px fixos pro rótulo da linha deixavam pouquíssimo espaço pra
+		   soltar um tópico ao lado da barra — já apertada — de tópicos */
+		.label {
+			width: 64px;
+		}
+		.label > input {
+			font-size: 14px;
+		}
+	}
 </style>

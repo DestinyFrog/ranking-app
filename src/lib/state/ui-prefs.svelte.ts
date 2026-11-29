@@ -9,13 +9,17 @@ interface SidebarPrefs {
 }
 
 function load(): SidebarPrefs {
+	// no celular a barra ocupava largura demais e sobrava pouco espaço pra soltar um tópico no
+	// módulo — sem preferência salva ainda, começa fechada numa tela estreita (mesmo padrão do
+	// protótipo antigo: no mobile as gavetas começam fechadas).
+	const defaults: SidebarPrefs = { width: 190, side: 'left', collapsed: window.innerWidth < 760 }
 	try {
 		const raw = localStorage.getItem(KEY)
-		if (raw) return { width: 260, side: 'left', collapsed: false, ...JSON.parse(raw) }
+		if (raw) return { ...defaults, ...JSON.parse(raw) }
 	} catch {
 		/* ignora */
 	}
-	return { width: 260, side: 'left', collapsed: false }
+	return defaults
 }
 
 export const sidebar = $state<SidebarPrefs>(load())
