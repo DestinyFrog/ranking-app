@@ -126,12 +126,11 @@ export interface TopicInput {
 	tags?: string[]
 }
 
-/** Devolve o id efetivo da Source (pode ter mudado por fork-on-write) e o Topic criado. */
-export async function addTopic(sourceId: string, input: TopicInput): Promise<{ sourceId: string; topic: Topic }> {
-	const source = await ensureWritable(sourceId)
+/** Monta um Topic novo a partir do formulário (id novo, imagem ou placeholder). */
+export function buildTopic(input: TopicInput, id = newId('t-')): Topic {
 	const name = input.name.trim()
-	const topic: Topic = {
-		id: newId('t-'),
+	return {
+		id,
 		name,
 		img: imageOrPlaceholder(input.img, name),
 		...(input.zoom !== undefined && input.zoom !== 1 && { zoom: input.zoom }),
@@ -139,10 +138,30 @@ export async function addTopic(sourceId: string, input: TopicInput): Promise<{ s
 		...(input.oy !== undefined && input.oy !== 0 && { oy: input.oy }),
 		tags: input.tags ?? []
 	}
+}
+
+/** Devolve o id efetivo da Source (pode ter mudado por fork-on-write) e o Topic criado. */
+export async function addTopic(sourceId: string, input: TopicInput, id?: string): Promise<{ sourceId: string; topic: Topic }> {
+	const source = await ensureWritable(sourceId)
+	const topic = buildTopic(input, id)
 	source.topics.push(topic)
 	source.updatedAt = now()
 	await db.sources.put(source)
 	return { sourceId: source.id, topic }
+}
+
+/**
+ * Acrescenta um Topic a um Ranking já existente (aberto, possivelmente compartilhado). Sem entrada
+ * em `placements` ele aparece na barra lateral; list/pairwise precisam entrar na ordem/fila.
+ */
+export function addTopicToRanking(ranking: Ranking, topic: Topic): void {
+	if (ranking.topics.some((t) => t.id === topic.id)) return
+	ranking.topics.push(topic)
+	if (ranking.type === 'list') ranking.order.push(topic.id)
+	else if (ranking.type === 'pairwise') {
+		ranking.sortState.pending.push(topic.id)
+		ranking.result = null // reabre a comparação para encaixar o novo tópico
+	}
 }
 
 export async function updateTopic(

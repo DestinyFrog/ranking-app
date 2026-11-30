@@ -1,7 +1,8 @@
 <script lang="ts">
 	import { page } from '$app/state'
 	import { untrack } from 'svelte'
-	import { getRanking, getSource } from '#lib/domain/repo'
+	import { addTopic, addTopicToRanking, buildTopic, getRanking, getSource, type TopicInput } from '#lib/domain/repo'
+	import TopicModal from '#lib/components/TopicModal.svelte'
 	import { shareRanking, shareUrl } from '#lib/collab/share'
 	import { startSync } from '#lib/collab/sync.svelte'
 	import { exportRanking } from '#lib/domain/transfer'
@@ -24,6 +25,9 @@
 	/** quem recebeu o link pode não ter a biblioteca de origem; nesse caso o "voltar" vai para o início */
 	let hasSource = $state(true)
 	const backHref = $derived(hasSource ? `/source/${sourceId}` : '/')
+	/** só biblioteca local é gravável; templates nativos ficam intactos (o tópico entra só no ranking) */
+	let sourceLocal = $state(false)
+	let addingTopic = $state(false)
 	let sync = $state<ReturnType<typeof startSync> | null>(null)
 	let sharing = $state(false)
 
@@ -35,7 +39,9 @@
 			notFound = true
 			return
 		}
-		hasSource = !!(await getSource(r.sourceId))
+		const src = await getSource(r.sourceId)
+		hasSource = !!src
+		sourceLocal = src?.kind === 'local'
 		workspace = createWorkspace(r)
 	}
 
@@ -77,6 +83,15 @@
 		} finally {
 			sharing = false
 		}
+	}
+
+	/** Adiciona no ranking (sincroniza com quem compartilha) e, se houver, na biblioteca local de origem. */
+	async function saveTopic(input: TopicInput) {
+		if (!workspace) return
+		const ranking = workspace.state.ranking
+		const topic = buildTopic(input)
+		addTopicToRanking(ranking, topic)
+		if (sourceLocal) await addTopic(ranking.sourceId, input, topic.id).catch(() => {})
 	}
 
 	const STATUS_LABEL = {
@@ -122,6 +137,7 @@
 						{sharing ? 'Compartilhando…' : 'Compartilhar'}
 					</button>
 				{/if}
+				<button onclick={() => (addingTopic = true)} title="Adicionar um tópico a este ranking{ranking.share ? ' (todos que têm o link verão)' : ''}">+ Tópico</button>
 				<button onclick={() => exportRanking(ranking)} title="Baixar este ranking em JSON">Exportar ranking</button>
 			</header>
 			<div class="body" data-frame="main" use:workspace.frame>
@@ -139,6 +155,9 @@
 			</div>
 		</main>
 	</div>
+	{#if addingTopic}
+		<TopicModal topic={null} onSave={saveTopic} onClose={() => (addingTopic = false)} />
+	{/if}
 {/if}
 
 <style>

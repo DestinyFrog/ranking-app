@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { untrack } from 'svelte'
 	// Comparação par-a-par com ordenação por inserção binária adaptativa (ver domain/pairwise.ts e
 	// planning-notes.md seção 8): o app só pergunta os pares que realmente decidem a posição
 	// relativa, e sabe sozinho quando parar — sem placar coletivo, é um ranking pessoal (seção 1.1).
@@ -29,6 +30,13 @@
 	// inicializa uma vez (fora de $effect: nextComparison muta sortState, não pode rodar
 	// reativamente sobre o próprio estado que lê, senão vira loop)
 	advance()
+	// tópico novo adicionado depois (inclusive por outra pessoa): retoma a comparação se estava parada
+	$effect(() => {
+		void ranking.topics.length
+		untrack(() => {
+			if (!currentPair && !ranking.result) advance()
+		})
+	})
 
 	function choose(winner: Winner) {
 		if (!currentPair) return
