@@ -6,6 +6,7 @@
 	// letra de old/src/lib/Topic.svelte, mas parametrizado (sem depender de um store global) para
 	// poder ser reusado pelos módulos Tier, Quadrant e Free.
 	import { isPlaceholder, imgStyle } from '#lib/domain/image'
+	import { lastEditors } from '#lib/collab/sync.svelte'
 	import type { Placement, Topic, TopicDisplay } from '#lib/domain/types'
 
 	let {
@@ -55,6 +56,8 @@
 			onKeyMove('remove')
 		}
 	}
+
+	const editor = $derived(lastEditors.map[topic.id])
 
 	let element: HTMLLIElement
 	let dragging = false
@@ -231,11 +234,13 @@
 	class:is-sphere={display === 'sphere'}
 	class:armed
 	class:floating={!!pos}
-	title={armed
+	class:edited={!!editor}
+	style:--editor-color={editor?.color}
+	title={(editor ? (editor.by === lastEditors.me ? 'Última alteração: você — ' : 'Última alteração: outra pessoa — ') : '') + (armed
 		? `${topic.name} — cole uma imagem ou link (Ctrl+V)`
 		: onKeyMove
 			? `${topic.name} — arraste, ou foque e use Enter/↑/↓/Delete`
-			: `${topic.name} — duplo clique/toque para editar`}
+			: `${topic.name} — duplo clique/toque para editar`)}
 	bind:this={element}
 	data-id={topic.id}
 	data-rank={placement?.place?.rank}
@@ -278,6 +283,9 @@
 		overflow: hidden;
 		cursor: pointer;
 		touch-action: pan-y; /* permite rolar a barra; o arrasto começa após segurar */
+	}
+	.topic.edited {
+		box-shadow: 0 0 0 3px var(--editor-color);
 	}
 	.topic.floating {
 		touch-action: none;

@@ -8,6 +8,45 @@ import type { Workspace } from '#lib/state/workspace.svelte'
 import { fromB64, toB64 } from './b64'
 import { fromMap, syncMap } from './ymap'
 
+/** Quem mexeu por último em cada tópico (topicId -> cor/id do autor). Reativo; vazio fora de um ranking compartilhado. */
+export type Editor = { by: string; color: string }
+export const lastEditors = $state<{ map: Record<string, Editor>; me: string }>({ map: {}, me: '' })
+
+/** Identidade anônima deste dispositivo: id + cor estáveis (localStorage). */
+function localIdentity(): Editor {
+	try {
+		const raw = localStorage.getItem('tier-editor')
+		if (raw) return JSON.parse(raw) as Editor
+	} catch {
+		/* sem storage: identidade só desta sessão */
+	}
+	const id: Editor = { by: Math.random().toString(36).slice(2, 10), color: `hsl(${Math.floor(Math.random() * 360)} 85% 60%)` }
+	try {
+		localStorage.setItem('tier-editor', JSON.stringify(id))
+	} catch {
+		/* ignora */
+	}
+	return id
+}
+
+type Plain = Record<string, unknown>
+const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b)
+
+/** Ids de tópicos que diferem entre o documento atual e o novo estado local. */
+function changedTopics(cur: Plain, next: Plain): string[] {
+	const out = new Set<string>()
+	const diffById = (a: Plain = {}, b: Plain = {}) => {
+		for (const id of new Set([...Object.keys(a), ...Object.keys(b)])) if (!same(a[id], b[id])) out.add(id)
+	}
+	diffById(cur.placements as Plain, next.placements as Plain)
+	const byId = (l: unknown) => Object.fromEntries(((l as { id: string }[]) ?? []).map((t) => [t.id, t]))
+	diffById(byId(cur.topics), byId(next.topics))
+	const co = (cur.order as string[]) ?? []
+	const no = (next.order as string[]) ?? []
+	no.forEach((id, i) => co[i] !== id && out.add(id))
+	return [...out]
+}
+
 export type SyncStatus = 'connecting' | 'synced' | 'offline' | 'gone'
 
 const POLL_MS = 2000
@@ -33,6 +72,13 @@ export async function fetchRoom(room: string, after: number) {
 export function startSync(ws: Workspace, room: string) {
 	const doc = new Y.Doc()
 	const root = doc.getMap<unknown>('ranking')
+	const last = doc.getMap<Editor>('last')
+	const me = localIdentity()
+	lastEditors.me = me.by
+	const readLast = () => {
+		lastEditors.map = Object.fromEntries(last.entries())
+	}
+	last.observe(readLast)
 	const info = $state({ status: 'connecting' as SyncStatus })
 	let cursor = -1
 	let pending: Uint8Array[] = []
@@ -146,7 +192,12 @@ export function startSync(ws: Workspace, room: string) {
 		$effect(() => {
 			const snap = $state.snapshot(ws.state.ranking) as Ranking
 			if (cursor < 0 && root.size === 0) return // ainda não baixou a sala: não sobrescrever com estado local
-			doc.transact(() => syncMap(root, toDocShape(structuredClone(snap)) as never), 'local')
+			const next = toDocShape(structuredClone(snap)) as unknown as Plain
+			const changed = changedTopics(fromMap(root), next)
+			doc.transact(() => {
+				syncMap(root, next as never)
+				for (const id of changed) last.set(id, me)
+			}, 'local')
 		})
 	})
 
@@ -164,6 +215,7 @@ export function startSync(ws: Workspace, room: string) {
 		destroy() {
 			dead = true
 			stopLocal?.()
+			lastEditors.map = {}
 			clearTimeout(pollTimer)
 			clearTimeout(pushTimer)
 			clearTimeout(saveTimer)
