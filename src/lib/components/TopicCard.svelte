@@ -6,6 +6,7 @@
 	// letra de old/src/lib/Topic.svelte, mas parametrizado (sem depender de um store global) para
 	// poder ser reusado pelos módulos Tier, Quadrant e Free.
 	import { isPlaceholder, imgStyle } from '#lib/domain/image'
+	import { contest } from '#lib/collab/contest.svelte'
 	import { lastEditors } from '#lib/collab/sync.svelte'
 	import type { Placement, Topic, TopicDisplay } from '#lib/domain/types'
 
@@ -58,6 +59,7 @@
 	}
 
 	const editor = $derived(lastEditors.map[topic.id])
+	const contested = $derived(!!contest.duels[topic.id])
 
 	let element: HTMLLIElement
 	let dragging = false
@@ -206,6 +208,8 @@
 			clearInline()
 			if (fr?.width && fr.height) onPlace({ pos: { fx: (x - fr.left) / fr.width, fy: (y - fr.top) / fr.height, z: nextZ() } })
 		}
+		// se a posição não mudou (ex.: virou disputa) o Svelte não reaplica o estilo que clearInline apagou
+		element.setAttribute('style', style)
 	}
 
 	function onpointerup(ev: PointerEvent) {
@@ -235,6 +239,7 @@
 	class:armed
 	class:floating={!!pos}
 	class:edited={!!editor}
+	class:contested
 	style:--editor-color={editor?.color}
 	title={(editor ? (editor.by === lastEditors.me ? 'Última alteração: você — ' : 'Última alteração: outra pessoa — ') : '') + (armed
 		? `${topic.name} — cole uma imagem ou link (Ctrl+V)`
@@ -286,6 +291,11 @@
 	}
 	.topic.edited {
 		box-shadow: 0 0 0 3px var(--editor-color);
+	}
+	.topic.contested {
+		outline: 3px dashed var(--color-text);
+		outline-offset: 2px;
+		animation: armed 1s ease-in-out infinite alternate;
 	}
 	.topic.floating {
 		touch-action: none;

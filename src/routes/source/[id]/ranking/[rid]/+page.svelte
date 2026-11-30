@@ -2,6 +2,7 @@
 	import { page } from '$app/state'
 	import { untrack } from 'svelte'
 	import { addTopic, addTopicToRanking, buildTopic, removeTopicFromRanking, getRanking, getSource, type TopicInput } from '#lib/domain/repo'
+	import ContestUI from '#lib/components/ContestUI.svelte'
 	import TopicModal from '#lib/components/TopicModal.svelte'
 	import { shareRanking, shareUrl } from '#lib/collab/share'
 	import { lastEditors, startSync } from '#lib/collab/sync.svelte'
@@ -185,6 +186,7 @@
 	{#if addingTopic}
 		<TopicModal topic={null} onSave={saveTopic} onClose={() => (addingTopic = false)} />
 	{/if}
+	<ContestUI {workspace} />
 	{#if editingTopic}
 		{#key editingTopic.id}
 			<TopicModal topic={editingTopic} onSave={editTopic} onDelete={deleteTopic} onClose={() => (topicEdit.id = null)} />

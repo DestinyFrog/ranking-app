@@ -5,12 +5,18 @@ import * as Y from 'yjs'
 import { db } from '#lib/domain/db'
 import type { Ranking } from '#lib/domain/types'
 import type { Workspace } from '#lib/state/workspace.svelte'
+import { createContest } from './contest.svelte'
 import { fromB64, toB64 } from './b64'
 import { fromMap, syncMap } from './ymap'
 
 /** Quem mexeu por último em cada tópico (topicId -> cor/id do autor). Reativo; vazio fora de um ranking compartilhado. */
 export type Editor = { by: string; color: string }
-export const lastEditors = $state<{ map: Record<string, Editor>; me: string; color: string }>({ map: {}, me: '', color: '' })
+export const lastEditors = $state<{ map: Record<string, Editor>; me: string; color: string; colors: Record<string, string> }>({
+	map: {},
+	me: '',
+	color: '',
+	colors: {}
+})
 
 /** Identidade anônima deste dispositivo: id + cor estáveis (localStorage). */
 function localIdentity(): Editor {
@@ -112,6 +118,7 @@ export function startSync(ws: Workspace, room: string) {
 	lastEditors.me = me.by
 	const readLast = () => {
 		lastEditors.color = users.get(me.by) ?? ''
+		lastEditors.colors = Object.fromEntries(users.entries())
 		lastEditors.map = Object.fromEntries([...last.entries()].map(([id, e]) => [id, { by: e.by, color: users.get(e.by) ?? e.color }]))
 	}
 	last.observe(readLast)
@@ -138,6 +145,7 @@ export function startSync(ws: Workspace, room: string) {
 	let polling = false
 	let stopLocal: (() => void) | undefined
 
+	const contest = createContest(doc, ws, me, (id) => lastEditors.map[id])
 	const share = () => ws.state.ranking.share
 	const isGone = () => (info.status as SyncStatus) === 'gone'
 
@@ -188,6 +196,7 @@ export function startSync(ws: Workspace, room: string) {
 		for (const u of r.updates) Y.applyUpdate(doc, fromB64(u), 'remote')
 		cursor = Math.max(cursor, r.seq)
 		ensureColor()
+		contest.markReady()
 		applyRemoteToState()
 		return true
 	}
@@ -272,6 +281,7 @@ export function startSync(ws: Workspace, room: string) {
 			dead = true
 			stopLocal?.()
 			lastEditors.map = {}
+			contest.destroy()
 			clearTimeout(pollTimer)
 			clearTimeout(pushTimer)
 			clearTimeout(saveTimer)

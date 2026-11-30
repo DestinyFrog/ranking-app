@@ -1,6 +1,7 @@
 <script lang="ts">
 	import TopicCard from '../TopicCard.svelte'
 	import { topicEdit } from '#lib/state/ui-prefs.svelte'
+	import { requestPlace } from '#lib/collab/contest.svelte'
 	import { newId } from '#lib/domain/id'
 	import type { TierRanking } from '#lib/domain/types'
 	import type { Workspace } from '#lib/state/workspace.svelte'
@@ -41,7 +42,7 @@
 		const current = ranking.placements[topicId]?.place
 		if (!current) return
 		if (action === 'remove') {
-			delete ranking.placements[topicId]
+			requestPlace(ranking, topicId, {})
 			return
 		}
 		if (action === 'enter') return
@@ -51,7 +52,7 @@
 		const targetRow = ranking.rows[targetIdx]
 		const ranksInTarget = topicsIn(targetRow.id).map((t) => ranking.placements[t.id].place!.rank)
 		const maxRank = ranksInTarget.length ? Math.max(...ranksInTarget) : 0
-		ranking.placements[topicId] = { place: { row: targetRow.id, rank: maxRank + 2 } }
+		requestPlace(ranking, topicId, { place: { row: targetRow.id, rank: maxRank + 2 } })
 	}
 </script>
 
@@ -73,10 +74,7 @@
 						topic={t}
 						display={ranking.display}
 						placement={ranking.placements[t.id]}
-						onPlace={(p) => {
-							if (p.pos || p.place) ranking.placements[t.id] = p
-							else delete ranking.placements[t.id]
-						}}
+						onPlace={(p) => requestPlace(ranking, t.id, p)}
 						onArm={() => {}}
 						onEdit={() => (topicEdit.id = t.id)}
 						frameEl={workspace.frameEl}

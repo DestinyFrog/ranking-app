@@ -10,6 +10,7 @@
 	import TopicCard from './TopicCard.svelte'
 	import { topicEdit } from '#lib/state/ui-prefs.svelte'
 	import { sidebar, persistSidebar } from '#lib/state/ui-prefs.svelte'
+	import { requestPlace } from '#lib/collab/contest.svelte'
 	import { topicMatches } from '#lib/domain/search'
 	import type { Workspace } from '#lib/state/workspace.svelte'
 	import type { FreeRanking, Placement, QuadrantRanking, Ranking, TierRanking } from '#lib/domain/types'
@@ -31,8 +32,7 @@
 
 	function onPlace(topicId: string, p: Placement) {
 		if (!hasPlacements(ranking)) return
-		if (p.pos || p.place) ranking.placements[topicId] = p
-		else delete ranking.placements[topicId]
+		requestPlace(ranking, topicId, p)
 	}
 	const nextZ = () => ++workspace.state.z
 
@@ -45,7 +45,7 @@
 			.filter((t) => ranking.placements[t.id]?.place?.row === row.id)
 			.map((t) => ranking.placements[t.id].place!.rank)
 		const maxRank = ranksInRow.length ? Math.max(...ranksInRow) : 0
-		ranking.placements[topicId] = { place: { row: row.id, rank: maxRank + 2 } }
+		requestPlace(ranking, topicId, { place: { row: row.id, rank: maxRank + 2 } })
 	}
 
 	// redimensionar: arrastar a borda ajusta sidebar.width
