@@ -1,7 +1,8 @@
 <script lang="ts">
 	import TopicCard from '../TopicCard.svelte'
 	import { topicEdit } from '#lib/state/ui-prefs.svelte'
-	import { requestPlace } from '#lib/collab/contest.svelte'
+	import { peers } from '#lib/collab/sync.svelte'
+	import { imgStyle } from '#lib/domain/image'
 	import { newId } from '#lib/domain/id'
 	import type { TierRanking } from '#lib/domain/types'
 	import type { Workspace } from '#lib/state/workspace.svelte'
@@ -13,6 +14,24 @@
 		ranking.topics
 			.filter((t) => ranking.placements[t.id]?.place?.row === rowId)
 			.sort((a, b) => ranking.placements[a.id]!.place!.rank - ranking.placements[b.id]!.place!.rank)
+
+	const others = $derived(Object.entries(peers.placements))
+
+	/** Posições dos outros nesta linha: só aparecem (como fantasma) quando eu não pus o tópico nela. */
+	const ghostsIn = (rowId: string) =>
+		others
+			.flatMap(([by, pl]) =>
+				ranking.topics
+					.filter((t) => pl[t.id]?.place?.row === rowId && ranking.placements[t.id]?.place?.row !== rowId)
+					.map((t) => ({ t, by, rank: pl[t.id].place!.rank }))
+			)
+			.sort((a, b) => a.rank - b.rank)
+
+	/** Todos os outros participantes colocaram o tópico na mesma linha que eu. */
+	const agreed = (topicId: string) => {
+		const row = ranking.placements[topicId]?.place?.row
+		return !!row && others.length > 0 && others.every(([, pl]) => pl[topicId]?.place?.row === row)
+	}
 
 	/** tópicos de uma linha que deixa de existir voltam para a barra */
 	function release(rowId: string) {
@@ -42,7 +61,7 @@
 		const current = ranking.placements[topicId]?.place
 		if (!current) return
 		if (action === 'remove') {
-			requestPlace(ranking, topicId, {})
+			delete ranking.placements[topicId]
 			return
 		}
 		if (action === 'enter') return
@@ -52,7 +71,7 @@
 		const targetRow = ranking.rows[targetIdx]
 		const ranksInTarget = topicsIn(targetRow.id).map((t) => ranking.placements[t.id].place!.rank)
 		const maxRank = ranksInTarget.length ? Math.max(...ranksInTarget) : 0
-		requestPlace(ranking, topicId, { place: { row: targetRow.id, rank: maxRank + 2 } })
+		ranking.placements[topicId] = { place: { row: targetRow.id, rank: maxRank + 2 } }
 	}
 </script>
 
@@ -74,14 +93,28 @@
 						topic={t}
 						display={ranking.display}
 						placement={ranking.placements[t.id]}
-						onPlace={(p) => requestPlace(ranking, t.id, p)}
+						onPlace={(p) => {
+							if (p.pos || p.place) ranking.placements[t.id] = p
+							else delete ranking.placements[t.id]
+						}}
 						onArm={() => {}}
 						onEdit={() => (topicEdit.id = t.id)}
 						frameEl={workspace.frameEl}
 						framesTick={workspace.state.frames}
 						{nextZ}
 						onKeyMove={(action) => onKeyMove(t.id, action)}
+						agreed={agreed(t.id)}
 					/>
+				{/each}
+				{#each ghostsIn(row.id) as g (g.by + g.t.id)}
+					<li class="ghost" style:--peer={peers.colors[g.by] ?? 'currentColor'} title="{g.t.name} — posição de outra pessoa">
+						{#if ranking.display !== 'image' && ranking.display !== 'sphere'}<header>{g.t.name}</header>{/if}
+						{#if ranking.display !== 'name'}
+							<div class="frame" class:round={ranking.display === 'sphere'}>
+								<img src={g.t.img} alt="" draggable="false" style={imgStyle(g.t)} />
+							</div>
+						{/if}
+					</li>
 				{/each}
 			</ul>
 		</div>
@@ -170,6 +203,36 @@
 	}
 	.area :global(.topic) {
 		margin-bottom: 0;
+	}
+	.ghost {
+		width: var(--cell-size);
+		border: var(--border-width) solid var(--peer);
+		border-radius: var(--radius);
+		overflow: hidden;
+		opacity: 0.4;
+		pointer-events: none; /* imutável: só quem colocou mexe */
+		user-select: none;
+	}
+	.ghost header {
+		padding: 4px 0;
+		background-color: var(--color-surface-dark);
+		color: var(--color-text);
+		text-align: center;
+		font-size: 13px;
+	}
+	.ghost .frame {
+		aspect-ratio: 3 / 4;
+		background-color: var(--color-topic-bg);
+	}
+	.ghost .frame.round {
+		aspect-ratio: 1 / 1;
+		border-radius: 50%;
+	}
+	.ghost img {
+		display: block;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
 	}
 	.add {
 		flex-shrink: 0;

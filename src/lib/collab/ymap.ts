@@ -29,7 +29,7 @@ function setAtomic(y: Y.Map<unknown>, k: string, v: unknown) {
 	if (!deepEqual(y.get(k), v)) y.set(k, structuredClone(v))
 }
 
-function childMap(y: Y.Map<unknown>, k: string): Y.Map<unknown> {
+export function childMap(y: Y.Map<unknown>, k: string): Y.Map<unknown> {
 	const c = y.get(k)
 	if (c instanceof Y.Map) return c
 	const m = new Y.Map<unknown>()

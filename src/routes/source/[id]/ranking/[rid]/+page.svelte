@@ -2,10 +2,9 @@
 	import { page } from '$app/state'
 	import { untrack } from 'svelte'
 	import { addTopic, addTopicToRanking, buildTopic, removeTopicFromRanking, getRanking, getSource, type TopicInput } from '#lib/domain/repo'
-	import ContestUI from '#lib/components/ContestUI.svelte'
 	import TopicModal from '#lib/components/TopicModal.svelte'
 	import { shareRanking, shareUrl } from '#lib/collab/share'
-	import { lastEditors, startSync } from '#lib/collab/sync.svelte'
+	import { peers, startSync } from '#lib/collab/sync.svelte'
 	import { exportRanking } from '#lib/domain/transfer'
 	import { createWorkspace, setupAutosave, type Workspace } from '#lib/state/workspace.svelte'
 	import { sidebar, topicEdit } from '#lib/state/ui-prefs.svelte'
@@ -149,13 +148,13 @@
 					<span class="sync" data-status={sync?.info.status ?? 'connecting'} title="Ranking compartilhado: as alterações aparecem para todos que têm o link">
 						{STATUS_LABEL[sync?.info.status ?? 'connecting']}
 					</span>
-					{#if lastEditors.color}
+					{#if peers.color}
 						<input
 							type="color"
 							class="mycolor"
-							value={lastEditors.color}
+							value={peers.color}
 							oninput={(e) => sync?.setColor(e.currentTarget.value)}
-							title="Sua cor neste ranking: contorna os tópicos que você alterou por último"
+							title="Sua cor neste ranking: identifica você para os outros participantes"
 							aria-label="Sua cor neste ranking"
 						/>
 					{/if}
@@ -186,7 +185,6 @@
 	{#if addingTopic}
 		<TopicModal topic={null} onSave={saveTopic} onClose={() => (addingTopic = false)} />
 	{/if}
-	<ContestUI {workspace} />
 	{#if editingTopic}
 		{#key editingTopic.id}
 			<TopicModal topic={editingTopic} onSave={editTopic} onDelete={deleteTopic} onClose={() => (topicEdit.id = null)} />

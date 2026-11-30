@@ -6,8 +6,6 @@
 	// letra de old/src/lib/Topic.svelte, mas parametrizado (sem depender de um store global) para
 	// poder ser reusado pelos módulos Tier, Quadrant e Free.
 	import { isPlaceholder, imgStyle } from '#lib/domain/image'
-	import { contest } from '#lib/collab/contest.svelte'
-	import { lastEditors } from '#lib/collab/sync.svelte'
 	import type { Placement, Topic, TopicDisplay } from '#lib/domain/types'
 
 	let {
@@ -21,7 +19,8 @@
 		frameEl,
 		framesTick,
 		nextZ,
-		onKeyMove
+		onKeyMove,
+		agreed = false
 	}: {
 		topic: Topic
 		display: TopicDisplay
@@ -39,6 +38,8 @@
 		 * sem arrastar). Só passado pelo TierModule, onde "linha" é um conceito significativo.
 		 */
 		onKeyMove?: (action: 'enter' | 'up' | 'down' | 'remove') => void
+		/** ranking compartilhado: todos os participantes colocaram este tópico na mesma linha */
+		agreed?: boolean
 	} = $props()
 
 	function onkeydown(ev: KeyboardEvent) {
@@ -58,8 +59,6 @@
 		}
 	}
 
-	const editor = $derived(lastEditors.map[topic.id])
-	const contested = $derived(!!contest.duels[topic.id])
 
 	let element: HTMLLIElement
 	let dragging = false
@@ -208,8 +207,6 @@
 			clearInline()
 			if (fr?.width && fr.height) onPlace({ pos: { fx: (x - fr.left) / fr.width, fy: (y - fr.top) / fr.height, z: nextZ() } })
 		}
-		// se a posição não mudou (ex.: virou disputa) o Svelte não reaplica o estilo que clearInline apagou
-		element.setAttribute('style', style)
 	}
 
 	function onpointerup(ev: PointerEvent) {
@@ -238,10 +235,7 @@
 	class:is-sphere={display === 'sphere'}
 	class:armed
 	class:floating={!!pos}
-	class:edited={!!editor}
-	class:contested
-	style:--editor-color={editor?.color}
-	title={(editor ? (editor.by === lastEditors.me ? 'Última alteração: você — ' : 'Última alteração: outra pessoa — ') : '') + (armed
+	title={(agreed ? 'Todos concordam com esta linha — ' : '') + (armed
 		? `${topic.name} — cole uma imagem ou link (Ctrl+V)`
 		: onKeyMove
 			? `${topic.name} — arraste, ou foque e use Enter/↑/↓/Delete`
@@ -275,6 +269,7 @@
 			<div class="frame"><img src={topic.img} alt={topic.name} draggable="false" style={imgStyle(topic)} /></div>
 		{/if}
 	{/if}
+	{#if agreed}<span class="agree" aria-hidden="true">🤝</span>{/if}
 </li>
 
 <style>
@@ -289,13 +284,17 @@
 		cursor: pointer;
 		touch-action: pan-y; /* permite rolar a barra; o arrasto começa após segurar */
 	}
-	.topic.edited {
-		box-shadow: 0 0 0 3px var(--editor-color);
+	.topic {
+		position: relative;
 	}
-	.topic.contested {
-		outline: 3px dashed var(--color-text);
-		outline-offset: 2px;
-		animation: armed 1s ease-in-out infinite alternate;
+	.agree {
+		position: absolute;
+		right: 2px;
+		bottom: 2px;
+		font-size: 16px;
+		line-height: 1;
+		pointer-events: none;
+		filter: drop-shadow(0 1px 2px rgb(0 0 0 / 0.7));
 	}
 	.topic.floating {
 		touch-action: none;

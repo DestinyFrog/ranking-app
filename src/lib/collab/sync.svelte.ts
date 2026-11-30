@@ -3,23 +3,27 @@
 // (o Turso não tem push). O Y.Doc fica guardado no Dexie (tabela `rooms`) para funcionar offline.
 import * as Y from 'yjs'
 import { db } from '#lib/domain/db'
-import type { Ranking } from '#lib/domain/types'
+import type { Placement, Ranking } from '#lib/domain/types'
 import type { Workspace } from '#lib/state/workspace.svelte'
-import { createContest } from './contest.svelte'
 import { fromB64, toB64 } from './b64'
-import { fromMap, syncMap } from './ymap'
+import { fromMap, syncMap, childMap } from './ymap'
 
-/** Quem mexeu por último em cada tópico (topicId -> cor/id do autor). Reativo; vazio fora de um ranking compartilhado. */
+/**
+ * Estado reativo do ranking compartilhado aberto. Cada pessoa tem o seu próprio ranking (as posições
+ * ficam em `pl[by]` no documento); aqui ficam as posições das OUTRAS pessoas e as cores de todos.
+ * Vazio fora de um ranking compartilhado.
+ */
 export type Editor = { by: string; color: string }
-export const lastEditors = $state<{ map: Record<string, Editor>; me: string; color: string; colors: Record<string, string> }>({
-	map: {},
+export type Placements = Record<string, Placement>
+export const peers = $state<{ me: string; color: string; colors: Record<string, string>; placements: Record<string, Placements> }>({
 	me: '',
 	color: '',
-	colors: {}
+	colors: {},
+	placements: {}
 })
 
 /** Identidade anônima deste dispositivo: id + cor estáveis (localStorage). */
-function localIdentity(): Editor {
+export function localIdentity(): Editor {
 	try {
 		const raw = localStorage.getItem('tier-editor')
 		if (raw) return JSON.parse(raw) as Editor
@@ -69,22 +73,6 @@ const hueOf = (c: string) => {
 }
 
 type Plain = Record<string, unknown>
-const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b)
-
-/** Ids de tópicos que diferem entre o documento atual e o novo estado local. */
-function changedTopics(cur: Plain, next: Plain): string[] {
-	const out = new Set<string>()
-	const diffById = (a: Plain = {}, b: Plain = {}) => {
-		for (const id of new Set([...Object.keys(a), ...Object.keys(b)])) if (!same(a[id], b[id])) out.add(id)
-	}
-	diffById(cur.placements as Plain, next.placements as Plain)
-	const byId = (l: unknown) => Object.fromEntries(((l as { id: string }[]) ?? []).map((t) => [t.id, t]))
-	diffById(byId(cur.topics), byId(next.topics))
-	const co = (cur.order as string[]) ?? []
-	const no = (next.order as string[]) ?? []
-	no.forEach((id, i) => co[i] !== id && out.add(id))
-	return [...out]
-}
 
 export type SyncStatus = 'connecting' | 'synced' | 'offline' | 'gone'
 
@@ -94,12 +82,25 @@ const PUSH_DEBOUNCE_MS = 300
 const MAX_BACKOFF_MS = 15000
 
 /** `share` é metadado local (qual sala este dispositivo usa), nunca vai para o documento. */
-export const toDocShape = ({ share: _s, ...rest }: Ranking) => rest
+export const toDocShape = ({ share: _s, ...rest }: Ranking) => {
+	const { placements: _p, ...doc } = rest as Ranking & { placements?: Placements }
+	return doc
+}
 
-export const docToRanking = (root: Y.Map<unknown>, share: Ranking['share']): Ranking => ({
-	...(fromMap(root) as unknown as Ranking),
-	share
-})
+const placementsIn = (r: Ranking): Placements | undefined => ('placements' in r ? r.placements : undefined)
+const hasPlacements = (r: Pick<Ranking, 'type'>) => r.type === 'tier' || r.type === 'quadrant' || r.type === 'free'
+
+/** O Ranking local: partes compartilhadas vêm do documento; `placements` é sempre o do próprio usuário. */
+export const docToRanking = (root: Y.Map<unknown>, share: Ranking['share'], mine: Placements = {}): Ranking => {
+	const r = fromMap(root) as unknown as Ranking
+	return { ...r, ...(hasPlacements(r) && { placements: mine }), share } as Ranking
+}
+
+/** Posições de um usuário no documento (`pl[by]`, mapa plano topicId -> Placement). */
+export const placementsOf = (pl: Y.Map<unknown>, by: string): Placements => {
+	const m = pl.get(by)
+	return m instanceof Y.Map ? (m.toJSON() as Placements) : {}
+}
 
 export async function fetchRoom(room: string, after: number) {
 	const res = await fetch(`/api/rooms/${room}?after=${after}`, { cache: 'no-store' })
@@ -111,25 +112,29 @@ export async function fetchRoom(room: string, after: number) {
 export function startSync(ws: Workspace, room: string) {
 	const doc = new Y.Doc()
 	const root = doc.getMap<unknown>('ranking')
-	const last = doc.getMap<Editor>('last')
+	/** posições de cada participante: by -> (topicId -> Placement) */
+	const pl = doc.getMap<unknown>('pl')
 	/** cor de cada participante nesta sala (by -> cor), escolhida para ficar distante das demais */
 	const users = doc.getMap<string>('users')
 	const me = localIdentity()
-	lastEditors.me = me.by
-	const readLast = () => {
-		lastEditors.color = users.get(me.by) ?? ''
-		lastEditors.colors = Object.fromEntries(users.entries())
-		lastEditors.map = Object.fromEntries([...last.entries()].map(([id, e]) => [id, { by: e.by, color: users.get(e.by) ?? e.color }]))
+	peers.me = me.by
+	const readPeers = () => {
+		peers.color = users.get(me.by) ?? ''
+		peers.colors = Object.fromEntries(users.entries())
+		peers.placements = Object.fromEntries([...pl.keys()].filter((by) => by !== me.by).map((by) => [by, placementsOf(pl, by)]))
 	}
-	last.observe(readLast)
-	users.observe(readLast)
+	pl.observeDeep(readPeers)
+	users.observe(readPeers)
 
 	/** Garante uma cor para este dispositivo na sala (depois de conhecer quem já está nela). */
 	function ensureColor() {
 		let c = users.get(me.by)
 		if (!c) {
 			c = hslToHex(pickHue([...users.values()].map(hueOf), me.by))
-			users.set(me.by, c)
+			// origem 'local': precisa ir para o servidor. Se ficasse de fora, os updates seguintes deste
+			// cliente dependeriam de um update que ninguém recebeu e os outros nunca os aplicariam.
+			const color = c
+			doc.transact(() => users.set(me.by, color), 'local')
 		}
 		me.color = c
 	}
@@ -145,7 +150,6 @@ export function startSync(ws: Workspace, room: string) {
 	let polling = false
 	let stopLocal: (() => void) | undefined
 
-	const contest = createContest(doc, ws, me, (id) => lastEditors.map[id])
 	const share = () => ws.state.ranking.share
 	const isGone = () => (info.status as SyncStatus) === 'gone'
 
@@ -164,10 +168,13 @@ export function startSync(ws: Workspace, room: string) {
 		void db.rooms.put({ room, state: Y.encodeStateAsUpdate(doc), cursor })
 	}
 
+	/** posições do próprio usuário: o estado local manda (o documento só as espelha) */
+	const mine = () => $state.snapshot(placementsIn(ws.state.ranking) ?? placementsOf(pl, me.by)) as Placements
+
 	function applyRemoteToState() {
 		if (!remoteChanged) return
 		remoteChanged = false
-		ws.state.ranking = docToRanking(root, share())
+		ws.state.ranking = docToRanking(root, share(), mine())
 	}
 
 	async function push() {
@@ -196,7 +203,6 @@ export function startSync(ws: Workspace, room: string) {
 		for (const u of r.updates) Y.applyUpdate(doc, fromB64(u), 'remote')
 		cursor = Math.max(cursor, r.seq)
 		ensureColor()
-		contest.markReady()
 		applyRemoteToState()
 		return true
 	}
@@ -235,7 +241,7 @@ export function startSync(ws: Workspace, room: string) {
 			cursor = saved.cursor
 			// reenvia tudo o que este dispositivo tem (inclusive edições feitas offline): o merge é idempotente
 			pending.push(Y.encodeStateAsUpdate(doc))
-			ws.state.ranking = docToRanking(root, share())
+			ws.state.ranking = docToRanking(root, share(), mine())
 			ensureColor()
 		}
 		await tick(false)
@@ -252,10 +258,9 @@ export function startSync(ws: Workspace, room: string) {
 			if (cursor < 0 && root.size === 0) return // ainda não baixou a sala: não sobrescrever com estado local
 			const next = toDocShape(structuredClone(snap)) as unknown as Plain
 			if (!me.color) return // ainda sem cor na sala (não baixou o documento)
-			const changed = changedTopics(fromMap(root), next)
 			doc.transact(() => {
 				syncMap(root, next as never)
-				for (const id of changed) last.set(id, me)
+				if (hasPlacements(snap)) syncMap(childMap(pl, me.by), (placementsIn(snap) ?? {}) as never, true)
 			}, 'local')
 		})
 	})
@@ -280,8 +285,7 @@ export function startSync(ws: Workspace, room: string) {
 		destroy() {
 			dead = true
 			stopLocal?.()
-			lastEditors.map = {}
-			contest.destroy()
+			peers.placements = {}
 			clearTimeout(pollTimer)
 			clearTimeout(pushTimer)
 			clearTimeout(saveTimer)

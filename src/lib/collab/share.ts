@@ -3,15 +3,20 @@ import * as Y from 'yjs'
 import { db } from '#lib/domain/db'
 import type { Ranking } from '#lib/domain/types'
 import { toB64, fromB64 } from './b64'
-import { docToRanking, fetchRoom, toDocShape } from './sync.svelte'
-import { syncMap } from './ymap'
+import { docToRanking, fetchRoom, localIdentity, toDocShape } from './sync.svelte'
+import { childMap, syncMap } from './ymap'
 
 export const shareUrl = (room: string) => `${location.origin}/s/${room}`
 
 /** Publica o Ranking no Turso e devolve o id da sala. Quem faz isso passa a sincronizar com ela. */
 export async function shareRanking(ranking: Ranking): Promise<string> {
 	const doc = new Y.Doc()
-	doc.transact(() => syncMap(doc.getMap('ranking'), structuredClone(toDocShape(ranking)) as never))
+	doc.transact(() => {
+		syncMap(doc.getMap('ranking'), structuredClone(toDocShape(ranking)) as never)
+		// as posições de quem compartilha viram o ranking dele; quem entrar começa do zero
+		const placements = (ranking as Ranking & { placements?: object }).placements
+		if (placements) syncMap(childMap(doc.getMap('pl'), localIdentity().by), structuredClone(placements) as never, true)
+	})
 	const state = Y.encodeStateAsUpdate(doc)
 	const res = await fetch('/api/rooms', {
 		method: 'POST',
