@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { page } from '$app/state'
 	import { untrack } from 'svelte'
-	import { addTopic, addTopicToRanking, buildTopic, getRanking, getSource, type TopicInput } from '#lib/domain/repo'
+	import { addTopic, addTopicToRanking, buildTopic, removeTopicFromRanking, getRanking, getSource, type TopicInput } from '#lib/domain/repo'
 	import TopicModal from '#lib/components/TopicModal.svelte'
 	import { shareRanking, shareUrl } from '#lib/collab/share'
-	import { startSync } from '#lib/collab/sync.svelte'
+	import { lastEditors, startSync } from '#lib/collab/sync.svelte'
 	import { exportRanking } from '#lib/domain/transfer'
 	import { createWorkspace, setupAutosave, type Workspace } from '#lib/state/workspace.svelte'
-	import { sidebar } from '#lib/state/ui-prefs.svelte'
+	import { sidebar, topicEdit } from '#lib/state/ui-prefs.svelte'
 	import Sidebar from '#lib/components/Sidebar.svelte'
 	import TierModule from '#lib/components/modules/TierModule.svelte'
 	import QuadrantModule from '#lib/components/modules/QuadrantModule.svelte'
@@ -94,6 +94,23 @@
 		if (sourceLocal) await addTopic(ranking.sourceId, input, topic.id).catch(() => {})
 	}
 
+	const editingTopic = $derived(workspace?.state.ranking.topics.find((t) => t.id === topicEdit.id) ?? null)
+
+	/** Edita a cópia do tópico neste Ranking (a biblioteca de origem não muda). */
+	function editTopic(input: TopicInput) {
+		const t = workspace?.state.ranking.topics.find((x) => x.id === topicEdit.id)
+		if (!t) return
+		const { id: _id, ...fields } = buildTopic(input, t.id)
+		delete t.zoom
+		delete t.ox
+		delete t.oy
+		Object.assign(t, fields)
+	}
+
+	function deleteTopic() {
+		if (workspace && topicEdit.id) removeTopicFromRanking(workspace.state.ranking, topicEdit.id)
+	}
+
 	const STATUS_LABEL = {
 		connecting: 'Conectando…',
 		synced: 'Sincronizado',
@@ -131,6 +148,16 @@
 					<span class="sync" data-status={sync?.info.status ?? 'connecting'} title="Ranking compartilhado: as alterações aparecem para todos que têm o link">
 						{STATUS_LABEL[sync?.info.status ?? 'connecting']}
 					</span>
+					{#if lastEditors.color}
+						<input
+							type="color"
+							class="mycolor"
+							value={lastEditors.color}
+							oninput={(e) => sync?.setColor(e.currentTarget.value)}
+							title="Sua cor neste ranking: contorna os tópicos que você alterou por último"
+							aria-label="Sua cor neste ranking"
+						/>
+					{/if}
 					<button onclick={() => copyLink(ranking.share!.room)} title="Copiar o link de compartilhamento">Copiar link</button>
 				{:else}
 					<button onclick={share} disabled={sharing} title="Gerar um link: quem abrir edita este ranking junto com você">
@@ -157,6 +184,11 @@
 	</div>
 	{#if addingTopic}
 		<TopicModal topic={null} onSave={saveTopic} onClose={() => (addingTopic = false)} />
+	{/if}
+	{#if editingTopic}
+		{#key editingTopic.id}
+			<TopicModal topic={editingTopic} onSave={editTopic} onDelete={deleteTopic} onClose={() => (topicEdit.id = null)} />
+		{/key}
 	{/if}
 {/if}
 
@@ -222,6 +254,15 @@
 		background-color: var(--color-surface-dark);
 		color: var(--color-text);
 		font-size: 12px;
+		cursor: pointer;
+	}
+	header .mycolor {
+		flex-shrink: 0;
+		width: 28px;
+		height: 28px;
+		padding: 0;
+		border: 0;
+		background: none;
 		cursor: pointer;
 	}
 	header .sync {

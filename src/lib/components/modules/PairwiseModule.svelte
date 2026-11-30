@@ -4,6 +4,7 @@
 	// planning-notes.md seção 8): o app só pergunta os pares que realmente decidem a posição
 	// relativa, e sabe sozinho quando parar — sem placar coletivo, é um ranking pessoal (seção 1.1).
 	import { imgStyle } from '#lib/domain/image'
+	import { topicEdit } from '#lib/state/ui-prefs.svelte'
 	import { applyComparison, buildResult, createSortState, estimateTotalComparisons, nextComparison, type Winner } from '#lib/domain/pairwise'
 	import type { PairwiseRanking } from '#lib/domain/types'
 	import type { Workspace } from '#lib/state/workspace.svelte'
@@ -71,7 +72,7 @@
 				{#each ranking.result as r (r.topicId)}
 					{@const t = topicById.get(r.topicId)}
 					{#if t}
-						<li>
+						<li ondblclick={() => (topicEdit.id = t.id)} title="Duplo clique para editar ou excluir">
 							<span class="rank">#{r.rank}</span>
 							<div class="thumb"><img src={t.img} alt="" style={imgStyle(t)} /></div>
 							<span class="name">{t.name}</span>

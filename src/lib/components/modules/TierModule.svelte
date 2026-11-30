@@ -1,5 +1,6 @@
 <script lang="ts">
 	import TopicCard from '../TopicCard.svelte'
+	import { topicEdit } from '#lib/state/ui-prefs.svelte'
 	import { newId } from '#lib/domain/id'
 	import type { TierRanking } from '#lib/domain/types'
 	import type { Workspace } from '#lib/state/workspace.svelte'
@@ -77,7 +78,7 @@
 							else delete ranking.placements[t.id]
 						}}
 						onArm={() => {}}
-						onEdit={() => {}}
+						onEdit={() => (topicEdit.id = t.id)}
 						frameEl={workspace.frameEl}
 						framesTick={workspace.state.frames}
 						{nextZ}

@@ -5,6 +5,7 @@
 	// os tópicos já estão sempre na lista, só a ordem muda. Por isso usa seu próprio mecanismo de
 	// arrasto (mais simples: reordena o array `order` diretamente), em vez de TopicCard.
 	import { imgStyle } from '#lib/domain/image'
+	import { topicEdit } from '#lib/state/ui-prefs.svelte'
 	import type { ListRanking } from '#lib/domain/types'
 	import type { Workspace } from '#lib/state/workspace.svelte'
 
@@ -127,6 +128,8 @@
 				class="item"
 				class:dragging={dragId === id}
 				data-id={id}
+				ondblclick={() => (topicEdit.id = id)}
+				title="Duplo clique para editar ou excluir"
 				style={dragId === id ? `transform:translateY(${dragY}px)` : ''}
 			>
 				<span class="rank">#{i + 1}</span>

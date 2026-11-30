@@ -8,6 +8,7 @@
 	import DisplaySelect from './DisplaySelect.svelte'
 	import SizeRange from './SizeRange.svelte'
 	import TopicCard from './TopicCard.svelte'
+	import { topicEdit } from '#lib/state/ui-prefs.svelte'
 	import { sidebar, persistSidebar } from '#lib/state/ui-prefs.svelte'
 	import { topicMatches } from '#lib/domain/search'
 	import type { Workspace } from '#lib/state/workspace.svelte'
@@ -121,7 +122,7 @@
 						placement={placements[topic.id]}
 						onPlace={(p) => onPlace(topic.id, p)}
 						onArm={() => {}}
-						onEdit={() => {}}
+						onEdit={() => (topicEdit.id = topic.id)}
 						frameEl={workspace.frameEl}
 						framesTick={workspace.state.frames}
 						{nextZ}

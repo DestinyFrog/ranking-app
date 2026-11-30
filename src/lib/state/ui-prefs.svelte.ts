@@ -31,3 +31,6 @@ export function persistSidebar() {
 		/* cota cheia / bloqueado: preferência só vale para esta sessão */
 	}
 }
+
+/** Tópico do Ranking aberto no modal de edição/exclusão (duplo clique no cartão). */
+export const topicEdit = $state<{ id: string | null }>({ id: null })

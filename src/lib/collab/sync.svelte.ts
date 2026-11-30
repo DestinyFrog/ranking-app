@@ -10,7 +10,7 @@ import { fromMap, syncMap } from './ymap'
 
 /** Quem mexeu por último em cada tópico (topicId -> cor/id do autor). Reativo; vazio fora de um ranking compartilhado. */
 export type Editor = { by: string; color: string }
-export const lastEditors = $state<{ map: Record<string, Editor>; me: string }>({ map: {}, me: '' })
+export const lastEditors = $state<{ map: Record<string, Editor>; me: string; color: string }>({ map: {}, me: '', color: '' })
 
 /** Identidade anônima deste dispositivo: id + cor estáveis (localStorage). */
 function localIdentity(): Editor {
@@ -20,13 +20,46 @@ function localIdentity(): Editor {
 	} catch {
 		/* sem storage: identidade só desta sessão */
 	}
-	const id: Editor = { by: Math.random().toString(36).slice(2, 10), color: `hsl(${Math.floor(Math.random() * 360)} 85% 60%)` }
+	const id: Editor = { by: Math.random().toString(36).slice(2, 10), color: '' }
 	try {
 		localStorage.setItem('tier-editor', JSON.stringify(id))
 	} catch {
 		/* ignora */
 	}
 	return id
+}
+
+/** Matiz (0-359) mais distante dos já usados na sala; sem ninguém ainda, parte de um matiz derivado do id. */
+function pickHue(used: number[], seed: string): number {
+	if (!used.length) return [...seed].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7)
+	let best = 0
+	let bestDist = -1
+	for (let h = 0; h < 360; h += 10) {
+		const d = Math.min(...used.map((u) => Math.min(Math.abs(h - u), 360 - Math.abs(h - u))))
+		if (d > bestDist) [best, bestDist] = [h, d]
+	}
+	return best
+}
+const hslToHex = (h: number, s = 0.9, l = 0.58) => {
+	const a = s * Math.min(l, 1 - l)
+	const f = (n: number) => {
+		const k = (n + h / 30) % 12
+		return Math.round(255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1))))
+			.toString(16)
+			.padStart(2, '0')
+	}
+	return `#${f(0)}${f(8)}${f(4)}`
+}
+/** matiz (0-359) de uma cor #rrggbb */
+const hueOf = (c: string) => {
+	const m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(c)
+	if (!m) return 0
+	const [r, g, b] = [1, 2, 3].map((i) => parseInt(m[i], 16) / 255)
+	const max = Math.max(r, g, b)
+	const d = max - Math.min(r, g, b)
+	if (!d) return 0
+	const h = max === r ? ((g - b) / d) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4
+	return Math.round((h * 60 + 360) % 360)
 }
 
 type Plain = Record<string, unknown>
@@ -73,12 +106,26 @@ export function startSync(ws: Workspace, room: string) {
 	const doc = new Y.Doc()
 	const root = doc.getMap<unknown>('ranking')
 	const last = doc.getMap<Editor>('last')
+	/** cor de cada participante nesta sala (by -> cor), escolhida para ficar distante das demais */
+	const users = doc.getMap<string>('users')
 	const me = localIdentity()
 	lastEditors.me = me.by
 	const readLast = () => {
-		lastEditors.map = Object.fromEntries(last.entries())
+		lastEditors.color = users.get(me.by) ?? ''
+		lastEditors.map = Object.fromEntries([...last.entries()].map(([id, e]) => [id, { by: e.by, color: users.get(e.by) ?? e.color }]))
 	}
 	last.observe(readLast)
+	users.observe(readLast)
+
+	/** Garante uma cor para este dispositivo na sala (depois de conhecer quem já está nela). */
+	function ensureColor() {
+		let c = users.get(me.by)
+		if (!c) {
+			c = hslToHex(pickHue([...users.values()].map(hueOf), me.by))
+			users.set(me.by, c)
+		}
+		me.color = c
+	}
 	const info = $state({ status: 'connecting' as SyncStatus })
 	let cursor = -1
 	let pending: Uint8Array[] = []
@@ -140,6 +187,7 @@ export function startSync(ws: Workspace, room: string) {
 		if (r.snapshot) Y.applyUpdate(doc, fromB64(r.snapshot), 'remote')
 		for (const u of r.updates) Y.applyUpdate(doc, fromB64(u), 'remote')
 		cursor = Math.max(cursor, r.seq)
+		ensureColor()
 		applyRemoteToState()
 		return true
 	}
@@ -179,6 +227,7 @@ export function startSync(ws: Workspace, room: string) {
 			// reenvia tudo o que este dispositivo tem (inclusive edições feitas offline): o merge é idempotente
 			pending.push(Y.encodeStateAsUpdate(doc))
 			ws.state.ranking = docToRanking(root, share())
+			ensureColor()
 		}
 		await tick(false)
 		if (dead) return
@@ -193,6 +242,7 @@ export function startSync(ws: Workspace, room: string) {
 			const snap = $state.snapshot(ws.state.ranking) as Ranking
 			if (cursor < 0 && root.size === 0) return // ainda não baixou a sala: não sobrescrever com estado local
 			const next = toDocShape(structuredClone(snap)) as unknown as Plain
+			if (!me.color) return // ainda sem cor na sala (não baixou o documento)
 			const changed = changedTopics(fromMap(root), next)
 			doc.transact(() => {
 				syncMap(root, next as never)
@@ -212,6 +262,12 @@ export function startSync(ws: Workspace, room: string) {
 
 	return {
 		info,
+		/** o próprio usuário escolhe a cor com que aparece nesta sala */
+		setColor(color: string) {
+			if (!/^#[0-9a-f]{6}$/i.test(color)) return
+			me.color = color
+			doc.transact(() => users.set(me.by, color), 'local')
+		},
 		destroy() {
 			dead = true
 			stopLocal?.()

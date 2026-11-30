@@ -164,6 +164,30 @@ export function addTopicToRanking(ranking: Ranking, topic: Topic): void {
 	}
 }
 
+/** Tira um Topic só deste Ranking (a Source não é tocada): some de topics, posições, ordem e comparações. */
+export function removeTopicFromRanking(ranking: Ranking, topicId: string): void {
+	const i = ranking.topics.findIndex((t) => t.id === topicId)
+	if (i < 0) return
+	ranking.topics.splice(i, 1)
+	if ('placements' in ranking) delete ranking.placements[topicId]
+	if (ranking.type === 'list') ranking.order = ranking.order.filter((id) => id !== topicId)
+	else if (ranking.type === 'pairwise') {
+		const st = ranking.sortState
+		st.pending = st.pending.filter((id) => id !== topicId)
+		const at = st.sorted.indexOf(topicId)
+		if (at >= 0) {
+			st.sorted.splice(at, 1)
+			if (st.current) {
+				if (at < st.current.lo) st.current.lo--
+				if (at < st.current.hi) st.current.hi--
+			}
+		}
+		if (st.current?.topicId === topicId) st.current = null
+		ranking.comparisons = ranking.comparisons.filter((c) => c.aId !== topicId && c.bId !== topicId)
+		if (ranking.result) ranking.result = ranking.result.filter((r) => r.topicId !== topicId)
+	}
+}
+
 export async function updateTopic(
 	sourceId: string,
 	topicId: string,
