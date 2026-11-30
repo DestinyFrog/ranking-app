@@ -1,6 +1,7 @@
 // Import/export de arquivos JSON. Por enquanto só a "biblioteca" (Topics de uma Source) é
 // importável — um Ranking depende de ids de Topics específicos de uma Source (snapshot imutável),
 // então reimportar um Ranking isolado noutra Source é ambíguo e fica para uma próxima rodada.
+import { isExternalUrl } from './image'
 import type { Ranking, Source, Topic } from './types'
 
 export interface LibraryFile {
@@ -46,5 +47,7 @@ export function parseLibraryFile(text: string): LibraryFile {
 	const f = d as Partial<LibraryFile>
 	if (f?.kind !== 'library' || !Array.isArray(f.topics) || !f.topics.every((t) => t && typeof t.name === 'string' && typeof t.img === 'string'))
 		throw new Error('Arquivo não reconhecido (esperado uma biblioteca exportada)')
-	return { version: 1, kind: 'library', title: String(f.title ?? 'Biblioteca importada'), topics: f.topics }
+	// imagens são só links http(s): qualquer outra coisa (data URL, caminho, etc.) é descartada e vira o placeholder
+	const topics = f.topics.map((t) => ({ ...t, img: isExternalUrl(t.img.trim()) ? t.img.trim() : '' }))
+	return { version: 1, kind: 'library', title: String(f.title ?? 'Biblioteca importada'), topics }
 }

@@ -4,7 +4,7 @@
 
 import { db } from './db'
 import { newId } from './id'
-import { placeholder } from './image'
+import { isExternalUrl, placeholder } from './image'
 import { getNativeTemplate, nativeTemplates, type NativeTemplate } from './native-templates'
 import { createSortState } from './pairwise'
 import type {
@@ -99,6 +99,9 @@ export async function forkSource(sourceId: string, title: string, topicIds?: str
 	return source
 }
 
+/** Imagens de tópico são só URLs http(s); qualquer outra coisa vira o placeholder com a inicial. */
+const imageOrPlaceholder = (img: string, name: string) => (isExternalUrl(img.trim()) ? img.trim() : placeholder(name))
+
 const cloneTopic = (t: Topic): Topic => ({ ...t, tags: [...t.tags] })
 
 /**
@@ -130,7 +133,7 @@ export async function addTopic(sourceId: string, input: TopicInput): Promise<{ s
 	const topic: Topic = {
 		id: newId('t-'),
 		name,
-		img: input.img.trim() || placeholder(name),
+		img: imageOrPlaceholder(input.img, name),
 		...(input.zoom !== undefined && input.zoom !== 1 && { zoom: input.zoom }),
 		...(input.ox !== undefined && input.ox !== 50 && { ox: input.ox }),
 		...(input.oy !== undefined && input.oy !== 0 && { oy: input.oy }),
@@ -151,7 +154,7 @@ export async function updateTopic(
 	const t = source.topics.find((x) => x.id === topicId)
 	if (!t) throw new Error('Tópico não encontrado')
 	if (patch.name !== undefined && patch.name.trim()) t.name = patch.name.trim()
-	if (patch.img !== undefined) t.img = patch.img.trim() || placeholder(t.name)
+	if (patch.img !== undefined) t.img = patch.img === t.img ? t.img : imageOrPlaceholder(patch.img, t.name)
 	if (patch.zoom !== undefined) {
 		if (patch.zoom === 1) delete t.zoom
 		else t.zoom = patch.zoom
@@ -275,5 +278,7 @@ export async function renameRanking(id: string, title: string): Promise<void> {
 }
 
 export async function deleteRanking(id: string): Promise<void> {
+	const r = await db.rankings.get(id)
 	await db.rankings.delete(id)
+	if (r?.share) await db.rooms.delete(r.share.room)
 }

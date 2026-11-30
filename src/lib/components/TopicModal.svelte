@@ -3,7 +3,7 @@
 	// old/TopicEditor.svelte, que duplicavam a mesma lógica de zoom/enquadramento — seção 8 das
 	// notas pede para extrair isso num componente único).
 	import ImageEditor from './ImageEditor.svelte'
-	import { imageFromClipboard, isExternalUrl, isPlaceholder } from '#lib/domain/image'
+	import { isExternalUrl, isPlaceholder } from '#lib/domain/image'
 	import type { Topic } from '#lib/domain/types'
 
 	let {
@@ -24,6 +24,7 @@
 	let ox = $state(topic?.ox ?? 50)
 	let oy = $state(topic?.oy ?? 0)
 	let tags = $state((topic?.tags ?? []).join(', '))
+	let imgError = $state('')
 	let nameInput: HTMLInputElement | undefined = $state()
 
 	const parseTags = (s: string) =>
@@ -31,13 +32,6 @@
 			.split(',')
 			.map((t) => t.trim())
 			.filter(Boolean)
-
-	async function onimgpaste(ev: ClipboardEvent) {
-		const v = await imageFromClipboard(ev)
-		if (!v) return
-		ev.preventDefault()
-		img = v
-	}
 
 	// colar várias linhas no nome cria um tópico por linha (só faz sentido ao adicionar)
 	function onnamepaste(ev: ClipboardEvent) {
@@ -53,6 +47,11 @@
 	function submit(ev: SubmitEvent) {
 		ev.preventDefault()
 		if (!name.trim()) return nameInput?.focus()
+		// só links http(s); o valor original de um tópico antigo (ex.: imagem colada) passa sem mudança
+		if (img.trim() && !isExternalUrl(img.trim()) && img !== topic?.img) {
+			imgError = 'A imagem precisa ser um link (http:// ou https://)'
+			return
+		}
 		onSave({ name, img, zoom, ox, oy, tags: parseTags(tags) })
 		onClose()
 	}
@@ -86,10 +85,11 @@
 		<label
 			>Imagem
 			<span class="img">
-				<input bind:value={img} onpaste={onimgpaste} placeholder="Cole uma imagem ou link" />
+				<input bind:value={img} oninput={() => (imgError = '')} inputmode="url" placeholder="Cole o link (URL) da imagem" />
 				{#if img}<button type="button" onclick={() => (img = '')} aria-label="Remover imagem">×</button>{/if}
 			</span>
 		</label>
+		{#if imgError}<p class="error" role="alert">{imgError}</p>{/if}
 		{#if img && isExternalUrl(img)}
 			<button type="button" onclick={copyLink}>Copiar link da imagem</button>
 		{/if}
@@ -104,6 +104,11 @@
 </div>
 
 <style>
+	.error {
+		margin: 0;
+		color: #ff7f7f;
+		font-size: 12px;
+	}
 	.backdrop {
 		position: fixed;
 		inset: 0;

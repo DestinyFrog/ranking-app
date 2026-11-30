@@ -1,6 +1,9 @@
 <script lang="ts">
 	import { page } from '$app/state'
-	import { getRanking } from '#lib/domain/repo'
+	import { untrack } from 'svelte'
+	import { getRanking, getSource } from '#lib/domain/repo'
+	import { shareRanking, shareUrl } from '#lib/collab/share'
+	import { startSync } from '#lib/collab/sync.svelte'
 	import { exportRanking } from '#lib/domain/transfer'
 	import { createWorkspace, setupAutosave, type Workspace } from '#lib/state/workspace.svelte'
 	import { sidebar } from '#lib/state/ui-prefs.svelte'
@@ -18,6 +21,11 @@
 
 	let workspace = $state<Workspace | null>(null)
 	let notFound = $state(false)
+	/** quem recebeu o link pode não ter a biblioteca de origem; nesse caso o "voltar" vai para o início */
+	let hasSource = $state(true)
+	const backHref = $derived(hasSource ? `/source/${sourceId}` : '/')
+	let sync = $state<ReturnType<typeof startSync> | null>(null)
+	let sharing = $state(false)
 
 	async function load(id: string) {
 		notFound = false
@@ -27,8 +35,56 @@
 			notFound = true
 			return
 		}
+		hasSource = !!(await getSource(r.sourceId))
 		workspace = createWorkspace(r)
 	}
+
+	// Ranking compartilhado (tem `share.room`): mantém sincronizado enquanto a página estiver aberta.
+	// (`$derived` só notifica quando a sala muda: trocar o objeto `ranking` por um do servidor não pode reiniciar o sync)
+	const shareRoom = $derived(workspace?.state.ranking.share?.room)
+	$effect(() => {
+		const ws = workspace
+		const room = shareRoom
+		if (!ws || !room) return
+		const s = untrack(() => startSync(ws, room))
+		sync = s
+		return () => {
+			s.destroy()
+			sync = null
+		}
+	})
+
+	async function copyLink(room: string) {
+		const url = shareUrl(room)
+		try {
+			await navigator.clipboard.writeText(url)
+			alert('Link copiado! Quem abrir poderá editar este ranking.')
+		} catch {
+			prompt('Copie o link:', url)
+		}
+	}
+
+	async function share() {
+		if (!workspace || sharing) return
+		sharing = true
+		try {
+			const ranking = workspace.state.ranking
+			const room = await shareRanking($state.snapshot(ranking) as Ranking)
+			ranking.share = { room } // dispara o sync (efeito acima) e o autosave
+			await copyLink(room)
+		} catch (e) {
+			alert(e instanceof Error ? e.message : 'Falha ao compartilhar')
+		} finally {
+			sharing = false
+		}
+	}
+
+	const STATUS_LABEL = {
+		connecting: 'Conectando…',
+		synced: 'Sincronizado',
+		offline: 'Offline — tentando reconectar',
+		gone: 'Sala não existe mais'
+	} as const
 	// registrado de forma síncrona aqui (nunca dentro do load async acima): $effect só pode ser
 	// criado durante a inicialização do componente.
 	setupAutosave(() => workspace)
@@ -45,7 +101,7 @@
 {#if notFound}
 	<main class="empty-state">
 		<p>Ranking não encontrado.</p>
-		<a href="/source/{sourceId}">← Voltar para a biblioteca</a>
+		<a href={backHref}>← Voltar</a>
 	</main>
 {:else if workspace}
 	{@const ranking = workspace.state.ranking}
@@ -53,9 +109,19 @@
 		<Sidebar {workspace} {showBar} />
 		<main>
 			<header>
-				<a class="back" href="/source/{sourceId}" title="Voltar para a biblioteca">← Biblioteca</a>
+				<a class="back" href={backHref} title="Voltar">← Biblioteca</a>
 				<span class="type">{RANKING_TYPE_LABEL[ranking.type]}</span>
 				<input bind:value={ranking.title} aria-label="Título do ranking" maxlength="60" />
+				{#if ranking.share}
+					<span class="sync" data-status={sync?.info.status ?? 'connecting'} title="Ranking compartilhado: as alterações aparecem para todos que têm o link">
+						{STATUS_LABEL[sync?.info.status ?? 'connecting']}
+					</span>
+					<button onclick={() => copyLink(ranking.share!.room)} title="Copiar o link de compartilhamento">Copiar link</button>
+				{:else}
+					<button onclick={share} disabled={sharing} title="Gerar um link: quem abrir edita este ranking junto com você">
+						{sharing ? 'Compartilhando…' : 'Compartilhar'}
+					</button>
+				{/if}
 				<button onclick={() => exportRanking(ranking)} title="Baixar este ranking em JSON">Exportar ranking</button>
 			</header>
 			<div class="body" data-frame="main" use:workspace.frame>
@@ -138,6 +204,24 @@
 		color: var(--color-text);
 		font-size: 12px;
 		cursor: pointer;
+	}
+	header .sync {
+		flex-shrink: 0;
+		font-size: 12px;
+		white-space: nowrap;
+		opacity: 0.85;
+	}
+	header .sync::before {
+		content: '●';
+		margin-right: 4px;
+		color: #ffdf7f;
+	}
+	header .sync[data-status='synced']::before {
+		color: #bfff7f;
+	}
+	header .sync[data-status='offline']::before,
+	header .sync[data-status='gone']::before {
+		color: #ff7f7f;
 	}
 	.body {
 		flex: 1;

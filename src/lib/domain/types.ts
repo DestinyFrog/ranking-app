@@ -110,6 +110,8 @@ export interface RankingBase {
 	 * Rankings já criados.
 	 */
 	topics: Topic[]
+	/** sala de compartilhamento deste Ranking neste dispositivo (metadado local, não é sincronizado) */
+	share?: { room: string }
 	createdAt: string
 	updatedAt: string
 }
