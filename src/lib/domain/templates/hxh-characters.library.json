@@ -1,0 +1,812 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Hunter x Hunter — Personagens",
+  "topics": [
+    {
+      "name": "Gon Freecss",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b30-lyFExKyDhefc.jpg",
+      "tags": []
+    },
+    {
+      "name": "Killua Zoldyck",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b27-Z5O02kQUydpT.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kurapika",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b28-ivA7UGnfE40a.png",
+      "tags": []
+    },
+    {
+      "name": "Leorio Paradinight",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b29-RgzoSeKmDYzl.jpg",
+      "tags": []
+    },
+    {
+      "name": "Hisoka Morow",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b31-FZckOuu7L1un.png",
+      "tags": []
+    },
+    {
+      "name": "Ging Freecss",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/26-VpZXIwOdcz8p.jpg",
+      "tags": []
+    },
+    {
+      "name": "Illumi Zoldyck",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b57-pTFguojSOQZW.png",
+      "tags": []
+    },
+    {
+      "name": "Chrollo Lucilfer",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b58-USOmsz3nursi.jpg",
+      "tags": []
+    },
+    {
+      "name": "Zeno Zoldyck",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/n59-6mnrlhnGe2mw.png",
+      "tags": []
+    },
+    {
+      "name": "Silva Zoldyck",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/60.jpg",
+      "tags": []
+    },
+    {
+      "name": "Feitan Portor",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/3195.jpg",
+      "tags": []
+    },
+    {
+      "name": "Bonolenov Ndongo",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/5827.jpg",
+      "tags": []
+    },
+    {
+      "name": "Franklin Bordeaux",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/n5828-cMOh5ifgAEW1.png",
+      "tags": []
+    },
+    {
+      "name": "Kortopi",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/n5829-ubGjeYxlPnxL.png",
+      "tags": []
+    },
+    {
+      "name": "Machi Komacine",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b5830-IEl8BCasHZvG.png",
+      "tags": []
+    },
+    {
+      "name": "Nobunaga Hazama",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/n5831-COYqtVagw99J.png",
+      "tags": []
+    },
+    {
+      "name": "Shalnark Ryuseih",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/5832.jpg",
+      "tags": []
+    },
+    {
+      "name": "Shizuku Murasaki",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/5833.jpg",
+      "tags": []
+    },
+    {
+      "name": "Phinks Magcub",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/n5834-s3A4bR8IX01p.png",
+      "tags": []
+    },
+    {
+      "name": "Pakunoda",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b5835-cbomgYG3LWrP.jpg",
+      "tags": []
+    },
+    {
+      "name": "Uvogin",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/5836.jpg",
+      "tags": []
+    },
+    {
+      "name": "Baka Ki El Dogra",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b6013-KlW2B29yaxwP.png",
+      "tags": []
+    },
+    {
+      "name": "Menchi",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b6088-Bih7EhJL1QE6.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kalluto Zoldyck",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/n6089-ro8HdSKvlycB.jpg",
+      "tags": []
+    },
+    {
+      "name": "Leroute",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/n10535-iCSNBBSq22iD.png",
+      "tags": []
+    },
+    {
+      "name": "Neferpitou",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b12300-kYzopQUTLa9A.png",
+      "tags": []
+    },
+    {
+      "name": "Senritsu",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b12515-Jgj0kBXgBmhf.jpg",
+      "tags": []
+    },
+    {
+      "name": "Biscuit Krueger",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b13898-nHq3fRmp9uPD.png",
+      "tags": []
+    },
+    {
+      "name": "Komugi",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/14313-J4CtnaAZidUe.jpg",
+      "tags": []
+    },
+    {
+      "name": "Isaac Netero",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b14489-WgGsdlQJka65.jpg",
+      "tags": []
+    },
+    {
+      "name": "Neon Nostrade",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b17564-tJHe64LxFqm1.jpg",
+      "tags": []
+    },
+    {
+      "name": "Riehlvelt",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b17720-7WEaYkPoQSB8.jpg",
+      "tags": []
+    },
+    {
+      "name": "Light Nostrade",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b18108-NVyC0NCmyBnA.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kite",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b20594-QQJBR3LYobbv.jpg",
+      "tags": []
+    },
+    {
+      "name": "Hanzou",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b20677-I7bchq2Ema7S.jpg",
+      "tags": []
+    },
+    {
+      "name": "Mito Freecss",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b20678-srslmpp3o4yK.jpg",
+      "tags": []
+    },
+    {
+      "name": "Razor",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b22518-uoFnMXlU3kAo.jpg",
+      "tags": []
+    },
+    {
+      "name": "Satotz",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b22519-8eXaBryPSRL5.jpg",
+      "tags": []
+    },
+    {
+      "name": "Wing",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b22521-lW31xQRGKQm8.jpg",
+      "tags": []
+    },
+    {
+      "name": "Tonpa",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b22522-a0LOc6iIj2LU.jpg",
+      "tags": []
+    },
+    {
+      "name": "Meruem",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b23277-EYmIxzL64Mji.png",
+      "tags": []
+    },
+    {
+      "name": "Ponzu",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b24279-wCttqcLJ3W2b.jpg",
+      "tags": []
+    },
+    {
+      "name": "Ikalgo",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/29805-YicEgIbxmSkv.jpg",
+      "tags": []
+    },
+    {
+      "name": "Morel Mackernasey",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b29806-49vvaQbvx7Ag.jpg",
+      "tags": []
+    },
+    {
+      "name": "Shoot McMahon",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/29807.jpg",
+      "tags": []
+    },
+    {
+      "name": "Meleoron",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/29808.jpg",
+      "tags": []
+    },
+    {
+      "name": "Knuckle Bine",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b29809-wAoam5TkZilJ.png",
+      "tags": []
+    },
+    {
+      "name": "Barry",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/33283.jpg",
+      "tags": []
+    },
+    {
+      "name": "Tsezguerra",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33285-n1K7KaTFVj5D.png",
+      "tags": []
+    },
+    {
+      "name": "Goreinu",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/33299.jpg",
+      "tags": []
+    },
+    {
+      "name": "Genthru",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/33300.jpg",
+      "tags": []
+    },
+    {
+      "name": "Abengane",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33301-L5YufdK5sH8T.jpg",
+      "tags": []
+    },
+    {
+      "name": "Bara",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33303-n4wE5Iveb8JB.jpg",
+      "tags": []
+    },
+    {
+      "name": "Sub",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/33304.jpg",
+      "tags": []
+    },
+    {
+      "name": "Dwun",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33308-EyigSABUMwgq.jpg",
+      "tags": []
+    },
+    {
+      "name": "Binolt",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/33347.jpg",
+      "tags": []
+    },
+    {
+      "name": "Battera",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33348-3WwMa97vvWnh.jpg",
+      "tags": []
+    },
+    {
+      "name": "Puhat",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33350-EMRaTHkCTJqe.jpg",
+      "tags": []
+    },
+    {
+      "name": "Elena",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33351-zLsDLpkrgGwd.jpg",
+      "tags": []
+    },
+    {
+      "name": "Eeta",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33352-SoU0ScSSvUNP.jpg",
+      "tags": []
+    },
+    {
+      "name": "List",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33353-hKq5OAI4v4h9.jpg",
+      "tags": []
+    },
+    {
+      "name": "No. 0",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33354-qZtrIlwiE0IP.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kess",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/33355.jpg",
+      "tags": []
+    },
+    {
+      "name": "Asta",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33356-vhQA7wANJ8UP.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kazsule",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33357-F3pQUOayGdDH.jpg",
+      "tags": []
+    },
+    {
+      "name": "Milluki Zoldyck",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33375-uyAQDvo1lZc2.jpg",
+      "tags": []
+    },
+    {
+      "name": "Pokkle",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33376-5IQ7MSCuXOb1.png",
+      "tags": []
+    },
+    {
+      "name": "Baise",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33378-CCUuuCbPk9qy.png",
+      "tags": []
+    },
+    {
+      "name": "Squala",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33379-w79Z4LElSXNo.jpg",
+      "tags": []
+    },
+    {
+      "name": "Basho",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/n33380-8sbAnMeufQkH.png",
+      "tags": []
+    },
+    {
+      "name": "Sachmono Tocino",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33381-yzXRIULW2ChX.jpg",
+      "tags": []
+    },
+    {
+      "name": "Dalzollene",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b33382-5Jvz56mXsxl4.jpg",
+      "tags": []
+    },
+    {
+      "name": "Palm Siberia",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b34054-QJaRVZMUmZNs.png",
+      "tags": []
+    },
+    {
+      "name": "Canary",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b35894-pIxaSDFr0oGe.png",
+      "tags": []
+    },
+    {
+      "name": "Narrator",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b36309-6KM0riV4lqfN.jpg",
+      "tags": []
+    },
+    {
+      "name": "Cheetu",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/36817.jpg",
+      "tags": []
+    },
+    {
+      "name": "Shaiapouf",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/n41135-tTO36i1YAA5L.jpg",
+      "tags": []
+    },
+    {
+      "name": "Zushi",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b43931-7ork3ZzLbGe6.jpg",
+      "tags": []
+    },
+    {
+      "name": "Menthuthuyoupi",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/43953.jpg",
+      "tags": []
+    },
+    {
+      "name": "Katzo",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b49569-4SdIezCcFECx.png",
+      "tags": []
+    },
+    {
+      "name": "Senchou",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b49757-z0flD3pwd5Bq.jpg",
+      "tags": []
+    },
+    {
+      "name": "Hi-sobo",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b49759-SFguG9pkcpCy.png",
+      "tags": []
+    },
+    {
+      "name": "Nicolas",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b50243-HdWPAllkQPp4.jpg",
+      "tags": []
+    },
+    {
+      "name": "Gereta",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b50695-VUoHaVoyPqCF.jpg",
+      "tags": []
+    },
+    {
+      "name": "Buhara",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b50847-XGj2qeYWkvIK.jpg",
+      "tags": []
+    },
+    {
+      "name": "Cherry",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b50933-gtFjo8w1DLaS.jpg",
+      "tags": []
+    },
+    {
+      "name": "Lippo",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b52399-NPrfid9JYTDv.jpg",
+      "tags": []
+    },
+    {
+      "name": "Alluka Zoldyck",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b52425-0doIaKgpDbds.jpg",
+      "tags": []
+    },
+    {
+      "name": "Majitani",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b52497-TYAsMF2XBFeG.jpg",
+      "tags": []
+    },
+    {
+      "name": "Beans",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/53271.jpg",
+      "tags": []
+    },
+    {
+      "name": "Johness",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b53275-yZ5qpYYl7ZUL.jpg",
+      "tags": []
+    },
+    {
+      "name": "Sedokan",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b53277-rLJlRKZuXF7y.jpg",
+      "tags": []
+    },
+    {
+      "name": "Bendot",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b53279-CosyMp3DE5b7.jpg",
+      "tags": []
+    },
+    {
+      "name": "Togari",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b53559-3mFYhuXvFBRg.jpg",
+      "tags": []
+    },
+    {
+      "name": "Todo",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b53561-dgKEiKjMYV97.jpg",
+      "tags": []
+    },
+    {
+      "name": "Gozu",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b54129-v9v9aSqpHzyd.jpg",
+      "tags": []
+    },
+    {
+      "name": "Cheadle Yorkshire",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/55069-QeIrBVdEt0aW.jpg",
+      "tags": []
+    },
+    {
+      "name": "Pariston Hill",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b55071-rUsNSPYGF7Y5.png",
+      "tags": []
+    },
+    {
+      "name": "Botobai Gigante",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/55073-iQLMVlvrtbqe.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kanzai",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/55075-KKQXFAG8pzkL.jpg",
+      "tags": []
+    },
+    {
+      "name": "Piyon",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/55077-RWlOUdlR4Ty6.png",
+      "tags": []
+    },
+    {
+      "name": "Ginta",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/55079-LECH78lwUF3e.jpg",
+      "tags": []
+    },
+    {
+      "name": "Saccho Kobayakawa",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/55081-A3L2jnO8AfY2.jpg",
+      "tags": []
+    },
+    {
+      "name": "Saiyuu",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/55083-3vJ6JvYlLqxh.jpg",
+      "tags": []
+    },
+    {
+      "name": "Gel",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/55085-HBY3N1pb5uA9.jpg",
+      "tags": []
+    },
+    {
+      "name": "Cluck",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b55087-R5zgcj5bwc6g.png",
+      "tags": []
+    },
+    {
+      "name": "Mizaistom Nana",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/55725-b4ogWPLuBA77.jpg",
+      "tags": []
+    },
+    {
+      "name": "Sommy",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b55949-8zgkFZLVPo0p.jpg",
+      "tags": []
+    },
+    {
+      "name": "Bodoro",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b57757-XH4bpyMbNXBb.jpg",
+      "tags": []
+    },
+    {
+      "name": "Zebro",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b58907-3SLuvUqD7jxY.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kikyo Zoldyck",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b59457-r6WAzVNE0zUH.jpg",
+      "tags": []
+    },
+    {
+      "name": "Gotou",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b60009-e0TWRv9Mwvtd.jpg",
+      "tags": []
+    },
+    {
+      "name": "Seaquant",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b61953-Tk4aihyRdupi.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kiriko",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/61955.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kastro",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b63099-9W2TXlY0ewX3.jpg",
+      "tags": []
+    },
+    {
+      "name": "Umori",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/63539.jpg",
+      "tags": []
+    },
+    {
+      "name": "Amori",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/63541.jpg",
+      "tags": []
+    },
+    {
+      "name": "Imori",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/63543.jpg",
+      "tags": []
+    },
+    {
+      "name": "Sadaso",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b64137-XqGzWE3N38Wx.jpg",
+      "tags": []
+    },
+    {
+      "name": "Gido",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b64513-QfeHMcTTlXaa.jpg",
+      "tags": []
+    },
+    {
+      "name": "Cocco",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b66135-osaTSFrkgK2A.png",
+      "tags": []
+    },
+    {
+      "name": "Izunavi",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b66481-bmXF4XHJiVpR.png",
+      "tags": []
+    },
+    {
+      "name": "Eliza",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b67203-Cne1pPDwxmxd.jpg",
+      "tags": []
+    },
+    {
+      "name": "Zepile",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b70621-6mYEttynRmNr.jpg",
+      "tags": []
+    },
+    {
+      "name": "Latarza",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b76962-5U5FVe6lxRGu.jpg",
+      "tags": []
+    },
+    {
+      "name": "Nickes",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b80779-RhTBKTB5Gxj8.jpg",
+      "tags": []
+    },
+    {
+      "name": "Banana Kavaro",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b82859-V6fhoKn0Ky6o.png",
+      "tags": []
+    },
+    {
+      "name": "Spinner Clow",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b82861-Xi0xWvWGKTwY.png",
+      "tags": []
+    },
+    {
+      "name": "Lin Koshi",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/82865.jpg",
+      "tags": []
+    },
+    {
+      "name": "Stick Dinner",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/82867.jpg",
+      "tags": []
+    },
+    {
+      "name": "Monta Yuras",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/82869.jpg",
+      "tags": []
+    },
+    {
+      "name": "Knov",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/82925.jpg",
+      "tags": []
+    },
+    {
+      "name": "Chimera Ant no Joou",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/83183.jpg",
+      "tags": []
+    },
+    {
+      "name": "Colt",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/83199.jpg",
+      "tags": []
+    },
+    {
+      "name": "Zazan",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/83201.jpg",
+      "tags": []
+    },
+    {
+      "name": "Welfin",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b83203-pwDQcWRCCS9g.png",
+      "tags": []
+    },
+    {
+      "name": "Kurt",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/83205.jpg",
+      "tags": []
+    },
+    {
+      "name": "Reina",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/83207.jpg",
+      "tags": []
+    },
+    {
+      "name": "Rammot",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/83211.jpg",
+      "tags": []
+    },
+    {
+      "name": "Leol",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/83213.jpg",
+      "tags": []
+    },
+    {
+      "name": "Balda",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/83373.jpg",
+      "tags": []
+    },
+    {
+      "name": "Bloster",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/83375.jpg",
+      "tags": []
+    },
+    {
+      "name": "Peggy",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/83377.jpg",
+      "tags": []
+    },
+    {
+      "name": "Koala",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/84077.jpg",
+      "tags": []
+    },
+    {
+      "name": "Hina",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/85139.jpg",
+      "tags": []
+    },
+    {
+      "name": "Yunju",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/86009.jpg",
+      "tags": []
+    },
+    {
+      "name": "Jispa",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/n130567-zmuupLw8xIog.jpg",
+      "tags": []
+    },
+    {
+      "name": "Gyro",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b163022-twD7SzGXCoYO.png",
+      "tags": []
+    },
+    {
+      "name": "Amana",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b166050-uyS306AXWGPV.jpg",
+      "tags": []
+    },
+    {
+      "name": "Amane",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b172921-rgObppgA4trX.png",
+      "tags": []
+    },
+    {
+      "name": "Nanika",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b209939-sxORvCfWDPHi.png",
+      "tags": []
+    },
+    {
+      "name": "Shidore",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b224021-Csy2wkLSWR8o.jpg",
+      "tags": []
+    },
+    {
+      "name": "86-ban",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b237341-Ep6HiiTOoosO.png",
+      "tags": []
+    },
+    {
+      "name": "Pike",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b250560-f8MsgkP4ORF4.png",
+      "tags": []
+    },
+    {
+      "name": "Bopobo",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/33284.jpg",
+      "tags": []
+    },
+    {
+      "name": "Ivlenkov",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/67207.jpg",
+      "tags": []
+    },
+    {
+      "name": "Podungo Lapoy",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/82863.jpg",
+      "tags": []
+    },
+    {
+      "name": "Onnanoko",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/default.jpg",
+      "tags": []
+    },
+    {
+      "name": "Pairo",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/73493.jpg",
+      "tags": []
+    },
+    {
+      "name": "Pochi",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b252134-Djc1OZGqjnwn.png",
+      "tags": []
+    },
+    {
+      "name": "Koro",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b252135-NqlF9yzE9XS4.png",
+      "tags": []
+    }
+  ]
+}

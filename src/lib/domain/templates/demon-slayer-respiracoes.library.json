@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Demon Slayer - Respirações",
+  "topics": [
+    {
+      "name": "Respiração da Água",
+      "img": "https://preview.redd.it/water-breathing-peaked-with-giyu-tomioka-v0-pst7z54e92af1.jpg?width=432&format=pjpg&auto=webp&s=6ac2fbaedf58e26589416cb5eaa7d0866f1dda68",
+      "tags": []
+    },
+    {
+      "name": "Respiração das Chamas",
+      "img": "https://criticalhits.com.br/wp-content/uploads/2021/01/segunda-forma.jpg",
+      "tags": []
+    },
+    {
+      "name": "Respiração da Serpente",
+      "img": "https://kanto.legiaodosherois.com.br/w1200-q95-k1/wp-content/uploads/2022/06/obanai-2.webp.webp",
+      "tags": []
+    },
+    {
+      "name": "Respiração da Pedra",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/3/30/Volcanic_Rock_Rapid_Conquest.png/revision/latest/scale-to-width-down/250?cb=20200406205128",
+      "ox": 30,
+      "tags": []
+    },
+    {
+      "name": "Respiração do Som",
+      "img": "https://preview.redd.it/tengen-is-the-third-strongest-hashira-apology-form-needed-v0-kgmln6rw4mhc1.jpeg?auto=webp&s=e4745690a14b7b32dc1de121bcffe5f20e28f664",
+      "tags": []
+    },
+    {
+      "name": "Respiração da Besta",
+      "img": "https://i.pinimg.com/736x/37/f7/35/37f7359c6a88bc928f01ea9e6613a198.jpg",
+      "zoom": 1.3,
+      "oy": 100,
+      "tags": []
+    },
+    {
+      "name": "Respiração do Trovão",
+      "img": "https://i.pinimg.com/736x/71/c7/72/71c772247752037d418340efecb688c0.jpg",
+      "ox": 31,
+      "tags": []
+    },
+    {
+      "name": "Respiração da Névoa",
+      "img": "https://i.redd.it/tf4bzcg1n3a41.jpg",
+      "zoom": 1.1,
+      "ox": 82,
+      "tags": []
+    },
+    {
+      "name": "Respiração do Sol",
+      "img": "https://i.pinimg.com/564x/2e/d1/75/2ed1758a0b06b4371618c5eb62907b63.jpg",
+      "tags": []
+    },
+    {
+      "name": "Respiração da Lua",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZDpDXqBaNjors3JJdZUfwlAH_6RzTq8GPy-08D7l7Vmvang8E0TyMQQGS&s=10",
+      "tags": []
+    },
+    {
+      "name": "Respiração do Vento",
+      "img": "https://static.wikia.nocookie.net/just-fun-even-more-rpg/images/6/65/Forma3.png/revision/latest?cb=20230109203321&path-prefix=pt-br",
+      "tags": []
+    },
+    {
+      "name": "Respiração da Flor",
+      "img": "https://www.dragaodejaderpg.com.br/wp-content/uploads/Todas-as-Formas-da-Respiracao-da-Flor-Segunda-Forma-Mikage-Ume.png",
+      "tags": []
+    },
+    {
+      "name": "Respiração dos Insetos",
+      "img": "https://i.pinimg.com/736x/11/ae/2c/11ae2c85f9737670cea2497fc0bcf225.jpg",
+      "tags": []
+    },
+    {
+      "name": "Respiração do Amor",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRariA44peN_kDbrMnuSewGdmGAVlqCtmDC4BYtTAm8zUOx3bfJAb7RB7U&s=10",
+      "ox": 100,
+      "tags": []
+    }
+  ]
+}

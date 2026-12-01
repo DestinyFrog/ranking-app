@@ -1,0 +1,487 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Demon Slayer - Personagens",
+  "topics": [
+    {
+      "name": "Tengen Uzui",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba-fanon/images/f/fe/090bd43370f3c7492dd84ad9f2f41fb5.jpg/revision/latest?cb=20250312230013",
+      "tags": [
+        "Hashira"
+      ]
+    },
+    {
+      "name": "Kyōjurō Rengoku",
+      "img": "https://i.redd.it/6lyq6ovch3ye1.jpeg",
+      "tags": [
+        "Hashira"
+      ]
+    },
+    {
+      "name": "Shinobu Kocho",
+      "img": "https://www.mordeo.org/files/uploads/2025/09/Shinobu-Kocho-Infinity-Castle-Demon-Slayer-Kimetsu-No-Yaiba-950x1689.webp",
+      "oy": 27,
+      "tags": [
+        "Hashira"
+      ]
+    },
+    {
+      "name": "Muichiro Tokito",
+      "img": "https://i.pinimg.com/736x/86/80/7a/86807a09ad0f90d03b4c5680627adc8b.jpg",
+      "oy": 40,
+      "tags": [
+        "Hashira"
+      ]
+    },
+    {
+      "name": "Sanemi Shinazegawa",
+      "img": "https://kimetsudle.net/_next/image?url=%2Fimages%2Fcharacters%2Fsanemi-shinazugawa.webp&w=1920&q=75",
+      "tags": [
+        "Hashira"
+      ]
+    },
+    {
+      "name": "Genya Shinazegawa",
+      "img": "https://static.wikia.nocookie.net/xenonpersonalproject/images/4/44/1637c008cb7a3be4e0955af2d036388a.jpg/revision/latest?cb=20251228132757",
+      "tags": []
+    },
+    {
+      "name": "Obanai Iguro",
+      "img": "https://i.pinimg.com/236x/f1/9c/ca/f19ccad6467a8eaa7a8e730e5bced699.jpg",
+      "tags": [
+        "Hashira"
+      ]
+    },
+    {
+      "name": "Mitsuri Kanroji",
+      "img": "https://i.pinimg.com/736x/3e/fb/b8/3efbb898094aa9c97e05f98a32a3e407.jpg",
+      "tags": [
+        "Hashira"
+      ]
+    },
+    {
+      "name": "Giyu Tomioka",
+      "img": "https://i.pinimg.com/736x/42/d7/59/42d759e0e6562f5be015574258ae8159.jpg",
+      "oy": 40,
+      "tags": [
+        "Hashira"
+      ]
+    },
+    {
+      "name": "Gyomei Himejima",
+      "img": "https://static.wikia.nocookie.net/xenonpersonalproject/images/4/42/Gyomei_against_keeping_nezuko_alive.png/revision/latest/thumbnail/width/360/height/360?cb=20260516153152",
+      "tags": [
+        "Hashira"
+      ]
+    },
+    {
+      "name": "Tanjiro Kamado",
+      "img": "https://i.pinimg.com/736x/1c/d4/dc/1cd4dc23b0863248807e3d9b69de1f01.jpg",
+      "tags": []
+    },
+    {
+      "name": "Nezuko Kamado",
+      "img": "https://preview.redd.it/nezuko-through-the-seasons-still-wondering-if-shes-in-the-v0-229p2k2yj7ad1.jpg?width=602&format=pjpg&auto=webp&s=c15dfbf8f5ffdb29f76474570f2092c7f150cd33",
+      "tags": []
+    },
+    {
+      "name": "Kanao Tsuyuri",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-ujkF8dKcJeyG6rEZpPN3Kf8MRBh2NzQcmYXg1yoMvg&s=10",
+      "tags": []
+    },
+    {
+      "name": "Inosuke Hashibira",
+      "img": "https://ovicio.com.br/wp-content/uploads/2025/04/20250418-demon-slayer-castelo-infinito-inosuke-ovicio.webp",
+      "tags": []
+    },
+    {
+      "name": "Zenitsu Agatsuma",
+      "img": "https://i.pinimg.com/736x/28/85/36/28853647205684eaa9cb634b0e2785fa.jpg",
+      "tags": []
+    },
+    {
+      "name": "Yuichiro Tokito",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/6/66/Yuichiro_Tokito_%28Anime%29.png/revision/latest?cb=20230529030232",
+      "tags": []
+    },
+    {
+      "name": "Sabito",
+      "img": "https://i.redd.it/tu2bwqqn0px61.jpg",
+      "tags": []
+    },
+    {
+      "name": "Makomo",
+      "img": "https://i.pinimg.com/736x/40/72/0c/40720c8b5f815b19f567246b8b9b46cf.jpg",
+      "tags": []
+    },
+    {
+      "name": "Sakonji Urokodaki",
+      "img": "https://metagalaxia.com.br/wp-content/uploads/2019/10/Os-Personagens-de-Demon-Slayer-Kimetsu-no-Yaiba-urokodaki.jpg",
+      "tags": []
+    },
+    {
+      "name": "Hotaru Haganezuka",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba-makuai/images/e/ee/Hotaru_recognizing_Tanjiro_as_a_Child_of_Brightness.jpg/revision/latest?cb=20230825070937",
+      "tags": []
+    },
+    {
+      "name": "Kanae Kocho",
+      "img": "https://preview.redd.it/why-can-kanae-and-kanao-cut-demons-heads-but-not-shinobu-v0-sjfd30is0csc1.jpeg?auto=webp&s=3dface89cc9ce796ee06dc2dbe6e88d8979b4d27",
+      "zoom": 1.5,
+      "ox": 17,
+      "oy": 6,
+      "tags": []
+    },
+    {
+      "name": "Gyutaro",
+      "img": "https://www.quadrorama.com.br/wp-content/uploads/2022/06/gua-a799938f.png",
+      "tags": [
+        "lua superior",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Daki",
+      "img": "https://i.redd.it/s8z0gb768xrc1.jpeg",
+      "tags": [
+        "demônio"
+      ]
+    },
+    {
+      "name": "Gyokko",
+      "img": "https://gbaike-image.cdn.bcebos.com/91529822720e0cf3d7ca281ade1ee51fbe096a637c83/91529822720e0cf3d7ca281ade1ee51fbe096a637c83_1_1?x-bce-process=image/format,f_auto",
+      "tags": [
+        "lua superior",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Hantengu",
+      "img": "https://preview.redd.it/how-powerful-is-hantengu-really-v0-ro0p46lr231e1.jpeg?auto=webp&s=0329f9bbde65961fd12ed7663a258e426c08b93f",
+      "tags": [
+        "lua superior",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Akaza",
+      "img": "https://ovicio.com.br/wp-content/uploads/2025/09/20250920-akaza-ovicio-555x555.jpg",
+      "tags": [
+        "lua superior",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Douma",
+      "img": "https://i.redd.it/3uo87ucca8vf1.jpeg",
+      "tags": [
+        "lua superior",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Kokushibo",
+      "img": "https://i.pinimg.com/736x/90/08/8f/90088f0e6b5bb90c380725dcf854b41c.jpg",
+      "tags": [
+        "lua superior",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Muzan",
+      "img": "https://i.redd.it/9mvxj7cym2mb1.jpg",
+      "tags": [
+        "demônio"
+      ]
+    },
+    {
+      "name": "Kaigaku",
+      "img": "https://preview.redd.it/what-do-you-guys-think-of-kaigaku-v0-hualmomuy5wf1.jpeg?auto=webp&s=a433928ace1e9cc309c618ec631a1f46198798a9",
+      "tags": [
+        "lua superior",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Nakime",
+      "img": "https://preview.redd.it/how-nakime-eats-in-the-castle-this-is-a-theory-v0-wojhgwncl7rf1.jpeg?auto=webp&s=1f724bd8c4cf3a9346aaa08d2b2fd4f38c028f24",
+      "tags": [
+        "lua superior",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Enmu",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCfiOjJWFH7nI4t_DqPK3S_qCoWYqiHFwi3LXHTuG23kJjcarFCx_swak&s=10",
+      "tags": [
+        "lua inferior",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Wakuraba",
+      "img": "https://i.pinimg.com/474x/4e/fa/83/4efa83528f12473ba657566d3ee87a4b.jpg",
+      "tags": [
+        "lua inferior",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Rokuro",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/5/5a/Rokuro_called_in_the_Dimentional_Infinity_Fortress.png/revision/latest/scale-to-width/360?cb=20200303201145",
+      "oy": 36,
+      "tags": [
+        "lua inferior",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Mukago",
+      "img": "https://i.pinimg.com/474x/e2/16/96/e216967636f0e16e05aacda3e58b4f63.jpg",
+      "tags": [
+        "lua inferior",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Kyogai",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/d/db/Kyogai.png/revision/latest?cb=20191023121412",
+      "tags": [
+        "lua inferior",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Rui",
+      "img": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2022/09/demon-slayer-rui-header.jpg?w=1200&h=900&fit=crop",
+      "tags": [
+        "lua inferior",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Pai Aranha",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/d/dc/Father_looking_for_Inosuke.png/revision/latest/scale-to-width-down/268?cb=20190803164915",
+      "tags": [
+        "demônio"
+      ]
+    },
+    {
+      "name": "Mãe Aranha",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/e/e1/Spider_Demon_%28Mother%29_Anime.png/revision/latest/scale-to-width-down/1000?cb=20190720170548",
+      "zoom": 1.2,
+      "ox": 58,
+      "tags": [
+        "demônio"
+      ]
+    },
+    {
+      "name": "Filho Aranha",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/c/c8/Spider_Demon_%28Son%29_anime.png/revision/latest/scale-to-width-down/1000?cb=20190727171155",
+      "tags": [
+        "demônio"
+      ]
+    },
+    {
+      "name": "Irmã Aranha",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/9/9b/Spider_Demon_%28Daughter%29_Anime.png/revision/latest/scale-to-width-down/1000?cb=20190720170003",
+      "tags": [
+        "demônio"
+      ]
+    },
+    {
+      "name": "Murata",
+      "img": "https://i.pinimg.com/736x/b2/5a/93/b25a9363191da411a9e1409d64596d5c.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kagaya Ubuyashiki",
+      "img": "https://br.web.img3.acsta.net/img/cb/60/cb60df8069cfc9478926ad1fde3f5060.jpg",
+      "tags": []
+    },
+    {
+      "name": "Shinjoru Rengoku",
+      "img": "https://i.pinimg.com/736x/b1/47/23/b1472349d85d0925e4e490fe0e4c2273.jpg",
+      "tags": []
+    },
+    {
+      "name": "Tamayo",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/5/54/Tamayo_no_anime.png/revision/latest?cb=20231126062623&path-prefix=pt-br",
+      "tags": []
+    },
+    {
+      "name": "Yushiro",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/0/01/Yushiro_Anime.png/revision/latest?cb=20230803171100",
+      "tags": []
+    },
+    {
+      "name": "Susamaru",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/d/de/Susamaru_anime.png/revision/latest?cb=20190525170709",
+      "tags": [
+        "demônio"
+      ]
+    },
+    {
+      "name": "Yahaba",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/3/37/Yahaba_Profile.png/revision/latest?cb=20190525170733",
+      "ox": 27,
+      "tags": [
+        "demônio"
+      ]
+    },
+    {
+      "name": "Kanata Ubuyashiki",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/6/6e/Kanata_anime.png/revision/latest?cb=20190713175822",
+      "tags": []
+    },
+    {
+      "name": "Kuina Ubuyashiki",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/5/59/Kuina_%28Anime%29.png/revision/latest?cb=20251106171351",
+      "tags": []
+    },
+    {
+      "name": "Kiriya Ubuyashiki",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/a/ae/Successor_Kiriya_anime.png/revision/latest?cb=20250826052734",
+      "tags": []
+    },
+    {
+      "name": "Amane Ubuyashiki",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/e/e0/Amane_Ubuyashiki_%28Anime%29.png/revision/latest/scale-to-width-down/1000?cb=20230605033626",
+      "tags": []
+    },
+    {
+      "name": "Hinaki Ubuyashiki",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/8/88/Hinaki_anime.png/revision/latest?cb=20191022130545",
+      "tags": []
+    },
+    {
+      "name": "Nichika Ubuyashiki",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/2/2a/Nichika_anime.png/revision/latest?cb=20190831170514",
+      "tags": []
+    },
+    {
+      "name": "Jigoro Kuwajima",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/5/58/Jigoro_anime.png/revision/latest/scale-to-width-down/1000?cb=20190727172303",
+      "tags": [
+        "hashira"
+      ]
+    },
+    {
+      "name": "Yoriichi Tsugikuni",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/0/08/Yoriichi_Tsugikuni_%28Anime%29.png/revision/latest/scale-to-width-down/1000?cb=20230411022113",
+      "tags": []
+    },
+    {
+      "name": "Aoi Kanzaki",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/6/63/Aoi_anime_design.png/revision/latest?cb=20211028201139",
+      "zoom": 1.8,
+      "tags": []
+    },
+    {
+      "name": "Demônio das Mãos",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/3/3e/Hand_Demon_about_to_kill_Sabito.png/revision/latest/scale-to-width-down/1000?cb=20190427171611",
+      "tags": [
+        "demônio"
+      ]
+    },
+    {
+      "name": "Demônio do Pântano",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/8/8b/Swamp_Demon.png/revision/latest/scale-to-width-down/1000?cb=20190511165001",
+      "tags": [
+        "demônio"
+      ]
+    },
+    {
+      "name": "Demônio da Língua",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/c/ca/Tongue_Demon.png/revision/latest/scale-to-width-down/1000?cb=20190622174326",
+      "tags": [
+        "demônio"
+      ]
+    },
+    {
+      "name": "Kamanue",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/d/de/Kamanue_called_in_the_Dimentional_Infinity_Fortress.png/revision/latest?cb=20230412053816",
+      "tags": [
+        "lua inferior",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Demônio sem Cabeça",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/0/01/Headless_Demon_Anime.png/revision/latest/scale-to-width-down/1000?cb=20251206090549",
+      "tags": [
+        "demônio"
+      ]
+    },
+    {
+      "name": "Kotetsu",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/f/fb/Kotetsu_Anime.png/revision/latest/scale-to-width-down/1000?cb=20230501115919",
+      "tags": []
+    },
+    {
+      "name": "Sumi Nakahara",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/e/e7/Sumi_body_anime.png/revision/latest/scale-to-width-down/1000?cb=20200302070551",
+      "tags": []
+    },
+    {
+      "name": "Kiyo Terauchi",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/9/95/Kiyo_body_anime.png/revision/latest/scale-to-width-down/1000?cb=20200302000544",
+      "tags": []
+    },
+    {
+      "name": "Naho Takada",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/3/3f/Naho_body_anime.png/revision/latest?cb=20200302003308",
+      "tags": []
+    },
+    {
+      "name": "Hinatsuru",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/1/17/Hinatsuru_prepares_to_fire_a_barrage_of_Kunai_at_Gyutaro.png/revision/latest?cb=20220124130041",
+      "tags": []
+    },
+    {
+      "name": "Makio",
+      "img": "https://static.wikia.nocookie.net/kamenriderfanfiction/images/d/d2/Makio.jpg/revision/latest?cb=20220326073233",
+      "tags": []
+    },
+    {
+      "name": "Suma",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/7/7d/Suma_no_Anime.png/revision/latest?cb=20240217234610&path-prefix=pt-br",
+      "tags": []
+    },
+    {
+      "name": "Tanjuro Kamado",
+      "img": "https://criticalhits.com.br/wp-content/uploads/2022/06/3fbf3e757dd643d37c2dcd6af2aaf0050f9b0525-2422x1328-1.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kie Kamado",
+      "img": "https://preview.redd.it/i-cant-be-the-only-one-who-thinks-tanjiros-mom-and-v0-vwjuwg7l73i81.jpg?width=540&format=pjpg&auto=webp&s=6d08d2607588bd8d853b38ee70877afa84a006f1",
+      "tags": []
+    },
+    {
+      "name": "Takeo Kamado",
+      "img": "https://i.pinimg.com/736x/a3/9b/e0/a39be0f921cac96220d5936b4b65b8f6.jpg",
+      "tags": []
+    },
+    {
+      "name": "Hanako Kamado",
+      "img": "https://i.pinimg.com/736x/77/9d/ee/779dee539d6d9696efbcb31d46a48210.jpg",
+      "tags": []
+    },
+    {
+      "name": "Shigeru Kamado",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/0/05/Shigeru_Kamado_anime.png/revision/latest?cb=20190406195154",
+      "tags": []
+    },
+    {
+      "name": "Rokuta Kamado",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/6/67/Rokuta_Kamado_anime.png/revision/latest?cb=20220415173534",
+      "tags": []
+    },
+    {
+      "name": "Yoriichi Tipo Zero",
+      "img": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/3/36/Yoriichi_Type_Zero_%28Anime%29.png/revision/latest?cb=20240227165501",
+      "tags": []
+    }
+  ]
+}

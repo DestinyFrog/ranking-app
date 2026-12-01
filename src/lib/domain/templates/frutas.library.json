@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Frutas",
+  "topics": [
+    {
+      "name": "Pera",
+      "img": "https://images.tcdn.com.br/img/img_prod/450860/muda_de_pera_d_agua_ou_europeia_1m_enxertada_676_1_20190611093602.jpg",
+      "tags": []
+    },
+    {
+      "name": "Maçã",
+      "img": "https://naturalterra.vtexassets.com/arquivos/ids/171239/Maca-Red-Unidade.jpg?v=639071209638270000",
+      "tags": []
+    },
+    {
+      "name": "Uva Verde",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvbcWzLUKQBInIAEgeoLxGZgMbkbOooEwAqpjACPFISald_pUNf-tC088&s=10",
+      "tags": []
+    },
+    {
+      "name": "Uva Roxa",
+      "img": "https://edge.osuper.com.br/2zXN1i32w2nekdx3Z0pqB2G-rR4=/1600x0/smart/https://osuper-ecommerce-superwillner.s3.sa-east-1.amazonaws.com/d41eca91-uva-roxa.jpg",
+      "tags": []
+    },
+    {
+      "name": "Melão Amarelo",
+      "img": "https://www.proativaalimentos.com.br/image/cache/catalog/img_prod/melaoamarelo1_502698640_jpg_1024x1024[1]-1000x1000.jpg",
+      "tags": []
+    },
+    {
+      "name": "Morango",
+      "img": "https://media.istockphoto.com/id/1157946861/pt/foto/red-berry-strawberry-isolated.jpg?s=612x612&w=0&k=20&c=7dkq_6UbPDxCxSq9qb_fDpUT0WReuoZ1xWErUIGoYmg=",
+      "tags": []
+    },
+    {
+      "name": "Amora",
+      "img": "https://vasoeflor.cdn.magazord.com.br/img/2024/01/produto/2044/amora-fundo-branco.jpg?ims=fit-in/800x800/filters:fill(white)",
+      "tags": []
+    },
+    {
+      "name": "Framboesa",
+      "img": "https://cdn.awsli.com.br/600x450/18/18885/produto/186343264/118f613e9c.jpg",
+      "tags": []
+    },
+    {
+      "name": "Jabuticaba",
+      "img": "https://cdn.awsli.com.br/1982/1982052/produto/138727749/698ade6cae.jpg",
+      "tags": []
+    },
+    {
+      "name": "Banana",
+      "img": "https://media.istockphoto.com/id/1291262112/pt/foto/banana.jpg?s=612x612&w=0&k=20&c=MMisuDEjqQ1C2UkO6AfhEFNgOG3X6RG6Q2Ruhz6WtVQ=",
+      "tags": []
+    },
+    {
+      "name": "Laranja",
+      "img": "https://bretas.vtexassets.com/arquivos/ids/187201-800-auto?v=638375507959800000&width=800&height=auto&aspect=true",
+      "tags": []
+    },
+    {
+      "name": "Limão",
+      "img": "https://portalzumm.com.br/wp-content/uploads/2025/08/Limao-Tahiti.jpg",
+      "tags": []
+    },
+    {
+      "name": "Maracujá",
+      "img": "https://vasoeflor.cdn.magazord.com.br/img/2022/07/produto/1090/muda-maracuja-acido-90cm.jpg?ims=fit-in/800x800/filters:fill(white)",
+      "tags": []
+    },
+    {
+      "name": "Mamão",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS33VrXpRPpRXCKNO6KwvVWArCxmPd0_9AWRBnARZaI9zn8Fsq8XWYeamQ&s=10",
+      "tags": []
+    },
+    {
+      "name": "Abacate",
+      "img": "https://cdn.awsli.com.br/2500x2500/681/681419/produto/305738835/whatsapp-image-2024-09-23-at-14-50-54-y9ehjeuj8k.jpeg",
+      "tags": []
+    },
+    {
+      "name": "Tomate",
+      "img": "https://www.infoescola.com/wp-content/uploads/2011/01/tomate_345187874.jpg",
+      "tags": []
+    },
+    {
+      "name": "Carambola",
+      "img": "https://cloudfront-us-east-1.images.arcpublishing.com/estadao/3UI65EINIJDJTPJXTJKM44ZQ6M.jpeg",
+      "tags": []
+    },
+    {
+      "name": "Caju",
+      "img": "https://www.jornaldafranca.com.br/wp-content/uploads/2024/01/caju-1-scaled.jpg",
+      "tags": []
+    },
+    {
+      "name": "Seriguela",
+      "img": "https://cdn.awsli.com.br/800x800/18/18885/produto/143407328/1e71f38ec6.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kiwi",
+      "img": "https://cdn.britannica.com/45/126445-050-4C0FA9F6/Kiwi-fruit.jpg",
+      "tags": []
+    },
+    {
+      "name": "Caqui",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdB234c5gnAFE8JONyBti58GMah36LMkzCzLPDgGGqN9e-0a3uSXPLZI4&s=10",
+      "tags": []
+    },
+    {
+      "name": "Coco",
+      "img": "https://s2.static.brasilescola.uol.com.br/be/2024/01/1-exemplar-de-coco-aberto-acompanhado-de-folha-de-palmeira-em-fundo-branco.jpg",
+      "tags": []
+    },
+    {
+      "name": "Melancia",
+      "img": "https://cdn.awsli.com.br/2500x2500/681/681419/produto/314521622/melancia-2-n5w8wts5yx.jpeg",
+      "tags": []
+    },
+    {
+      "name": "Lichia",
+      "img": "https://cdn.awsli.com.br/2500x2500/18/18885/produto/359766/366c96eb5a.jpg",
+      "tags": []
+    },
+    {
+      "name": "Pêssego",
+      "img": "https://hortifrutibr.vtexassets.com/arquivos/ids/173412/Pessego-Nacional-700G.jpg?v=639010597311300000",
+      "tags": []
+    },
+    {
+      "name": "Ameixa",
+      "img": "https://www.infoescola.com/wp-content/uploads/2010/08/ameixa-fruta_645293734-1.jpg",
+      "tags": []
+    },
+    {
+      "name": "Cereja",
+      "img": "https://www.infoescola.com/wp-content/uploads/2009/12/cereja1-450x299.jpg",
+      "tags": []
+    },
+    {
+      "name": "Guaraná",
+      "img": "https://cdn.awsli.com.br/2772/2772039/produto/380196251/guaran-rtviy1d9o1.webp",
+      "tags": []
+    },
+    {
+      "name": "Açai",
+      "img": "https://images.tcdn.com.br/img/img_prod/450860/mudas_de_acai_anao_844_1_20190611093609.jpg",
+      "tags": []
+    },
+    {
+      "name": "Cupuaçu",
+      "img": "https://hortifrutibr.vtexassets.com/arquivos/ids/170035/CUPUACU.jpg?v=638851962716630000",
+      "tags": []
+    },
+    {
+      "name": "Cacau",
+      "img": "https://forbes.com.br/wp-content/uploads/2022/03/agro_cacau_polpa_30mar-22_Gonzalo-Calle-Asprilla_Gettyimages.jpg",
+      "tags": []
+    },
+    {
+      "name": "Graviola",
+      "img": "https://images.tcdn.com.br/img/img_prod/450860/muda_de_graviola_416_1_20190611093552.jpg",
+      "tags": []
+    },
+    {
+      "name": "Jaca",
+      "img": "https://vasoeflor.cdn.magazord.com.br/img/2025/04/produto/2824/imagen-jaca-mole.png?ims=fit-in/800x800/filters:fill(white)",
+      "tags": []
+    },
+    {
+      "name": "Abacaxi",
+      "img": "https://www.proativaalimentos.com.br/image/cache/catalog/img_prod/captura_de_tela_2018-01-22_a_s_11.31.25[1]-1000x1000.png",
+      "tags": []
+    },
+    {
+      "name": "Manga",
+      "img": "https://abrafrutas.org/wp-content/uploads/2023/04/destaque-manga.webp",
+      "tags": []
+    },
+    {
+      "name": "Pitaya",
+      "img": "https://images.tcdn.com.br/img/img_prod/450860/mudas_de_pitaya_branca_estacas_5037_1_326cbd7f6e406746a4fa049f59f445aa.jpg",
+      "tags": []
+    },
+    {
+      "name": "Maçã Verde",
+      "img": "https://bretas.vtexassets.com/arquivos/ids/184231/6571bf4d558925a4e8898057.jpg?v=638375501605370000",
+      "tags": []
+    },
+    {
+      "name": "Acerola",
+      "img": "https://vasoeflor.cdn.magazord.com.br/img/2022/07/produto/1082/muda-acerola-90cm.jpg?ims=fit-in/800x800/filters:fill(white)",
+      "tags": []
+    },
+    {
+      "name": "Physalis",
+      "img": "https://cdn.awsli.com.br/600x450/1348/1348550/produto/191466615/f5972bc8d7.jpg",
+      "tags": []
+    },
+    {
+      "name": "Tâmara",
+      "img": "https://cptstatic.s3.amazonaws.com/imagens/enviadas/materias/materia27793/producao-de-tamaras-germinacao-e-plantio-das-sementes-cpt11.jpg",
+      "tags": []
+    },
+    {
+      "name": "Tamarindo",
+      "img": "https://images.tcdn.com.br/img/img_prod/743239/muda_de_tamarindo_doce_planta_rara_1075_1_e3287f3ecb3699634ca9383331e83fa3.jpg",
+      "tags": []
+    },
+    {
+      "name": "Tangerina",
+      "img": "https://cdn.awsli.com.br/1982/1982052/produto/138705958/607c47a354.jpg",
+      "tags": []
+    },
+    {
+      "name": "Goiaba",
+      "img": "https://cptstatic.s3.amazonaws.com/imagens/enviadas/materias/materia13430/5-dicas-para-produzir-goiabas-de-qualidade-e-de-valor-comercial-cpt11.jpg",
+      "tags": []
+    },
+    {
+      "name": "Atemoia",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqeZv10ADCR13GoosqyChIWPk2wbR8L7cTuF9SY8we6g&s=10",
+      "tags": []
+    },
+    {
+      "name": "Mangostin",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1MrLDNdt90pExHqQQVDNqwKKbM9sZchA4r3cuetN_i_ZwIiTxIXHb6qgN&s=10",
+      "tags": []
+    }
+  ]
+}

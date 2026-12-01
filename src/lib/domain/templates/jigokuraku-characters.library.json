@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Hell's Paradise — Personagens",
+  "topics": [
+    {
+      "name": "Gabimaru",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137260-xmSis8FmwhEE.png",
+      "tags": []
+    },
+    {
+      "name": "Sagiri",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137263-I2krXFEFOHjL.png",
+      "tags": []
+    },
+    {
+      "name": "Choubei Aza",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137269-8sLwiijk0bti.jpg",
+      "tags": []
+    },
+    {
+      "name": "Touma",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137261-lWhxTwLOYLpO.png",
+      "tags": []
+    },
+    {
+      "name": "Yuzuriha",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137270-PTFen9fxyo4H.png",
+      "tags": []
+    },
+    {
+      "name": "Shion",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137267-D3mKSNS6H4o8.png",
+      "tags": []
+    },
+    {
+      "name": "Nurugai",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137262-frEjtAk5zYRV.png",
+      "tags": []
+    },
+    {
+      "name": "Gantetsusai Tamiya",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137264-qmjsYXb6YkX7.png",
+      "tags": []
+    },
+    {
+      "name": "Fuchi",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137268-veVGOk95qa87.jpg",
+      "tags": []
+    },
+    {
+      "name": "Eizen",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b151774-BYqBHZU6mWAQ.jpg",
+      "tags": []
+    },
+    {
+      "name": "Shugen",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b148752-WkhrTfWC7kC8.png",
+      "tags": []
+    },
+    {
+      "name": "Jikka",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b148756-BRSo9v4Rzds2.png",
+      "tags": []
+    },
+    {
+      "name": "Mei",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b148755-KybQKJ8BPh1Q.jpg",
+      "tags": []
+    },
+    {
+      "name": "Tenza",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137265-seGQMLb69BKV.png",
+      "tags": []
+    },
+    {
+      "name": "Senta",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137266-5BQ0RQI2SXjs.png",
+      "tags": []
+    },
+    {
+      "name": "Isuzu",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b151770-kRchCoGLzflU.png",
+      "tags": []
+    },
+    {
+      "name": "Kiyomaru",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b151776-cSAXW38xkM5B.png",
+      "tags": []
+    },
+    {
+      "name": "Rien",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b148754-YBgD5DYoerY3.jpg",
+      "tags": []
+    },
+    {
+      "name": "Yui",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b151771-obZQxZPwjiud.png",
+      "tags": []
+    },
+    {
+      "name": "Ju Fa",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b151772-SvkrizvwLicX.png",
+      "tags": []
+    },
+    {
+      "name": "Ran",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b151773-THqI74IGmHsS.png",
+      "tags": []
+    },
+    {
+      "name": "Zhu Jin",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b151775-1f264MokbLYd.jpg",
+      "tags": []
+    },
+    {
+      "name": "Tao Fa",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b151778-eaLrGLvveKGL.png",
+      "tags": []
+    },
+    {
+      "name": "Gui Fa",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b170488-3YyeY3FGm7Sn.jpg",
+      "tags": []
+    },
+    {
+      "name": "Shija",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b170487-I4NQfboRrqtV.jpg",
+      "tags": []
+    },
+    {
+      "name": "Osa",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b301607-ERwRfX9Ddda3.png",
+      "tags": []
+    },
+    {
+      "name": "Houko",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b305440-nNgZoPz0B2NE.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kumokiri",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b306843-B2eAJ9TCsPaP.png",
+      "tags": []
+    },
+    {
+      "name": "Shokushu Doushi",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b307701-vmr1ov2ZJNaq.jpg",
+      "tags": []
+    },
+    {
+      "name": "Tokugawa Nariyoshi",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b301606-08sCkI5L3d11.png",
+      "tags": []
+    },
+    {
+      "name": "Aoki",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b302050-IX99PePUve0D.jpg",
+      "tags": []
+    },
+    {
+      "name": "Saya",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b306735-z9jqyKEcD2w2.png",
+      "tags": []
+    },
+    {
+      "name": "Kinkakubou",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b306855-fG61hBdkOF2S.png",
+      "tags": []
+    },
+    {
+      "name": "Roushi",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b392486-9cmikT0J7s1E.png",
+      "tags": []
+    }
+  ]
+}

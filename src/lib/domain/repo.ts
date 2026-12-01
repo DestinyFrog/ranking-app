@@ -28,7 +28,7 @@ function materializeNative(t: NativeTemplate): Source {
 		kind: 'native',
 		forkedFrom: null,
 		tags: [],
-		topics: t.topics.map((topic, i) => ({ id: `${t.id}-${i}`, name: topic.name, img: topic.img, tags: [] })),
+		topics: t.topics.map((topic, i) => ({ ...topic, id: `${t.id}-${i}`, tags: topic.tags ?? [] })),
 		createdAt: '1970-01-01T00:00:00.000Z',
 		updatedAt: '1970-01-01T00:00:00.000Z'
 	}

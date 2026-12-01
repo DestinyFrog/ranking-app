@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Frieren e a Jornada para o Além - Personagens",
+  "topics": [
+    {
+      "name": "Frieren",
+      "img": "https://a.storyblok.com/f/178900/1920x1080/a05276b8cd/frieren-episode-2.jpg/m/1200x0/filters:quality(95)format(webp)",
+      "ox": 44,
+      "tags": []
+    },
+    {
+      "name": "Fern",
+      "img": "https://ovicio.com.br/wp-content/uploads/2023/12/20231206-fern-frieren.webp",
+      "tags": []
+    },
+    {
+      "name": "Stark",
+      "img": "https://i.redd.it/d7dapknni6jc1.jpg",
+      "tags": []
+    },
+    {
+      "name": "Himmel",
+      "img": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/03/54ccda3a-3ee9-48b5-8c82-6bcd5058d9ae.jpeg?w=1600&h=900&fit=crop",
+      "tags": []
+    },
+    {
+      "name": "Eisen",
+      "img": "https://us.oricon-group.com/upimg/detail/7000/7327/img660/Frieren_S1EP4-6-Eisen.jpg",
+      "ox": 35,
+      "tags": []
+    },
+    {
+      "name": "Heiter",
+      "img": "https://static.wikia.nocookie.net/frieren/images/8/80/Heiter_-_Pefil_del_anime.png/revision/latest/scale-to-width/360?cb=20250222203902&path-prefix=es",
+      "tags": []
+    },
+    {
+      "name": "Flamme",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfsgahhg5KNTxc6_nMKWsVW0UBQH2SzgfvEjn_XTZY6Ik7c-I9Y_GG57k&s=10",
+      "tags": []
+    },
+    {
+      "name": "Kraft",
+      "img": "https://i.pinimg.com/736x/a1/dd/ba/a1ddbafa3502f08081149fc57719482f.jpg",
+      "tags": []
+    },
+    {
+      "name": "Sein",
+      "img": "https://i.pinimg.com/736x/15/4c/00/154c002e2a133a68e5eb7f8708973fce.jpg",
+      "tags": []
+    },
+    {
+      "name": "Serie",
+      "img": "https://i.redd.it/veciu8vk92vf1.jpeg",
+      "tags": []
+    },
+    {
+      "name": "Methode",
+      "img": "https://i.ytimg.com/vi/j93nv2f3gZk/maxresdefault.jpg",
+      "tags": []
+    },
+    {
+      "name": "Graf Granat",
+      "img": "https://i.pinimg.com/736x/08/be/be/08bebe319127aff5a631ff8b814d21a4.jpg",
+      "tags": []
+    },
+    {
+      "name": "Herói do Sul",
+      "img": "https://preview.redd.it/could-the-hero-of-the-south-have-defeated-the-demon-king-in-v0-x0nc1dctenjg1.jpeg?width=640&crop=smart&auto=webp&s=a9c497773c65be9c04c99f6fa0dade6ac748c367",
+      "tags": []
+    },
+    {
+      "name": "Lecker",
+      "img": "https://fictionhorizon.com/wp-content/uploads/2024/02/Lecker-1.jpg",
+      "ox": 41,
+      "tags": []
+    },
+    {
+      "name": "Denken",
+      "img": "https://i.pinimg.com/736x/12/6b/3a/126b3addb9cdefe45b9e587ac7d25c88.jpg",
+      "tags": []
+    },
+    {
+      "name": "Genau",
+      "img": "https://static.wikia.nocookie.net/frieren/images/0/05/Genau%27s_introduction_EP18.png/revision/latest?cb=20250102053322",
+      "ox": 47,
+      "tags": []
+    },
+    {
+      "name": "Übel",
+      "img": "https://i.pinimg.com/236x/db/de/ec/dbdeec05a7273ee22cd228faf1381b2e.jpg",
+      "tags": []
+    },
+    {
+      "name": "Lernen",
+      "img": "https://cdn.myanimelist.net/images/characters/2/535549.jpg",
+      "ox": 32,
+      "tags": []
+    },
+    {
+      "name": "Sense",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCRNyc4zsOmpdfB3ZDl85W24UvLep4Pt09bEpinv2uN8a7GEbFONkA0QM&s=10",
+      "tags": []
+    },
+    {
+      "name": "Falsch",
+      "img": "https://static.wikia.nocookie.net/frieren/images/f/f8/Falsch_anime_profile.png/revision/latest?cb=20240305212431",
+      "tags": []
+    },
+    {
+      "name": "Land",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMnfCQqyEWDWVtnwIrXz3DgTlOaSUyuoWBcM9XLFP4pKhr4l2Utvt99-Jq&s=10",
+      "tags": []
+    },
+    {
+      "name": "Burg",
+      "img": "https://cdn.myanimelist.net/images/characters/4/541583.jpg",
+      "tags": []
+    },
+    {
+      "name": "Wirbel",
+      "img": "https://i.pinimg.com/736x/bf/b2/46/bfb2467d7a4639581be6a4505c44fc4f.jpg",
+      "tags": []
+    },
+    {
+      "name": "Lawine",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4YS5BAkNy188AyahtzaM5aOaQgmtdlB9q109BOodUd15jCMjyAzssbQg&s=10",
+      "tags": []
+    },
+    {
+      "name": "Lugner",
+      "img": "https://upload-os-bbs.hoyolab.com/upload/2025/01/17/384215293/9c5d223faf2863725aa0cb8eddf6ce48_2221620538419752250.webp?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70",
+      "tags": []
+    },
+    {
+      "name": "Kanne",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8YA5hwsoQxdCUK6LgrYlirJbwLavT-kwoRDiCE5JMeuObSqnm1q62ipo&s=10",
+      "tags": []
+    },
+    {
+      "name": "Scharf",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkLouVLmhM_XMb9-2dqfc3g4gW6swIpHKca3nrDUr_2-ViVfHfesy83UY&s=10",
+      "tags": []
+    },
+    {
+      "name": "Ehre",
+      "img": "https://static.wikia.nocookie.net/frieren/images/4/41/Ehre_gets_restrained_by_Sorganeil_EP23.png/revision/latest?cb=20240316063756",
+      "tags": []
+    },
+    {
+      "name": "Richter",
+      "img": "https://i.pinimg.com/736x/cc/8e/74/cc8e7497d868a5c76b97e9d269f20e11.jpg",
+      "tags": []
+    },
+    {
+      "name": "Laufen",
+      "img": "https://static.wikia.nocookie.net/frieren/images/5/55/Laufen_confronts_the_second_party_EP20.png/revision/latest?cb=20240225005603",
+      "tags": []
+    },
+    {
+      "name": "Edel",
+      "img": "https://i.redd.it/8jj285szzlkd1.png",
+      "tags": []
+    },
+    {
+      "name": "Blei",
+      "img": "https://static.wikia.nocookie.net/frieren/images/b/b8/Blei_anime_profile.png/revision/latest?cb=20240316152525",
+      "tags": []
+    },
+    {
+      "name": "Dünste",
+      "img": "https://cdn.anisearch.com/images/character/cover/123/123842_400.webp",
+      "tags": []
+    },
+    {
+      "name": "Aura",
+      "img": "https://cdn.rafled.com/anime-icons/images/9KPq1BFpwYoVUerVGEnO1RUrmRKxDgUC.jpg",
+      "tags": [
+        "demônio"
+      ]
+    },
+    {
+      "name": "Revolte",
+      "img": "https://animerants.net/wp-content/uploads/2026/03/frieren-second-season-episode-07-revolte-vs-stark-and-genau-copy-1.png?w=1024",
+      "tags": []
+    },
+    {
+      "name": "Qual",
+      "img": "https://i.redd.it/serie-vs-qual-v0-0e0t7o9y66eh1.jpg?width=1920&format=pjpg&auto=webp&s=bdffab7bad8fab9f34485b9bf2edef26f0ed0a3d",
+      "tags": []
+    },
+    {
+      "name": "Linie",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc4rQy7DRrtMYqxxeAqYBTUvLNs0rDxqdDZBru4B3pbcvNjLE6HjwiVqr7&s=10",
+      "tags": []
+    },
+    {
+      "name": "Draht",
+      "img": "https://i.pinimg.com/736x/40/bc/bd/40bcbd6eee48e57881c3e0396a75e82d.jpg",
+      "tags": []
+    },
+    {
+      "name": "Demônio da Espada",
+      "img": "https://static.wikia.nocookie.net/villains/images/1/1e/Frieren_anime_Season_2_episode_2_Sword_Demon.webp/revision/latest?cb=20260225020120",
+      "tags": []
+    },
+    {
+      "name": "Voll",
+      "img": "https://seinenrider.wordpress.com/wp-content/uploads/2023/12/old-man-voll.jpeg?w=1024",
+      "tags": []
+    },
+    {
+      "name": "Fass",
+      "img": "https://static.wikia.nocookie.net/frieren/images/0/09/Fass_anime_portrait.png/revision/latest?cb=20260213183857",
+      "tags": []
+    },
+    {
+      "name": "Gehen",
+      "img": "https://i.redd.it/2bupbsnbjmih1.jpeg",
+      "ox": 69,
+      "tags": []
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Gurren Lagann — Personagens",
+  "topics": [
+    {
+      "name": "Simon",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2257-jnalsdnIX1vN.jpg",
+      "tags": []
+    },
+    {
+      "name": "Youko Littner",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2063-7BKqQbrhtDD2.png",
+      "tags": []
+    },
+    {
+      "name": "Kamina",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2075-sWb5Xz76JWdX.png",
+      "tags": []
+    },
+    {
+      "name": "Nia Teppelin",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2761-FmSJGaW9WzYZ.png",
+      "tags": []
+    },
+    {
+      "name": "Leeron Littner",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/2376.jpg",
+      "tags": []
+    },
+    {
+      "name": "Rossiu Adai",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/2377-b95gEhI6Udqq.png",
+      "tags": []
+    },
+    {
+      "name": "Viral",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/n2378-UcNU2Pm8MlB9.png",
+      "tags": []
+    },
+    {
+      "name": "Adiane",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/3404.jpg",
+      "tags": []
+    },
+    {
+      "name": "Cytomander",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/3430.jpg",
+      "tags": []
+    },
+    {
+      "name": "Guame",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/3431.jpg",
+      "tags": []
+    },
+    {
+      "name": "Gimmy Adai",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/3432.jpg",
+      "tags": []
+    },
+    {
+      "name": "Darry Adai",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/3433.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kittan Bachika",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b3434-ahdOsb4rwsCV.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kiyoh Bachika",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/3435.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kinon Bachika",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/3436.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kiyal Bachika",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/3437.jpg",
+      "tags": []
+    },
+    {
+      "name": "Boota",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/4700.jpg",
+      "tags": []
+    },
+    {
+      "name": "Anti-Spiral",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b5115-Aph7LPvS4LvR.png",
+      "tags": []
+    },
+    {
+      "name": "Lordgenome",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/5118.jpg",
+      "tags": []
+    },
+    {
+      "name": "Koko-jii",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/8037.jpg",
+      "tags": []
+    },
+    {
+      "name": "Artenborough Cortich",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/10358.jpg",
+      "tags": []
+    },
+    {
+      "name": "Leyte Jokin",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/11170.jpg",
+      "tags": []
+    },
+    {
+      "name": "Thymilph",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/13598.jpg",
+      "tags": []
+    },
+    {
+      "name": "Magin",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/16432.jpg",
+      "tags": []
+    },
+    {
+      "name": "Zoushi Kanai",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/18639.jpg",
+      "tags": []
+    },
+    {
+      "name": "Gabal Docker",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/18640.jpg",
+      "tags": []
+    },
+    {
+      "name": "Kid Coega",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/18641.jpg",
+      "tags": []
+    },
+    {
+      "name": "Iraak Coega",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/18642.jpg",
+      "tags": []
+    },
+    {
+      "name": "Tetsukan Littner",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/18643.jpg",
+      "tags": []
+    },
+    {
+      "name": "Dayakka Littner",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b18644-BCb3J5spW3hq.jpg",
+      "tags": []
+    },
+    {
+      "name": "Jorgun Bakusa",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/18645.jpg",
+      "tags": []
+    },
+    {
+      "name": "Balinbow Bakusa",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/18646.jpg",
+      "tags": []
+    },
+    {
+      "name": "Makken Jokin",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/18647.jpg",
+      "tags": []
+    },
+    {
+      "name": "Cybela Kuto",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/18678.jpg",
+      "tags": []
+    },
+    {
+      "name": "Guinble Kaito",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/18679.jpg",
+      "tags": []
+    },
+    {
+      "name": "Anne Littner",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/26914.jpg",
+      "tags": []
+    },
+    {
+      "name": "Memu",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/31075.jpg",
+      "tags": []
+    },
+    {
+      "name": "Narrator",
+      "img": "https://s4.anilist.co/file/anilistcdn/character/large/b36309-6KM0riV4lqfN.jpg",
+      "tags": []
+    }
+  ]
+}

@@ -1,0 +1,1257 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Países — Bandeiras",
+  "topics": [
+    {
+      "name": "Afghanistan",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_the_Taliban.svg",
+      "tags": []
+    },
+    {
+      "name": "Åland Islands",
+      "img": "https://flagcdn.com/ax.svg",
+      "tags": []
+    },
+    {
+      "name": "Albania",
+      "img": "https://flagcdn.com/al.svg",
+      "tags": []
+    },
+    {
+      "name": "Algeria",
+      "img": "https://flagcdn.com/dz.svg",
+      "tags": []
+    },
+    {
+      "name": "American Samoa",
+      "img": "https://flagcdn.com/as.svg",
+      "tags": []
+    },
+    {
+      "name": "Andorra",
+      "img": "https://flagcdn.com/ad.svg",
+      "tags": []
+    },
+    {
+      "name": "Angola",
+      "img": "https://flagcdn.com/ao.svg",
+      "tags": []
+    },
+    {
+      "name": "Anguilla",
+      "img": "https://flagcdn.com/ai.svg",
+      "tags": []
+    },
+    {
+      "name": "Antarctica",
+      "img": "https://flagcdn.com/aq.svg",
+      "tags": []
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "img": "https://flagcdn.com/ag.svg",
+      "tags": []
+    },
+    {
+      "name": "Argentina",
+      "img": "https://flagcdn.com/ar.svg",
+      "tags": []
+    },
+    {
+      "name": "Armenia",
+      "img": "https://flagcdn.com/am.svg",
+      "tags": []
+    },
+    {
+      "name": "Aruba",
+      "img": "https://flagcdn.com/aw.svg",
+      "tags": []
+    },
+    {
+      "name": "Australia",
+      "img": "https://flagcdn.com/au.svg",
+      "tags": []
+    },
+    {
+      "name": "Austria",
+      "img": "https://flagcdn.com/at.svg",
+      "tags": []
+    },
+    {
+      "name": "Azerbaijan",
+      "img": "https://flagcdn.com/az.svg",
+      "tags": []
+    },
+    {
+      "name": "Bahamas",
+      "img": "https://flagcdn.com/bs.svg",
+      "tags": []
+    },
+    {
+      "name": "Bahrain",
+      "img": "https://flagcdn.com/bh.svg",
+      "tags": []
+    },
+    {
+      "name": "Bangladesh",
+      "img": "https://flagcdn.com/bd.svg",
+      "tags": []
+    },
+    {
+      "name": "Barbados",
+      "img": "https://flagcdn.com/bb.svg",
+      "tags": []
+    },
+    {
+      "name": "Belarus",
+      "img": "https://flagcdn.com/by.svg",
+      "tags": []
+    },
+    {
+      "name": "Belgium",
+      "img": "https://flagcdn.com/be.svg",
+      "tags": []
+    },
+    {
+      "name": "Belize",
+      "img": "https://flagcdn.com/bz.svg",
+      "tags": []
+    },
+    {
+      "name": "Benin",
+      "img": "https://flagcdn.com/bj.svg",
+      "tags": []
+    },
+    {
+      "name": "Bermuda",
+      "img": "https://flagcdn.com/bm.svg",
+      "tags": []
+    },
+    {
+      "name": "Bhutan",
+      "img": "https://flagcdn.com/bt.svg",
+      "tags": []
+    },
+    {
+      "name": "Bolivia (Plurinational State of)",
+      "img": "https://flagcdn.com/bo.svg",
+      "tags": []
+    },
+    {
+      "name": "Bonaire, Sint Eustatius and Saba",
+      "img": "https://flagcdn.com/bq.svg",
+      "tags": []
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "img": "https://flagcdn.com/ba.svg",
+      "tags": []
+    },
+    {
+      "name": "Botswana",
+      "img": "https://flagcdn.com/bw.svg",
+      "tags": []
+    },
+    {
+      "name": "Bouvet Island",
+      "img": "https://flagcdn.com/bv.svg",
+      "tags": []
+    },
+    {
+      "name": "Brazil",
+      "img": "https://flagcdn.com/br.svg",
+      "tags": []
+    },
+    {
+      "name": "British Indian Ocean Territory",
+      "img": "https://flagcdn.com/io.svg",
+      "tags": []
+    },
+    {
+      "name": "United States Minor Outlying Islands",
+      "img": "https://flagcdn.com/um.svg",
+      "tags": []
+    },
+    {
+      "name": "Virgin Islands (British)",
+      "img": "https://flagcdn.com/vg.svg",
+      "tags": []
+    },
+    {
+      "name": "Virgin Islands (U.S.)",
+      "img": "https://flagcdn.com/vi.svg",
+      "tags": []
+    },
+    {
+      "name": "Brunei Darussalam",
+      "img": "https://flagcdn.com/bn.svg",
+      "tags": []
+    },
+    {
+      "name": "Bulgaria",
+      "img": "https://flagcdn.com/bg.svg",
+      "tags": []
+    },
+    {
+      "name": "Burkina Faso",
+      "img": "https://flagcdn.com/bf.svg",
+      "tags": []
+    },
+    {
+      "name": "Burundi",
+      "img": "https://flagcdn.com/bi.svg",
+      "tags": []
+    },
+    {
+      "name": "Cambodia",
+      "img": "https://flagcdn.com/kh.svg",
+      "tags": []
+    },
+    {
+      "name": "Cameroon",
+      "img": "https://flagcdn.com/cm.svg",
+      "tags": []
+    },
+    {
+      "name": "Canada",
+      "img": "https://flagcdn.com/ca.svg",
+      "tags": []
+    },
+    {
+      "name": "Cabo Verde",
+      "img": "https://flagcdn.com/cv.svg",
+      "tags": []
+    },
+    {
+      "name": "Cayman Islands",
+      "img": "https://flagcdn.com/ky.svg",
+      "tags": []
+    },
+    {
+      "name": "Central African Republic",
+      "img": "https://flagcdn.com/cf.svg",
+      "tags": []
+    },
+    {
+      "name": "Chad",
+      "img": "https://flagcdn.com/td.svg",
+      "tags": []
+    },
+    {
+      "name": "Chile",
+      "img": "https://flagcdn.com/cl.svg",
+      "tags": []
+    },
+    {
+      "name": "China",
+      "img": "https://flagcdn.com/cn.svg",
+      "tags": []
+    },
+    {
+      "name": "Christmas Island",
+      "img": "https://flagcdn.com/cx.svg",
+      "tags": []
+    },
+    {
+      "name": "Cocos (Keeling) Islands",
+      "img": "https://flagcdn.com/cc.svg",
+      "tags": []
+    },
+    {
+      "name": "Colombia",
+      "img": "https://flagcdn.com/co.svg",
+      "tags": []
+    },
+    {
+      "name": "Comoros",
+      "img": "https://flagcdn.com/km.svg",
+      "tags": []
+    },
+    {
+      "name": "Congo",
+      "img": "https://flagcdn.com/cg.svg",
+      "tags": []
+    },
+    {
+      "name": "Congo (Democratic Republic of the)",
+      "img": "https://flagcdn.com/cd.svg",
+      "tags": []
+    },
+    {
+      "name": "Cook Islands",
+      "img": "https://flagcdn.com/ck.svg",
+      "tags": []
+    },
+    {
+      "name": "Costa Rica",
+      "img": "https://flagcdn.com/cr.svg",
+      "tags": []
+    },
+    {
+      "name": "Croatia",
+      "img": "https://flagcdn.com/hr.svg",
+      "tags": []
+    },
+    {
+      "name": "Cuba",
+      "img": "https://flagcdn.com/cu.svg",
+      "tags": []
+    },
+    {
+      "name": "Curaçao",
+      "img": "https://flagcdn.com/cw.svg",
+      "tags": []
+    },
+    {
+      "name": "Cyprus",
+      "img": "https://flagcdn.com/cy.svg",
+      "tags": []
+    },
+    {
+      "name": "Czech Republic",
+      "img": "https://flagcdn.com/cz.svg",
+      "tags": []
+    },
+    {
+      "name": "Denmark",
+      "img": "https://flagcdn.com/dk.svg",
+      "tags": []
+    },
+    {
+      "name": "Djibouti",
+      "img": "https://flagcdn.com/dj.svg",
+      "tags": []
+    },
+    {
+      "name": "Dominica",
+      "img": "https://flagcdn.com/dm.svg",
+      "tags": []
+    },
+    {
+      "name": "Dominican Republic",
+      "img": "https://flagcdn.com/do.svg",
+      "tags": []
+    },
+    {
+      "name": "Ecuador",
+      "img": "https://flagcdn.com/ec.svg",
+      "tags": []
+    },
+    {
+      "name": "Egypt",
+      "img": "https://flagcdn.com/eg.svg",
+      "tags": []
+    },
+    {
+      "name": "El Salvador",
+      "img": "https://flagcdn.com/sv.svg",
+      "tags": []
+    },
+    {
+      "name": "Equatorial Guinea",
+      "img": "https://flagcdn.com/gq.svg",
+      "tags": []
+    },
+    {
+      "name": "Eritrea",
+      "img": "https://flagcdn.com/er.svg",
+      "tags": []
+    },
+    {
+      "name": "Estonia",
+      "img": "https://flagcdn.com/ee.svg",
+      "tags": []
+    },
+    {
+      "name": "Ethiopia",
+      "img": "https://flagcdn.com/et.svg",
+      "tags": []
+    },
+    {
+      "name": "Falkland Islands (Malvinas)",
+      "img": "https://flagcdn.com/fk.svg",
+      "tags": []
+    },
+    {
+      "name": "Faroe Islands",
+      "img": "https://flagcdn.com/fo.svg",
+      "tags": []
+    },
+    {
+      "name": "Fiji",
+      "img": "https://flagcdn.com/fj.svg",
+      "tags": []
+    },
+    {
+      "name": "Finland",
+      "img": "https://flagcdn.com/fi.svg",
+      "tags": []
+    },
+    {
+      "name": "France",
+      "img": "https://flagcdn.com/fr.svg",
+      "tags": []
+    },
+    {
+      "name": "French Guiana",
+      "img": "https://flagcdn.com/gf.svg",
+      "tags": []
+    },
+    {
+      "name": "French Polynesia",
+      "img": "https://flagcdn.com/pf.svg",
+      "tags": []
+    },
+    {
+      "name": "French Southern Territories",
+      "img": "https://flagcdn.com/tf.svg",
+      "tags": []
+    },
+    {
+      "name": "Gabon",
+      "img": "https://flagcdn.com/ga.svg",
+      "tags": []
+    },
+    {
+      "name": "Gambia",
+      "img": "https://flagcdn.com/gm.svg",
+      "tags": []
+    },
+    {
+      "name": "Georgia",
+      "img": "https://flagcdn.com/ge.svg",
+      "tags": []
+    },
+    {
+      "name": "Germany",
+      "img": "https://flagcdn.com/de.svg",
+      "tags": []
+    },
+    {
+      "name": "Ghana",
+      "img": "https://flagcdn.com/gh.svg",
+      "tags": []
+    },
+    {
+      "name": "Gibraltar",
+      "img": "https://flagcdn.com/gi.svg",
+      "tags": []
+    },
+    {
+      "name": "Greece",
+      "img": "https://flagcdn.com/gr.svg",
+      "tags": []
+    },
+    {
+      "name": "Greenland",
+      "img": "https://flagcdn.com/gl.svg",
+      "tags": []
+    },
+    {
+      "name": "Grenada",
+      "img": "https://flagcdn.com/gd.svg",
+      "tags": []
+    },
+    {
+      "name": "Guadeloupe",
+      "img": "https://flagcdn.com/gp.svg",
+      "tags": []
+    },
+    {
+      "name": "Guam",
+      "img": "https://flagcdn.com/gu.svg",
+      "tags": []
+    },
+    {
+      "name": "Guatemala",
+      "img": "https://flagcdn.com/gt.svg",
+      "tags": []
+    },
+    {
+      "name": "Guernsey",
+      "img": "https://flagcdn.com/gg.svg",
+      "tags": []
+    },
+    {
+      "name": "Guinea",
+      "img": "https://flagcdn.com/gn.svg",
+      "tags": []
+    },
+    {
+      "name": "Guinea-Bissau",
+      "img": "https://flagcdn.com/gw.svg",
+      "tags": []
+    },
+    {
+      "name": "Guyana",
+      "img": "https://flagcdn.com/gy.svg",
+      "tags": []
+    },
+    {
+      "name": "Haiti",
+      "img": "https://flagcdn.com/ht.svg",
+      "tags": []
+    },
+    {
+      "name": "Heard Island and McDonald Islands",
+      "img": "https://flagcdn.com/hm.svg",
+      "tags": []
+    },
+    {
+      "name": "Vatican City",
+      "img": "https://flagcdn.com/va.svg",
+      "tags": []
+    },
+    {
+      "name": "Honduras",
+      "img": "https://flagcdn.com/hn.svg",
+      "tags": []
+    },
+    {
+      "name": "Hungary",
+      "img": "https://flagcdn.com/hu.svg",
+      "tags": []
+    },
+    {
+      "name": "Hong Kong",
+      "img": "https://flagcdn.com/hk.svg",
+      "tags": []
+    },
+    {
+      "name": "Iceland",
+      "img": "https://flagcdn.com/is.svg",
+      "tags": []
+    },
+    {
+      "name": "India",
+      "img": "https://flagcdn.com/in.svg",
+      "tags": []
+    },
+    {
+      "name": "Indonesia",
+      "img": "https://flagcdn.com/id.svg",
+      "tags": []
+    },
+    {
+      "name": "Ivory Coast",
+      "img": "https://flagcdn.com/ci.svg",
+      "tags": []
+    },
+    {
+      "name": "Iran (Islamic Republic of)",
+      "img": "https://flagcdn.com/ir.svg",
+      "tags": []
+    },
+    {
+      "name": "Iraq",
+      "img": "https://flagcdn.com/iq.svg",
+      "tags": []
+    },
+    {
+      "name": "Ireland",
+      "img": "https://flagcdn.com/ie.svg",
+      "tags": []
+    },
+    {
+      "name": "Isle of Man",
+      "img": "https://flagcdn.com/im.svg",
+      "tags": []
+    },
+    {
+      "name": "Israel",
+      "img": "https://flagcdn.com/il.svg",
+      "tags": []
+    },
+    {
+      "name": "Italy",
+      "img": "https://flagcdn.com/it.svg",
+      "tags": []
+    },
+    {
+      "name": "Jamaica",
+      "img": "https://flagcdn.com/jm.svg",
+      "tags": []
+    },
+    {
+      "name": "Japan",
+      "img": "https://flagcdn.com/jp.svg",
+      "tags": []
+    },
+    {
+      "name": "Jersey",
+      "img": "https://flagcdn.com/je.svg",
+      "tags": []
+    },
+    {
+      "name": "Jordan",
+      "img": "https://flagcdn.com/jo.svg",
+      "tags": []
+    },
+    {
+      "name": "Kazakhstan",
+      "img": "https://flagcdn.com/kz.svg",
+      "tags": []
+    },
+    {
+      "name": "Kenya",
+      "img": "https://flagcdn.com/ke.svg",
+      "tags": []
+    },
+    {
+      "name": "Kiribati",
+      "img": "https://flagcdn.com/ki.svg",
+      "tags": []
+    },
+    {
+      "name": "Kuwait",
+      "img": "https://flagcdn.com/kw.svg",
+      "tags": []
+    },
+    {
+      "name": "Kyrgyzstan",
+      "img": "https://flagcdn.com/kg.svg",
+      "tags": []
+    },
+    {
+      "name": "Lao People's Democratic Republic",
+      "img": "https://flagcdn.com/la.svg",
+      "tags": []
+    },
+    {
+      "name": "Latvia",
+      "img": "https://flagcdn.com/lv.svg",
+      "tags": []
+    },
+    {
+      "name": "Lebanon",
+      "img": "https://flagcdn.com/lb.svg",
+      "tags": []
+    },
+    {
+      "name": "Lesotho",
+      "img": "https://flagcdn.com/ls.svg",
+      "tags": []
+    },
+    {
+      "name": "Liberia",
+      "img": "https://flagcdn.com/lr.svg",
+      "tags": []
+    },
+    {
+      "name": "Libya",
+      "img": "https://flagcdn.com/ly.svg",
+      "tags": []
+    },
+    {
+      "name": "Liechtenstein",
+      "img": "https://flagcdn.com/li.svg",
+      "tags": []
+    },
+    {
+      "name": "Lithuania",
+      "img": "https://flagcdn.com/lt.svg",
+      "tags": []
+    },
+    {
+      "name": "Luxembourg",
+      "img": "https://flagcdn.com/lu.svg",
+      "tags": []
+    },
+    {
+      "name": "Macao",
+      "img": "https://flagcdn.com/mo.svg",
+      "tags": []
+    },
+    {
+      "name": "North Macedonia",
+      "img": "https://flagcdn.com/mk.svg",
+      "tags": []
+    },
+    {
+      "name": "Madagascar",
+      "img": "https://flagcdn.com/mg.svg",
+      "tags": []
+    },
+    {
+      "name": "Malawi",
+      "img": "https://flagcdn.com/mw.svg",
+      "tags": []
+    },
+    {
+      "name": "Malaysia",
+      "img": "https://flagcdn.com/my.svg",
+      "tags": []
+    },
+    {
+      "name": "Maldives",
+      "img": "https://flagcdn.com/mv.svg",
+      "tags": []
+    },
+    {
+      "name": "Mali",
+      "img": "https://flagcdn.com/ml.svg",
+      "tags": []
+    },
+    {
+      "name": "Malta",
+      "img": "https://flagcdn.com/mt.svg",
+      "tags": []
+    },
+    {
+      "name": "Marshall Islands",
+      "img": "https://flagcdn.com/mh.svg",
+      "tags": []
+    },
+    {
+      "name": "Martinique",
+      "img": "https://flagcdn.com/mq.svg",
+      "tags": []
+    },
+    {
+      "name": "Mauritania",
+      "img": "https://flagcdn.com/mr.svg",
+      "tags": []
+    },
+    {
+      "name": "Mauritius",
+      "img": "https://flagcdn.com/mu.svg",
+      "tags": []
+    },
+    {
+      "name": "Mayotte",
+      "img": "https://flagcdn.com/yt.svg",
+      "tags": []
+    },
+    {
+      "name": "Mexico",
+      "img": "https://flagcdn.com/mx.svg",
+      "tags": []
+    },
+    {
+      "name": "Micronesia (Federated States of)",
+      "img": "https://flagcdn.com/fm.svg",
+      "tags": []
+    },
+    {
+      "name": "Moldova (Republic of)",
+      "img": "https://flagcdn.com/md.svg",
+      "tags": []
+    },
+    {
+      "name": "Monaco",
+      "img": "https://flagcdn.com/mc.svg",
+      "tags": []
+    },
+    {
+      "name": "Mongolia",
+      "img": "https://flagcdn.com/mn.svg",
+      "tags": []
+    },
+    {
+      "name": "Montenegro",
+      "img": "https://flagcdn.com/me.svg",
+      "tags": []
+    },
+    {
+      "name": "Montserrat",
+      "img": "https://flagcdn.com/ms.svg",
+      "tags": []
+    },
+    {
+      "name": "Morocco",
+      "img": "https://flagcdn.com/ma.svg",
+      "tags": []
+    },
+    {
+      "name": "Mozambique",
+      "img": "https://flagcdn.com/mz.svg",
+      "tags": []
+    },
+    {
+      "name": "Myanmar",
+      "img": "https://flagcdn.com/mm.svg",
+      "tags": []
+    },
+    {
+      "name": "Namibia",
+      "img": "https://flagcdn.com/na.svg",
+      "tags": []
+    },
+    {
+      "name": "Nauru",
+      "img": "https://flagcdn.com/nr.svg",
+      "tags": []
+    },
+    {
+      "name": "Nepal",
+      "img": "https://flagcdn.com/np.svg",
+      "tags": []
+    },
+    {
+      "name": "Netherlands",
+      "img": "https://flagcdn.com/nl.svg",
+      "tags": []
+    },
+    {
+      "name": "New Caledonia",
+      "img": "https://flagcdn.com/nc.svg",
+      "tags": []
+    },
+    {
+      "name": "New Zealand",
+      "img": "https://flagcdn.com/nz.svg",
+      "tags": []
+    },
+    {
+      "name": "Nicaragua",
+      "img": "https://flagcdn.com/ni.svg",
+      "tags": []
+    },
+    {
+      "name": "Niger",
+      "img": "https://flagcdn.com/ne.svg",
+      "tags": []
+    },
+    {
+      "name": "Nigeria",
+      "img": "https://flagcdn.com/ng.svg",
+      "tags": []
+    },
+    {
+      "name": "Niue",
+      "img": "https://flagcdn.com/nu.svg",
+      "tags": []
+    },
+    {
+      "name": "Norfolk Island",
+      "img": "https://flagcdn.com/nf.svg",
+      "tags": []
+    },
+    {
+      "name": "Korea (Democratic People's Republic of)",
+      "img": "https://flagcdn.com/kp.svg",
+      "tags": []
+    },
+    {
+      "name": "Northern Mariana Islands",
+      "img": "https://flagcdn.com/mp.svg",
+      "tags": []
+    },
+    {
+      "name": "Norway",
+      "img": "https://flagcdn.com/no.svg",
+      "tags": []
+    },
+    {
+      "name": "Oman",
+      "img": "https://flagcdn.com/om.svg",
+      "tags": []
+    },
+    {
+      "name": "Pakistan",
+      "img": "https://flagcdn.com/pk.svg",
+      "tags": []
+    },
+    {
+      "name": "Palau",
+      "img": "https://flagcdn.com/pw.svg",
+      "tags": []
+    },
+    {
+      "name": "Palestine, State of",
+      "img": "https://flagcdn.com/ps.svg",
+      "tags": []
+    },
+    {
+      "name": "Panama",
+      "img": "https://flagcdn.com/pa.svg",
+      "tags": []
+    },
+    {
+      "name": "Papua New Guinea",
+      "img": "https://flagcdn.com/pg.svg",
+      "tags": []
+    },
+    {
+      "name": "Paraguay",
+      "img": "https://flagcdn.com/py.svg",
+      "tags": []
+    },
+    {
+      "name": "Peru",
+      "img": "https://flagcdn.com/pe.svg",
+      "tags": []
+    },
+    {
+      "name": "Philippines",
+      "img": "https://flagcdn.com/ph.svg",
+      "tags": []
+    },
+    {
+      "name": "Pitcairn",
+      "img": "https://flagcdn.com/pn.svg",
+      "tags": []
+    },
+    {
+      "name": "Poland",
+      "img": "https://flagcdn.com/pl.svg",
+      "tags": []
+    },
+    {
+      "name": "Portugal",
+      "img": "https://flagcdn.com/pt.svg",
+      "tags": []
+    },
+    {
+      "name": "Puerto Rico",
+      "img": "https://flagcdn.com/pr.svg",
+      "tags": []
+    },
+    {
+      "name": "Qatar",
+      "img": "https://flagcdn.com/qa.svg",
+      "tags": []
+    },
+    {
+      "name": "Republic of Kosovo",
+      "img": "https://flagcdn.com/xk.svg",
+      "tags": []
+    },
+    {
+      "name": "Réunion",
+      "img": "https://flagcdn.com/re.svg",
+      "tags": []
+    },
+    {
+      "name": "Romania",
+      "img": "https://flagcdn.com/ro.svg",
+      "tags": []
+    },
+    {
+      "name": "Russian Federation",
+      "img": "https://flagcdn.com/ru.svg",
+      "tags": []
+    },
+    {
+      "name": "Rwanda",
+      "img": "https://flagcdn.com/rw.svg",
+      "tags": []
+    },
+    {
+      "name": "Saint Barthélemy",
+      "img": "https://flagcdn.com/bl.svg",
+      "tags": []
+    },
+    {
+      "name": "Saint Helena, Ascension and Tristan da Cunha",
+      "img": "https://flagcdn.com/sh.svg",
+      "tags": []
+    },
+    {
+      "name": "Saint Kitts and Nevis",
+      "img": "https://flagcdn.com/kn.svg",
+      "tags": []
+    },
+    {
+      "name": "Saint Lucia",
+      "img": "https://flagcdn.com/lc.svg",
+      "tags": []
+    },
+    {
+      "name": "Saint Martin (French part)",
+      "img": "https://flagcdn.com/mf.svg",
+      "tags": []
+    },
+    {
+      "name": "Saint Pierre and Miquelon",
+      "img": "https://flagcdn.com/pm.svg",
+      "tags": []
+    },
+    {
+      "name": "Saint Vincent and the Grenadines",
+      "img": "https://flagcdn.com/vc.svg",
+      "tags": []
+    },
+    {
+      "name": "Samoa",
+      "img": "https://flagcdn.com/ws.svg",
+      "tags": []
+    },
+    {
+      "name": "San Marino",
+      "img": "https://flagcdn.com/sm.svg",
+      "tags": []
+    },
+    {
+      "name": "Sao Tome and Principe",
+      "img": "https://flagcdn.com/st.svg",
+      "tags": []
+    },
+    {
+      "name": "Saudi Arabia",
+      "img": "https://flagcdn.com/sa.svg",
+      "tags": []
+    },
+    {
+      "name": "Singapore",
+      "img": "https://flagcdn.com/sg.svg",
+      "tags": []
+    },
+    {
+      "name": "Senegal",
+      "img": "https://flagcdn.com/sn.svg",
+      "tags": []
+    },
+    {
+      "name": "Serbia",
+      "img": "https://flagcdn.com/rs.svg",
+      "tags": []
+    },
+    {
+      "name": "Seychelles",
+      "img": "https://flagcdn.com/sc.svg",
+      "tags": []
+    },
+    {
+      "name": "Sierra Leone",
+      "img": "https://flagcdn.com/sl.svg",
+      "tags": []
+    },
+    {
+      "name": "Sint Maarten (Dutch part)",
+      "img": "https://flagcdn.com/sx.svg",
+      "tags": []
+    },
+    {
+      "name": "Slovakia",
+      "img": "https://flagcdn.com/sk.svg",
+      "tags": []
+    },
+    {
+      "name": "Slovenia",
+      "img": "https://flagcdn.com/si.svg",
+      "tags": []
+    },
+    {
+      "name": "Solomon Islands",
+      "img": "https://flagcdn.com/sb.svg",
+      "tags": []
+    },
+    {
+      "name": "Somalia",
+      "img": "https://flagcdn.com/so.svg",
+      "tags": []
+    },
+    {
+      "name": "South Africa",
+      "img": "https://flagcdn.com/za.svg",
+      "tags": []
+    },
+    {
+      "name": "South Georgia and the South Sandwich Islands",
+      "img": "https://flagcdn.com/gs.svg",
+      "tags": []
+    },
+    {
+      "name": "Korea (Republic of)",
+      "img": "https://flagcdn.com/kr.svg",
+      "tags": []
+    },
+    {
+      "name": "Spain",
+      "img": "https://flagcdn.com/es.svg",
+      "tags": []
+    },
+    {
+      "name": "Sri Lanka",
+      "img": "https://flagcdn.com/lk.svg",
+      "tags": []
+    },
+    {
+      "name": "Sudan",
+      "img": "https://flagcdn.com/sd.svg",
+      "tags": []
+    },
+    {
+      "name": "South Sudan",
+      "img": "https://flagcdn.com/ss.svg",
+      "tags": []
+    },
+    {
+      "name": "Suriname",
+      "img": "https://flagcdn.com/sr.svg",
+      "tags": []
+    },
+    {
+      "name": "Svalbard and Jan Mayen",
+      "img": "https://flagcdn.com/sj.svg",
+      "tags": []
+    },
+    {
+      "name": "Swaziland",
+      "img": "https://flagcdn.com/sz.svg",
+      "tags": []
+    },
+    {
+      "name": "Sweden",
+      "img": "https://flagcdn.com/se.svg",
+      "tags": []
+    },
+    {
+      "name": "Switzerland",
+      "img": "https://flagcdn.com/ch.svg",
+      "tags": []
+    },
+    {
+      "name": "Syrian Arab Republic",
+      "img": "https://flagcdn.com/sy.svg",
+      "tags": []
+    },
+    {
+      "name": "Taiwan",
+      "img": "https://flagcdn.com/tw.svg",
+      "tags": []
+    },
+    {
+      "name": "Tajikistan",
+      "img": "https://flagcdn.com/tj.svg",
+      "tags": []
+    },
+    {
+      "name": "Tanzania, United Republic of",
+      "img": "https://flagcdn.com/tz.svg",
+      "tags": []
+    },
+    {
+      "name": "Thailand",
+      "img": "https://flagcdn.com/th.svg",
+      "tags": []
+    },
+    {
+      "name": "Timor-Leste",
+      "img": "https://flagcdn.com/tl.svg",
+      "tags": []
+    },
+    {
+      "name": "Togo",
+      "img": "https://flagcdn.com/tg.svg",
+      "tags": []
+    },
+    {
+      "name": "Tokelau",
+      "img": "https://flagcdn.com/tk.svg",
+      "tags": []
+    },
+    {
+      "name": "Tonga",
+      "img": "https://flagcdn.com/to.svg",
+      "tags": []
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "img": "https://flagcdn.com/tt.svg",
+      "tags": []
+    },
+    {
+      "name": "Tunisia",
+      "img": "https://flagcdn.com/tn.svg",
+      "tags": []
+    },
+    {
+      "name": "Turkey",
+      "img": "https://flagcdn.com/tr.svg",
+      "tags": []
+    },
+    {
+      "name": "Turkmenistan",
+      "img": "https://flagcdn.com/tm.svg",
+      "tags": []
+    },
+    {
+      "name": "Turks and Caicos Islands",
+      "img": "https://flagcdn.com/tc.svg",
+      "tags": []
+    },
+    {
+      "name": "Tuvalu",
+      "img": "https://flagcdn.com/tv.svg",
+      "tags": []
+    },
+    {
+      "name": "Uganda",
+      "img": "https://flagcdn.com/ug.svg",
+      "tags": []
+    },
+    {
+      "name": "Ukraine",
+      "img": "https://flagcdn.com/ua.svg",
+      "tags": []
+    },
+    {
+      "name": "United Arab Emirates",
+      "img": "https://flagcdn.com/ae.svg",
+      "tags": []
+    },
+    {
+      "name": "United Kingdom of Great Britain and Northern Ireland",
+      "img": "https://flagcdn.com/gb.svg",
+      "tags": []
+    },
+    {
+      "name": "United States of America",
+      "img": "https://flagcdn.com/us.svg",
+      "tags": []
+    },
+    {
+      "name": "Uruguay",
+      "img": "https://flagcdn.com/uy.svg",
+      "tags": []
+    },
+    {
+      "name": "Uzbekistan",
+      "img": "https://flagcdn.com/uz.svg",
+      "tags": []
+    },
+    {
+      "name": "Vanuatu",
+      "img": "https://flagcdn.com/vu.svg",
+      "tags": []
+    },
+    {
+      "name": "Venezuela (Bolivarian Republic of)",
+      "img": "https://flagcdn.com/ve.svg",
+      "tags": []
+    },
+    {
+      "name": "Vietnam",
+      "img": "https://flagcdn.com/vn.svg",
+      "tags": []
+    },
+    {
+      "name": "Wallis and Futuna",
+      "img": "https://flagcdn.com/wf.svg",
+      "tags": []
+    },
+    {
+      "name": "Western Sahara",
+      "img": "https://flagcdn.com/eh.svg",
+      "tags": []
+    },
+    {
+      "name": "Yemen",
+      "img": "https://flagcdn.com/ye.svg",
+      "tags": []
+    },
+    {
+      "name": "Zambia",
+      "img": "https://flagcdn.com/zm.svg",
+      "tags": []
+    },
+    {
+      "name": "Zimbabwe",
+      "img": "https://flagcdn.com/zw.svg",
+      "tags": []
+    }
+  ]
+}
