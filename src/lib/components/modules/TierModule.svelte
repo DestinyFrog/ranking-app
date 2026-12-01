@@ -107,7 +107,7 @@
 					/>
 				{/each}
 				{#each ghostsIn(row.id) as g (g.by + g.t.id)}
-					<li class="ghost" style:--peer={peers.colors[g.by] ?? 'currentColor'} title="{g.t.name} — posição de outra pessoa">
+					<li class="ghost" class:sphere={ranking.display === 'sphere'} style:--peer={peers.colors[g.by] ?? 'currentColor'} title="{g.t.name} — posição de outra pessoa">
 						{#if ranking.display !== 'image' && ranking.display !== 'sphere'}<header style:font-size="{nameFontSize(g.t.name)}px"><span class="clamp">{g.t.name}</span></header>{/if}
 						{#if ranking.display !== 'name'}
 							<div class="frame" class:round={ranking.display === 'sphere'}>
@@ -233,8 +233,14 @@
 		aspect-ratio: 3 / 4;
 		background-color: var(--color-topic-bg);
 	}
+	.ghost.sphere {
+		border: 0;
+		border-radius: 50%;
+		overflow: visible;
+	}
 	.ghost .frame.round {
 		aspect-ratio: 1 / 1;
+		border: var(--border-width) solid var(--peer);
 		border-radius: 50%;
 	}
 	.ghost img {
