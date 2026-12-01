@@ -26,6 +26,8 @@
 	let tags = $state((topic?.tags ?? []).join(', '))
 	let imgError = $state('')
 	let nameInput: HTMLInputElement | undefined = $state()
+	// ao abrir, já deixa o cursor no nome
+	$effect(() => nameInput?.focus())
 
 	const parseTags = (s: string) =>
 		s

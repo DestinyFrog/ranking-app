@@ -26,5 +26,5 @@ export const imgStyle = (t: { zoom?: number; ox?: number; oy?: number }) => {
 /** Tamanho da fonte (px) do nome de um tópico: encolhe conforme o nome cresce, para caber em até 2 linhas. */
 export const nameFontSize = (name: string) => {
 	const n = name.length
-	return n <= 14 ? 13 : n <= 22 ? 11.5 : n <= 32 ? 10.5 : 9.5
+	return n <= 12 ? 13 : n <= 20 ? 12 : n <= 30 ? 11 : 10.5
 }

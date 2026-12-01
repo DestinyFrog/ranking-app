@@ -304,11 +304,12 @@
 	}
 	.topic header {
 		position: relative;
-		padding-inline: 3px;
-		padding: 4px 0;
+		padding: 4px 3px;
 		border-bottom: var(--border-width) solid var(--color-accent);
-		background-color: var(--color-surface-dark);
-		color: var(--color-text);
+		background-color: #14151c;
+		color: #fff;
+		font-weight: 600;
+		text-shadow: 0 1px 2px #000;
 		text-align: center;
 		user-select: none;
 		font-size: 13px;
@@ -329,7 +330,7 @@
 		inset: 0 0 auto 0;
 		z-index: 3;
 		padding: 4px 3px;
-		background-color: var(--color-surface-dark);
+		background-color: #14151c;
 		box-shadow: 0 3px 8px rgb(0 0 0 / 0.5);
 		overflow-wrap: anywhere;
 		line-height: 1.2;
