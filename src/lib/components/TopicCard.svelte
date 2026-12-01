@@ -5,7 +5,7 @@
 	// (linha de tier / barra / flutuando), indexação fracionária de rank. Portado quase ao pé da
 	// letra de old/src/lib/Topic.svelte, mas parametrizado (sem depender de um store global) para
 	// poder ser reusado pelos módulos Tier, Quadrant e Free.
-	import { isPlaceholder, imgStyle } from '#lib/domain/image'
+	import { isPlaceholder, imgStyle, nameFontSize } from '#lib/domain/image'
 	import type { Placement, Topic, TopicDisplay } from '#lib/domain/types'
 
 	let {
@@ -263,7 +263,10 @@
 		</div>
 	{:else}
 		{#if display !== 'image'}
-			<header>{topic.name}</header>
+			<header style:font-size="{nameFontSize(topic.name)}px">
+				<span class="clamp">{topic.name}</span>
+				<span class="full" aria-hidden="true">{topic.name}</span>
+			</header>
 		{/if}
 		{#if display !== 'name'}
 			<div class="frame"><img src={topic.img} alt={topic.name} draggable="false" style={imgStyle(topic)} /></div>
@@ -300,6 +303,8 @@
 		touch-action: none;
 	}
 	.topic header {
+		position: relative;
+		padding-inline: 3px;
 		padding: 4px 0;
 		border-bottom: var(--border-width) solid var(--color-accent);
 		background-color: var(--color-surface-dark);
@@ -307,6 +312,31 @@
 		text-align: center;
 		user-select: none;
 		font-size: 13px;
+	}
+	/* nome: até 2 linhas com reticências; o completo aparece sobre o card ao passar o mouse/focar */
+	.clamp {
+		display: -webkit-box;
+		-webkit-box-orient: vertical;
+		-webkit-line-clamp: 2;
+		line-clamp: 2;
+		overflow: hidden;
+		overflow-wrap: anywhere;
+		line-height: 1.2;
+	}
+	.full {
+		display: none;
+		position: absolute;
+		inset: 0 0 auto 0;
+		z-index: 3;
+		padding: 4px 3px;
+		background-color: var(--color-surface-dark);
+		box-shadow: 0 3px 8px rgb(0 0 0 / 0.5);
+		overflow-wrap: anywhere;
+		line-height: 1.2;
+	}
+	.topic:hover .full,
+	.topic:focus-visible .full {
+		display: block;
 	}
 	.topic.armed {
 		outline: var(--border-width) solid var(--color-text);

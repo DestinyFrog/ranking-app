@@ -2,7 +2,7 @@
 	import TopicCard from '../TopicCard.svelte'
 	import { topicEdit } from '#lib/state/ui-prefs.svelte'
 	import { peers } from '#lib/collab/sync.svelte'
-	import { imgStyle } from '#lib/domain/image'
+	import { imgStyle, nameFontSize } from '#lib/domain/image'
 	import { newId } from '#lib/domain/id'
 	import type { TierRanking } from '#lib/domain/types'
 	import type { Workspace } from '#lib/state/workspace.svelte'
@@ -108,7 +108,7 @@
 				{/each}
 				{#each ghostsIn(row.id) as g (g.by + g.t.id)}
 					<li class="ghost" style:--peer={peers.colors[g.by] ?? 'currentColor'} title="{g.t.name} — posição de outra pessoa">
-						{#if ranking.display !== 'image' && ranking.display !== 'sphere'}<header>{g.t.name}</header>{/if}
+						{#if ranking.display !== 'image' && ranking.display !== 'sphere'}<header style:font-size="{nameFontSize(g.t.name)}px"><span class="clamp">{g.t.name}</span></header>{/if}
 						{#if ranking.display !== 'name'}
 							<div class="frame" class:round={ranking.display === 'sphere'}>
 								<img src={g.t.img} alt="" draggable="false" style={imgStyle(g.t)} />
@@ -219,6 +219,15 @@
 		color: var(--color-text);
 		text-align: center;
 		font-size: 13px;
+	}
+	.ghost .clamp {
+		display: -webkit-box;
+		-webkit-box-orient: vertical;
+		-webkit-line-clamp: 2;
+		line-clamp: 2;
+		overflow: hidden;
+		overflow-wrap: anywhere;
+		line-height: 1.2;
 	}
 	.ghost .frame {
 		aspect-ratio: 3 / 4;

@@ -22,3 +22,9 @@ export const imgStyle = (t: { zoom?: number; ox?: number; oy?: number }) => {
 	const y = t.oy ?? 0
 	return `object-position:${x}% ${y}%;transform-origin:${x}% ${y}%;transform:scale(${t.zoom ?? 1})`
 }
+
+/** Tamanho da fonte (px) do nome de um tópico: encolhe conforme o nome cresce, para caber em até 2 linhas. */
+export const nameFontSize = (name: string) => {
+	const n = name.length
+	return n <= 14 ? 13 : n <= 22 ? 11.5 : n <= 32 ? 10.5 : 9.5
+}
