@@ -6,197 +6,790 @@
     {
       "name": "Denji",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b130102-FO1VHNnEnLlB.png",
-      "tags": []
+      "tags": [
+        "híbrido",
+        "parte 1"
+      ]
     },
     {
       "name": "Reze",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b148740-ceAibPxLW8rR.png",
-      "tags": []
+      "tags": [
+        "híbrido",
+        "parte 1"
+      ]
     },
     {
       "name": "Makima",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137080-UHcynYNjb5ZU.png",
-      "tags": []
+      "tags": [
+        "demônio",
+        "parte 1"
+      ]
     },
     {
       "name": "Beam",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b157232-5GuWeqoFN9Kq.jpg",
-      "tags": []
+      "tags": [
+        "infernal",
+        "parte 1"
+      ]
     },
     {
       "name": "Aki Hayakawa",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137081-TSrUR3mUJL6r.png",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Himeno",
       "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjNAzLN9Lx1fcPcrG3AaOp4e3Y9I_-7HJx3GKDzRnrqu6nv6BfxaLMcA&s=10",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Demônio dos Anjos",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b152231-xNV2YsTRzEcS.png",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Prince",
       "img": "https://kanto.legiaodosherois.com.br/w1200-q95-k1/wp-content/uploads/2022/10/legiao_omGTI9aR2LK8.png.webp",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
-      "name": "Demônio da Violência",
+      "name": "Galgali",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b157231-hV81SwGqxl2R.jpg",
-      "tags": []
+      "tags": [
+        "infernal",
+        "parte 1"
+      ]
     },
     {
       "name": "Power",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137079-6yLEUYR3bmpr.png",
-      "tags": []
+      "tags": [
+        "infernal",
+        "parte 1"
+      ]
     },
     {
       "name": "Kobeni Higashiyama",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b144594-0dbO1NSYeZ12.png",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Kishibe",
       "img": "https://static.wikia.nocookie.net/chainsaw-man/images/5/50/Kishibe.png/revision/latest/scale-to-width/360?cb=20230116235243&path-prefix=pt-br",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Pochita",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b170266-bBXPkNJnd3mg.png",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Miauzinho",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b174271-iC0Ul9YfLOk6.png",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Katana Man",
       "img": "https://i.pinimg.com/736x/55/c8/c2/55c8c27d4280e9b68a5c5d1f4d625cae.jpg",
-      "tags": []
+      "tags": [
+        "híbrido",
+        "parte 1"
+      ]
     },
     {
       "name": "Akane Sawatari",
       "img": "https://i.pinimg.com/736x/4a/1c/9a/4a1c9afd582f543f75ee9c94cf84a730.jpg",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Demônio das Maldições",
       "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe98EDZkKp2ZQsu86M6xw-Bg76KAGhKIVrbHxKV5ixvg&s=10",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Demônio dos Tufões",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b174276-stAdWlAYg0y1.png",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Demônio das Raposas",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b290671-YaauAZvHLnyo.png",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Demônio Morcego",
       "img": "https://kanto.legiaodosherois.com.br/w1200-q95-k1/wp-content/uploads/2022/10/legiao_d2raCFI1ALxz.jpg.webp",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Demônio Sanguessuga",
       "img": "https://kanto.legiaodosherois.com.br/w1200-q95-k1/wp-content/uploads/2022/10/legiao_aeJYd1Ik7zNp.png.webp",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Demônio do Futuro",
       "img": "https://i.pinimg.com/736x/6b/8f/a6/6b8fa6b056abd4533dab5a20cf7468c1.jpg",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Demônio dos Zumbis",
       "img": "https://static.wikia.nocookie.net/chainsaw-man/images/9/98/Zombie_Devil.png/revision/latest?cb=20220806080733",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Demônio dos Fantasmas",
       "img": "https://kanto.legiaodosherois.com.br/w1200-q95-k1/wp-content/uploads/2022/10/Demonio_Fantasma.webp.webp",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Demônio da Escuridão",
       "img": "https://i.redd.it/hml6q8y430qf1.jpg",
-      "tags": []
+      "tags": [
+        "parte 1",
+        "demônio",
+        "primordial"
+      ]
     },
     {
       "name": "Demônio da Eternidade",
       "img": "https://criticalhits.com.br/wp-content/uploads/2021/04/Eternity_Devil.png",
-      "tags": []
+      "tags": [
+        "parte 1",
+        "parte 2"
+      ]
     },
     {
       "name": "Demônio dos Músculos",
       "img": "https://kanto.legiaodosherois.com.br/w1200-q95-k1/wp-content/uploads/2022/10/Muscle_Devil.webp.webp",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Demônio Pistola",
-      "img": "https://kanto.legiaodosherois.com.br/w1200-q95-k1/wp-content/uploads/2022/10/legiao_XTztGnNgxb5h.jpg.webp",
-      "tags": []
+      "img": "https://static.wikia.nocookie.net/viloes/images/c/c4/Gun_devil.webp/revision/latest/scale-to-width/360?cb=20221130162226&path-prefix=pt-br",
+      "zoom": 1.3,
+      "ox": 37,
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Demônio do Inferno",
       "img": "https://metagalaxia.com.br/wp-content/uploads/2022/11/Demonio-do-Inferno.webp",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Demônio dos Pepinos do Mar",
       "img": "https://kanto.legiaodosherois.com.br/w1200-q95-k1/wp-content/uploads/2022/10/legiao_q_QjyYatc3d0.png.webp",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Demônio da Guilhotina (Guiony)",
       "img": "https://static.wikia.nocookie.net/chainsaw-man/images/5/59/Guillotine_Devil.png/revision/latest/thumbnail/width/360/height/450?cb=20241206000700",
-      "tags": []
-    },
-    {
-      "name": "Quanxi",
-      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/e/e0/Quanxi_contacts_Public_Safety_on_the_mission.png/revision/latest/scale-to-width-down/250?cb=20240902230152",
-      "tags": []
-    },
-    {
-      "name": "Cosmo",
-      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_xm7eIFGwAizdXDgW37Klnr0rsDTU_RdHEl3PO9i_Kw&s=10",
-      "tags": []
+      "tags": [
+        "parte 2"
+      ]
     },
     {
       "name": "Nomo",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b174266-ap8QWVGmsZ3K.png",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Katou",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b174277-M7koGJI5jVwh.png",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Tanabe",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b174280-tfDQTac63uq4.png",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Masaki Andou",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b174285-1xeZ6Vd7sP0y.png",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Nazo no Otoko",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b378316-kR8JoyqCEPMA.png",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
     },
     {
       "name": "Fuku Taichou",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b403939-M5w9YTMa1pUM.jpg",
-      "tags": []
+      "tags": [
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Quanxi",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/e/e0/Quanxi_contacts_Public_Safety_on_the_mission.png/revision/latest/scale-to-width-down/250?cb=20240902230152",
+      "tags": [
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Cosmo",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_xm7eIFGwAizdXDgW37Klnr0rsDTU_RdHEl3PO9i_Kw&s=10",
+      "tags": [
+        "infernal",
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Pingtsi",
+      "img": "https://static.wikia.nocookie.net/lgbt-characters/images/d/da/Pingtsi.jpg/revision/latest?cb=20231020163150",
+      "tags": [
+        "infernal",
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Long",
+      "img": "https://i.redd.it/n8vuqidd4aab1.jpg",
+      "tags": [
+        "infernal",
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Tsugihagi",
+      "img": "https://cdn.myanimelist.net/r/360x360/images/characters/11/500212.jpg?s=2c7491a205d6c9fe3a340e089833d94c",
+      "tags": [
+        "infernal",
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Michiko Tendo",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/b/bb/Michiko_Tendo_anime.png/revision/latest?cb=20221206175345",
+      "tags": [
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Yutaro Kurose",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/1/15/Yutaro_Kurose_anime.png/revision/latest?cb=20221206175337",
+      "tags": [
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Tamaoki",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/a/aa/Tamaoki.png/revision/latest?cb=20200412235453",
+      "tags": [
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Kusakabe",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/6/67/Kusakabe.png/revision/latest?cb=20200412235417",
+      "tags": [
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Hirofumi Yoshida",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/4/4c/Volume_17_%28Textless%29.png/revision/latest/scale-to-width-down/1000?cb=20250502232859",
+      "tags": [
+        "parte 1",
+        "parte 2"
+      ]
+    },
+    {
+      "name": "Joey",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/5/5e/Joey.png/revision/latest?cb=20200412235246",
+      "tags": [
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Aldo",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/b/b2/Aldo.png/revision/latest?cb=20200412235212",
+      "tags": [
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Assasino Americano",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/5/5d/ThugEldest.PNG/revision/latest/scale-to-width-down/250?cb=20220814182223",
+      "tags": [
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Arai",
+      "img": "https://i.redd.it/anqd3gdk2wkd1.png",
+      "tags": [
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Demônio das Uvas",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/d/df/Grape_Devil.png/revision/latest?cb=20220814142818",
+      "tags": [
+        "parte 1",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Carro da Kobeni",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/3/3c/Kobeni%27s_car.png/revision/latest?cb=20220821140641",
+      "tags": [
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Demônio da Pedra",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/f/fc/Stone_Devil.png/revision/latest?cb=20200505104820",
+      "tags": [
+        "parte 1",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Demônio do Polvo",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/5/58/Octopus_Devil_Arm.png/revision/latest?cb=20200505104243",
+      "tags": [
+        "parte 1",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Mestra",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/1/13/Doll_Devil.png/revision/latest?cb=20200505105107",
+      "tags": [
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Tolka",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/f/f7/Doll_Devil_in_Tolka%27s_body2.png/revision/latest?cb=20220827193847",
+      "tags": [
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Papai Noel da Alemanha",
+      "img": "https://cdn.myanimelist.net/images/characters/2/500208.jpg",
+      "ox": 53,
+      "oy": 50,
+      "tags": [
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Demônio dos Bonecos",
+      "img": "https://i.redd.it/h8sixx4g80ja1.jpg",
+      "tags": [
+        "parte 1",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Tayio Hayakawa",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/1/12/Taiyo_anime.png/revision/latest?cb=20230405144727",
+      "tags": [
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Demônio das Punições",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/b/be/Punishement_devil.png/revision/latest?cb=20220814145346",
+      "tags": [
+        "parte 1",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Seraphim",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/d/da/Seraphim.png/revision/latest?cb=20240113113435",
+      "tags": [
+        "parte 1",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Dominion",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/3/31/Dominion_Manga.png/revision/latest?cb=20240113113227",
+      "tags": [
+        "parte 1"
+      ]
+    },
+    {
+      "name": "Virtue",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/f/fc/Virtue_Manga.png/revision/latest?cb=20240113113021",
+      "tags": [
+        "parte 1",
+        "demônio",
+        "parte1"
+      ]
+    },
+    {
+      "name": "Demônio do Louva-Deus",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/0/00/Mantis_Devil.PNG/revision/latest?cb=20220821140508",
+      "tags": [
+        "parte 1",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Híbrido do Chicote",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/f/ff/Whip_Hybrid.png/revision/latest?cb=20220814181731",
+      "ox": 78,
+      "tags": [
+        "parte 1",
+        "parte 2",
+        "híbrido",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Híbrido da Lança",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/0/0b/Spear_Hybrid.png/revision/latest?cb=20220814181517",
+      "tags": [
+        "parte 1",
+        "híbrido",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Miri Suho (Híbrido das Espadas Longas)",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/3/39/Longsword_Hybrid.png/revision/latest/scale-to-width-down/1000?cb=20240407102735",
+      "tags": [
+        "parte 1",
+        "híbrido",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Barem Bridge (Híbrido do Lança Chamas)",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/0/06/Flamethrower_Hybrid.png/revision/latest?cb=20220814181612",
+      "tags": [
+        "parte 1",
+        "parte 2",
+        "híbrido",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Nayuta",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/9/94/Nayuta_Part_2.png/revision/latest?cb=20230422123541",
+      "tags": [
+        "parte 1",
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Demônio da Queda",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/5/56/Img_demonio_queda.jpg/revision/latest?cb=20231031170726&path-prefix=pt-br",
+      "tags": [
+        "parte 2",
+        "demônio",
+        "primordial"
+      ]
+    },
+    {
+      "name": "Demônio do Envelhecimento",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/8/8d/Aging_Devil.png/revision/latest?cb=20241206033528",
+      "tags": [
+        "parte 2",
+        "demônio",
+        "primordial"
+      ]
+    },
+    {
+      "name": "Fami (Demônio da Morte)",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/e/e4/Volume_14_%28Textless%29.png/revision/latest/scale-to-width-down/1000?cb=20250505195335",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Yoru (Demônio da Guerra)",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/9/90/Volume_12_%28Textless%29.png/revision/latest?cb=20230405234930",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Asa Mitaka",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/9/9b/Volume_20_%28Textless%29.png/revision/latest?cb=20250503033800",
+      "tags": [
+        "híbrido",
+        "parte 2"
+      ]
+    },
+    {
+      "name": "Bucky",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/e/eb/Bucky.png/revision/latest?cb=20220827182920",
+      "tags": [
+        "demônio"
+      ]
+    },
+    {
+      "name": "Mãe da Asa Mitaka",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbKST_qSYK90DmxRbPQikMnOnebbbNzWaudn5efCfvTxZfFmFmSVi5XYop&s=10",
+      "tags": [
+        "parte 2"
+      ]
+    },
+    {
+      "name": "Demônio do Fogo",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/7/7e/Fire_Devil.png/revision/latest?cb=20250904190011",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Demônio da Justiça",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/8/8c/Justice_Devil.png/revision/latest/scale-to-width-down/1000?cb=20231010151853",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Fake Chainsaw Man",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/9/90/Fake_Chainsaw_Man.png/revision/latest/scale-to-width-down/1000?cb=20250705013533",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Yuko",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/0/00/Volume_13_%28Textless%29.png/revision/latest/scale-to-width-down/1000?cb=20251129105216",
+      "tags": [
+        "parte 2",
+        "híbrido"
+      ]
+    },
+    {
+      "name": "Demônio das Baratas",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/4/4a/Cockroach_devil.png/revision/latest?cb=20220911133309",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Furio",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/0/02/Furio.png/revision/latest?cb=20240407095538",
+      "tags": [
+        "parte 2"
+      ]
+    },
+    {
+      "name": "Seigi Akoku",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/0/06/Seigi_Akoku.png/revision/latest?cb=20240328133321",
+      "tags": [
+        "parte 2"
+      ]
+    },
+    {
+      "name": "Nobana Higashiyama",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/5/57/Nobana_Higashiyama.png/revision/latest?cb=20230425034752",
+      "tags": [
+        "parte 2"
+      ]
+    },
+    {
+      "name": "Haruka Iseumi",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/b/b1/Haruka.png/revision/latest?cb=20230425034157",
+      "tags": [
+        "parte 2"
+      ]
+    },
+    {
+      "name": "Crambon",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/9/9c/Crambon.png/revision/latest?cb=20240315010329",
+      "tags": [
+        "parte 2"
+      ]
+    },
+    {
+      "name": "Demônio da Abelha Carpinteira",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/6/6f/Carpenter_Bee_Devil.png/revision/latest/scale-to-width-down/1000?cb=20231207010855",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Fumiko Mifune",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/b/b9/Volume_19_%28Textless%29.png/revision/latest/scale-to-width-down/1000?cb=20260826195726",
+      "oy": 51,
+      "tags": [
+        "parte 2"
+      ]
+    },
+    {
+      "name": "Demônio dos Sapos",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/a/ae/Frog_Devil.png/revision/latest?cb=20250916180543",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Demônio das Unhas",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/4/4f/Nail_Fiend.png/revision/latest?cb=20240717180052",
+      "tags": [
+        "parte 2",
+        "demônio",
+        "infernal"
+      ]
+    },
+    {
+      "name": "Demônio da Guilhotina",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/5/59/Guillotine_Devil.png/revision/latest?cb=20241206000700",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Demônio das Orelhas",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/6/60/Ear_Devil.png/revision/latest?cb=20241206030249",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Demônio dos Quilópodes",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/6/69/Centipede_Devil_restrains_Pochita.png/revision/latest/scale-to-width-down/1000?cb=20241206031418",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Demônio dos Tatuzinhos",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/8/82/Pillbug_Devil.png/revision/latest?cb=20241206031635",
+      "tags": [
+        "https://static.wikia.nocookie.net/chainsaw-man/images/8/82/Pillbug_Devil.png/revision/latest?cb=20241206031635"
+      ]
+    },
+    {
+      "name": "Demônio do Besouro-Veado",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/a/aa/Stag_Beetle_Devil.png/revision/latest?cb=20250916182058",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Demônio da Boca",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/1/1b/Mouth_Devil.png/revision/latest?cb=20241206060606",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Demônio da Amargura",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/b/b0/Bitterness_Devil%27s_head.png/revision/latest?cb=20250404034705",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Vítima do Demônio do Envelhecimento",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/e/e7/Aging_Devil_Victim.png/revision/latest?cb=20250404033343",
+      "tags": [
+        "parte 2"
+      ]
+    },
+    {
+      "name": "Tadashi Hasegawa",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/e/ec/Tadashi_Hasegawa.png/revision/latest?cb=20241206054908",
+      "tags": [
+        "parte 2"
+      ]
+    },
+    {
+      "name": "Demônio da Fome",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/c/c1/Volume_21_%28Textless%29.png/revision/latest/scale-to-width-down/1000?cb=20250626083013",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Demônio dos Acidentes",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/3/38/Accident_Devil.png/revision/latest?cb=20260204094531",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
+    },
+    {
+      "name": "Demônio das Moreias",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/c/ca/Moray_Eel_Devil.png/revision/latest?cb=20260204102508",
+      "tags": [
+        "parte 2",
+        "demônio"
+      ]
     }
   ]
 }

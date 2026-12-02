@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Fullmetal Alchemist Brotherhood - Personagens",
+  "topics": [
+    {
+      "name": "Edward Elric",
+      "img": "https://static.wikia.nocookie.net/fma/images/b/bc/Edward09.png/revision/latest?cb=20201016012253",
+      "tags": []
+    },
+    {
+      "name": "Alphonse Elric",
+      "img": "https://static.wikia.nocookie.net/fullmetal-alchemist-database/images/f/f6/AlphonseElricEp7.png/revision/latest?cb=20121007031424",
+      "tags": []
+    },
+    {
+      "name": "Trisha Elric",
+      "img": "https://static.wikia.nocookie.net/fma/images/6/66/Trisha_Elric.png/revision/latest?cb=20240312213709",
+      "tags": []
+    },
+    {
+      "name": "Van Hohenheim",
+      "img": "https://static.wikia.nocookie.net/fma/images/a/ae/Hohenheim09.png/revision/latest/scale-to-width/360?cb=20180406215022",
+      "tags": []
+    },
+    {
+      "name": "Winry Rockbell",
+      "img": "https://static.wikia.nocookie.net/thejusticeworld/images/8/85/800-by-600-366874-20090424144049.jpg/revision/latest?cb=20120415225041",
+      "tags": []
+    },
+    {
+      "name": "Pinako Rockbell",
+      "img": "https://static.wikia.nocookie.net/fma/images/7/7b/Avatar_pinako0.png/revision/latest/scale-to-width-down/164?cb=20170906162521",
+      "tags": []
+    },
+    {
+      "name": "Yuriy Rockbell",
+      "img": "https://static.wikia.nocookie.net/fma/images/a/ac/Yuriy_Avatar.jpg/revision/latest/scale-to-width-down/164?cb=20190129044010",
+      "tags": []
+    },
+    {
+      "name": "Sarah Rockbell",
+      "img": "https://static.wikia.nocookie.net/fma/images/6/64/Avatar_Sara_Rockbell.png/revision/latest/scale-to-width-down/164?cb=20171019032551",
+      "tags": []
+    },
+    {
+      "name": "Izumi Curtis",
+      "img": "https://i.pinimg.com/474x/78/f2/ac/78f2ace321d1acc50a4ae4f8216fbfc1.jpg",
+      "tags": []
+    },
+    {
+      "name": "Sig Curtis",
+      "img": "https://static.wikia.nocookie.net/fma/images/3/31/Avatar_sigmund.png/revision/latest/scale-to-width-down/164?cb=20171109010531",
+      "tags": []
+    },
+    {
+      "name": "Roy Mustang",
+      "img": "https://static.wikia.nocookie.net/liberproeliis/images/b/bb/Avatar_roy.png/revision/latest/scale-to-width/360?cb=20200711130535&path-prefix=pt-br",
+      "tags": []
+    },
+    {
+      "name": "Chris Mustang",
+      "img": "https://static.wikia.nocookie.net/fullmetal-alchemist-database/images/f/f2/CharacterName.png/revision/latest?cb=20200525204459",
+      "tags": []
+    },
+    {
+      "name": "Riza Hawkeye",
+      "img": "https://static.wikia.nocookie.net/fullmetal-alchemist-database/images/d/da/RizaHawkeyeEp29.png/revision/latest?cb=20121013094450",
+      "tags": []
+    },
+    {
+      "name": "Maes Hughes",
+      "img": "https://static.wikia.nocookie.net/fullmetal-alchemist-database/images/7/7d/MaesHughesEp01.png/revision/latest?cb=20121006032242",
+      "tags": []
+    },
+    {
+      "name": "Gracia Hughes",
+      "img": "https://i.pinimg.com/736x/7e/96/26/7e9626c0e449dd2eb72dad14b3fb42b7.jpg",
+      "tags": []
+    },
+    {
+      "name": "Elicia Hughes",
+      "img": "https://static.wikia.nocookie.net/fma/images/2/23/Avatar_elicia.png/revision/latest?cb=20170709203131",
+      "tags": []
+    },
+    {
+      "name": "Ling Yao",
+      "img": "https://static.wikia.nocookie.net/fullmetal-alchemist-database/images/d/dc/LingYaoEp15.png/revision/latest?cb=20121007024747",
+      "tags": []
+    },
+    {
+      "name": "Lan Fan",
+      "img": "https://static.wikia.nocookie.net/fma/images/9/95/Avatar_lanfan.png/revision/latest?cb=20200827013435",
+      "tags": []
+    },
+    {
+      "name": "Fu",
+      "img": "https://static.wikia.nocookie.net/fullmetal-alchemist-database/images/c/cd/FuEp18.png/revision/latest?cb=20121013100011",
+      "tags": []
+    },
+    {
+      "name": "May Chang",
+      "img": "https://i.pinimg.com/originals/af/dd/99/afdd9932371eb7908a571f890ee04e06.jpg",
+      "tags": []
+    },
+    {
+      "name": "Pai",
+      "img": "https://static.wikia.nocookie.net/liberproeliis/images/8/88/2748555-father1.jpg/revision/latest?cb=20170316154227&path-prefix=pt-br",
+      "tags": []
+    },
+    {
+      "name": "Scar",
+      "img": "https://static.wikia.nocookie.net/fma/images/9/98/Scar1.png/revision/latest?cb=20131220230233&path-prefix=pt-br",
+      "tags": []
+    },
+    {
+      "name": "Irmão do Scar",
+      "img": "https://static.wikia.nocookie.net/fma/images/7/7c/Avatar_scarsbro.png/revision/latest/thumbnail/width/360/height/360?cb=20170316205251",
+      "tags": []
+    },
+    {
+      "name": "Luxúria",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/luxuria_sqm2.jpg",
+      "tags": []
+    },
+    {
+      "name": "Inveja",
+      "img": "https://i.pinimg.com/736x/c0/b5/3d/c0b53d78ac31802142859b48669b9f6d.jpg",
+      "tags": []
+    },
+    {
+      "name": "Gula",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/gula_qmzb.jpg",
+      "tags": []
+    },
+    {
+      "name": "Preguiça",
+      "img": "https://static.wikia.nocookie.net/fma/images/d/d0/SlothEp34.png/revision/latest/scale-to-width-down/1200?cb=20131126221705&path-prefix=pt-br",
+      "tags": []
+    },
+    {
+      "name": "Ganância",
+      "img": "https://i.redd.it/617fsc0twvjf1.png",
+      "tags": []
+    },
+    {
+      "name": "Ganância/Ling Yao",
+      "img": "https://static.wikia.nocookie.net/villains-versos-galeria/images/d/da/Gananci_5y2d.jpg/revision/latest?cb=20211220143014&path-prefix=pt-br",
+      "tags": []
+    },
+    {
+      "name": "Ira/King Bradley",
+      "img": "https://static.wikia.nocookie.net/fma/images/0/0b/KingBradley1080p.png/revision/latest?cb=20161230194652",
+      "tags": []
+    },
+    {
+      "name": "Orgulho/Selim Bradley",
+      "img": "https://static.wikia.nocookie.net/fma/images/2/21/Pride09.png/revision/latest?cb=20250128062507",
+      "tags": []
+    },
+    {
+      "name": "Sra. Bradley",
+      "img": "https://static.wikia.nocookie.net/fma/images/5/58/Avatar_firstlady.png/revision/latest/scale-to-width-down/164?cb=20171019211509",
+      "tags": []
+    },
+    {
+      "name": "Shou Tucker",
+      "img": "https://static.wikia.nocookie.net/viloes/images/2/2a/Tucker.webp/revision/latest/thumbnail/width/360/height/360?cb=20220913215938&path-prefix=pt-br",
+      "tags": []
+    },
+    {
+      "name": "Nina Tucker",
+      "img": "https://static.wikia.nocookie.net/fma/images/0/03/Avatar_nina.png/revision/latest/scale-to-width-down/164?cb=20170828205440",
+      "tags": []
+    },
+    {
+      "name": "Alex Louis Armstrong",
+      "img": "https://static.wikia.nocookie.net/fullmetal-alchemist-database/images/5/54/AlexisLouisArmstrongEp05.png/revision/latest?cb=20121003100950",
+      "tags": []
+    },
+    {
+      "name": "Olivier Mira Armstrong",
+      "img": "https://static.wikia.nocookie.net/fma/images/9/98/Olivier.png/revision/latest/scale-to-width-down/284?cb=20190928034403&path-prefix=pt-br",
+      "tags": []
+    },
+    {
+      "name": "Miles",
+      "img": "https://static.wikia.nocookie.net/fullmetal-alchemist-database/images/f/f7/MilesEp34.png/revision/latest?cb=20121013091140",
+      "tags": []
+    },
+    {
+      "name": "Bucanner",
+      "img": "https://static.wikia.nocookie.net/fma/images/d/dc/Buccanear.png/revision/latest?cb=20130512204407",
+      "tags": []
+    },
+    {
+      "name": "Philip Gargantos Armstrong",
+      "img": "https://static.wikia.nocookie.net/fma/images/1/11/Avatar_phillip.png/revision/latest/scale-to-width-down/164?cb=20170929132458",
+      "tags": []
+    },
+    {
+      "name": "Sra. Armstrong",
+      "img": "https://static.wikia.nocookie.net/fma/images/4/4c/Avatar_mrsarmstrong.png/revision/latest/scale-to-width-down/164?cb=20180418161908",
+      "tags": []
+    },
+    {
+      "name": "Catherine Elle Armstrong",
+      "img": "https://static.wikia.nocookie.net/fma/images/a/ad/Avatar_Cathrine.png/revision/latest/scale-to-width-down/164?cb=20170308170006",
+      "tags": []
+    },
+    {
+      "name": "Shao May",
+      "img": "https://static.wikia.nocookie.net/fma/images/2/24/Mei-0.JPG/revision/latest?cb=20160107234211&path-prefix=pt-br",
+      "tags": []
+    },
+    {
+      "name": "Bido",
+      "img": "https://static.wikia.nocookie.net/fullmetal-alchemist-database/images/a/ab/BidoEp13.png/revision/latest?cb=20121104095332",
+      "tags": []
+    },
+    {
+      "name": "Darius",
+      "img": "https://static.wikia.nocookie.net/fma/images/0/08/Avatar_darius.png/revision/latest?cb=20170917173032",
+      "tags": []
+    },
+    {
+      "name": "Heinkel",
+      "img": "https://static.wikia.nocookie.net/fma/images/f/f0/Avatar_heinkel.png/revision/latest/thumbnail/width/360/height/360?cb=20180511045049",
+      "tags": []
+    },
+    {
+      "name": "Dolcetto",
+      "img": "https://static.wikia.nocookie.net/fullmetal-alchemist-database/images/0/06/DolcettoEp13.png/revision/latest?cb=20121104095552",
+      "tags": []
+    },
+    {
+      "name": "Jerso",
+      "img": "https://static.wikia.nocookie.net/fma/images/e/e1/Gerso.png/revision/latest/thumbnail/width/360/height/360?cb=20120919154611",
+      "tags": []
+    },
+    {
+      "name": "Martel",
+      "img": "https://static.wikia.nocookie.net/fma/images/2/23/Marta.jpg/revision/latest?cb=20140701134639",
+      "tags": []
+    },
+    {
+      "name": "Roa",
+      "img": "https://static.wikia.nocookie.net/fma/images/7/75/Roa.png/revision/latest?cb=20111203145029",
+      "tags": []
+    },
+    {
+      "name": "Zampano",
+      "img": "https://static.wikia.nocookie.net/fma/images/d/de/Avatar_zampano.png/revision/latest?cb=20180510215302",
+      "tags": []
+    },
+    {
+      "name": "Ulchi",
+      "img": "https://static.wikia.nocookie.net/fma/images/b/ba/Avatar_ulchi.png/revision/latest/thumbnail/width/360/height/360?cb=20161107172325",
+      "tags": []
+    },
+    {
+      "name": "Barry, o Helicóptero",
+      "img": "https://static.wikia.nocookie.net/viloes/images/9/91/0fe75abdf78c5f39aba16b774c268a1d.webp/revision/latest?cb=20230101012052&path-prefix=pt-br",
+      "tags": []
+    },
+    {
+      "name": "Cornello",
+      "img": "https://static.wikia.nocookie.net/moviemorgue/images/0/0f/Father_Cornello.jpg/revision/latest?cb=20160519134535",
+      "tags": []
+    },
+    {
+      "name": "Rose Thomas",
+      "img": "https://static.wikia.nocookie.net/fma/images/4/4a/Rose09.png/revision/latest/scale-to-width/360?cb=20250314210656",
+      "tags": []
+    },
+    {
+      "name": "Paninya",
+      "img": "https://static.wikia.nocookie.net/anime-cinematic-universe/images/5/59/Paninya.jpg/revision/latest?cb=20180804064726",
+      "tags": []
+    },
+    {
+      "name": "Verdade",
+      "img": "https://static.wikia.nocookie.net/liberproeliis/images/e/e8/Truth.png/revision/latest/scale-to-width/360?cb=20161001005120&path-prefix=pt-br",
+      "tags": []
+    },
+    {
+      "name": "Solf J. Kimblee",
+      "img": "https://static.wikia.nocookie.net/fma/images/c/cd/Kimblee.png/revision/latest?cb=20150719022429&path-prefix=pt-br",
+      "tags": []
+    },
+    {
+      "name": "Tim Marcoh",
+      "img": "https://static.wikia.nocookie.net/fma/images/8/88/Marcoh.png/revision/latest?cb=20130321233603",
+      "tags": []
+    },
+    {
+      "name": "Heymans Breda",
+      "img": "https://static.wikia.nocookie.net/fma/images/9/9e/Avatar_heymans.png/revision/latest?cb=20170830023123",
+      "tags": []
+    },
+    {
+      "name": "Jean Havoc",
+      "img": "https://static.wikia.nocookie.net/fma/images/c/cc/Avatar_jean.png/revision/latest/scale-to-width-down/164?cb=20180424195009",
+      "tags": []
+    },
+    {
+      "name": "Kain Fuery",
+      "img": "https://static.wikia.nocookie.net/fma/images/9/98/Avatar_kain.png/revision/latest/scale-to-width-down/164?cb=20170830021247",
+      "tags": []
+    },
+    {
+      "name": "Vato Falman",
+      "img": "https://static.wikia.nocookie.net/fma/images/f/f2/Avatar_falman.jpg/revision/latest/scale-to-width-down/144?cb=20210801135153",
+      "tags": []
+    },
+    {
+      "name": "Rebecca Catalina",
+      "img": "https://static.wikia.nocookie.net/fma/images/c/c3/Rebecca.png/revision/latest/scale-to-width-down/164?cb=20130519155932",
+      "tags": []
+    },
+    {
+      "name": "Sheska",
+      "img": "https://static.wikia.nocookie.net/fma/images/1/13/Avatar_sheska.png/revision/latest/scale-to-width-down/164?cb=20180610204153",
+      "tags": []
+    },
+    {
+      "name": "Yoki",
+      "img": "https://static.wikia.nocookie.net/fma/images/1/10/Avatar_yoki.png/revision/latest/scale-to-width-down/164?cb=20170401221314",
+      "tags": []
+    },
+    {
+      "name": "Maria Ross",
+      "img": "https://static.wikia.nocookie.net/fma/images/e/e2/Avatar_maria.png/revision/latest/scale-to-width-down/164?cb=20171101142807",
+      "tags": []
+    },
+    {
+      "name": "Grumman",
+      "img": "https://static.wikia.nocookie.net/fma/images/c/c3/Avatar_grumman0.png/revision/latest/scale-to-width-down/164?cb=20170404134921",
+      "tags": []
+    }
+  ]
+}
