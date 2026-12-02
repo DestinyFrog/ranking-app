@@ -242,6 +242,7 @@
 		aspect-ratio: 1 / 1;
 		border: var(--border-width) solid var(--peer);
 		border-radius: 50%;
+		overflow: hidden; /* a imagem (e o zoom/enquadramento) fica recortada no círculo */
 	}
 	.ghost img {
 		display: block;
