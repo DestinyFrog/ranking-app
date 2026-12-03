@@ -183,3 +183,11 @@ export const RANKING_TYPE_ICON: Record<RankingType, string> = {
 	list: '≡',
 	pairwise: '⇄',
 }
+
+export const RANKING_TYPE_DESC: Record<RankingType, string> = {
+	tier: 'Distribua os itens em níveis (S, A, B…). O formato clássico e mais rápido.',
+	quadrant: 'Posicione cada item num plano com dois eixos opostos, como “sério ↔ engraçado”.',
+	free: 'Quadro livre: solte os itens onde quiser e desenhe linhas, setas e textos.',
+	list: 'Uma lista numerada: arraste para definir a ordem exata, do 1º ao último.',
+	pairwise: 'Compare dois itens por vez; o app descobre a ordem sozinho, sem você precisar decidir tudo de uma vez.'
+}

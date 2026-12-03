@@ -4,6 +4,7 @@
 	// notas pede para extrair isso num componente único).
 	import ImageEditor from './ImageEditor.svelte'
 	import { isExternalUrl, isPlaceholder } from '#lib/domain/image'
+	import { confirmDialog, copyText, dialog } from '#lib/state/feedback.svelte'
 	import type { Topic } from '#lib/domain/types'
 
 	let {
@@ -58,23 +59,18 @@
 		onClose()
 	}
 
-	function remove() {
-		if (!topic || !confirm(`Excluir "${topic.name}"?`)) return
+	async function remove() {
+		if (!topic) return
+		// no ranking a exclusão oferece "Desfazer" (toast da página); aqui só confirma quando é irreversível
+		if (!(await confirmDialog({ title: 'Excluir tópico', message: `Excluir "${topic.name}"?`, confirmLabel: 'Excluir', danger: true }))) return
 		onDelete?.()
 		onClose()
 	}
 
-	async function copyLink() {
-		try {
-			await navigator.clipboard.writeText(img)
-			alert('Link copiado!')
-		} catch {
-			prompt('Copie o link:', img)
-		}
-	}
+	const copyLink = () => copyText(img, 'Link copiado!')
 </script>
 
-<svelte:window onkeydown={(e) => e.key === 'Escape' && onClose()} />
+<svelte:window onkeydown={(e) => e.key === 'Escape' && !dialog.current && onClose()} />
 
 <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
 <div class="backdrop" onpointerdown={(e) => e.stopPropagation()} onclick={(e) => e.target === e.currentTarget && onClose()}>
@@ -108,7 +104,7 @@
 <style>
 	.error {
 		margin: 0;
-		color: #ff7f7f;
+		color: var(--color-danger);
 		font-size: 12px;
 	}
 	.backdrop {
@@ -118,8 +114,10 @@
 		display: grid;
 		place-items: center;
 		background: rgb(0 0 0 / 0.55);
+		animation: fade-in 0.15s;
 	}
 	.card {
+		animation: pop-in 0.18s;
 		display: flex;
 		flex-direction: column;
 		gap: 10px;
@@ -181,7 +179,7 @@
 		background: var(--color-accent) !important;
 	}
 	.danger {
-		border-color: #c0392b;
-		color: #ff8a7a;
+		border-color: var(--color-danger-bg);
+		color: var(--color-danger);
 	}
 </style>

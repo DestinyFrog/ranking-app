@@ -3,9 +3,10 @@
 	// Comparação par-a-par com ordenação por inserção binária adaptativa (ver domain/pairwise.ts e
 	// planning-notes.md seção 8): o app só pergunta os pares que realmente decidem a posição
 	// relativa, e sabe sozinho quando parar — sem placar coletivo, é um ranking pessoal (seção 1.1).
-	import { imgStyle } from '#lib/domain/image'
+	import TopicImg from '#lib/components/TopicImg.svelte'
 	import { topicEdit } from '#lib/state/ui-prefs.svelte'
 	import { applyComparison, buildResult, createSortState, estimateTotalComparisons, nextComparison, type Winner } from '#lib/domain/pairwise'
+	import { confirmDialog } from '#lib/state/feedback.svelte'
 	import type { PairwiseRanking } from '#lib/domain/types'
 	import type { Workspace } from '#lib/state/workspace.svelte'
 
@@ -39,16 +40,45 @@
 		})
 	})
 
+	// pilha (em memória) de estados anteriores, para "Voltar" — some ao recarregar a página
+	type Snapshot = { sortState: string; comparisons: number }
+	let back = $state<Snapshot[]>([])
+	const snapshot = (): Snapshot => ({ sortState: JSON.stringify($state.snapshot(ranking.sortState)), comparisons: ranking.comparisons.length })
+	const canBack = $derived(back.length > 0)
+	const canSkip = $derived(!!currentPair && ranking.sortState.pending.length > 0)
+
+	function goBack() {
+		const prev = back.pop()
+		if (!prev) return
+		ranking.sortState = JSON.parse(prev.sortState)
+		ranking.comparisons.splice(prev.comparisons)
+		ranking.result = null
+		currentPair = null
+		advance()
+	}
+
+	/** Adia o item atual para o fim da fila (volta a ser perguntado depois). */
+	function skip() {
+		const cur = ranking.sortState.current
+		if (!cur || !ranking.sortState.pending.length) return
+		back.push(snapshot())
+		ranking.sortState.pending.push(cur.topicId)
+		ranking.sortState.current = null
+		advance()
+	}
+
 	function choose(winner: Winner) {
 		if (!currentPair) return
+		back.push(snapshot())
 		const { aId, bId } = currentPair
 		ranking.comparisons.push({ aId, bId, winnerId: winner === 'tie' ? 'tie' : winner === 'a' ? aId : bId, at: new Date().toISOString() })
 		applyComparison(ranking.sortState, winner)
 		advance()
 	}
 
-	function restart() {
-		if (!confirm('Refazer a comparação do zero? O progresso e o resultado atuais serão perdidos.')) return
+	async function restart() {
+		if (!(await confirmDialog({ title: 'Refazer comparação', message: 'Refazer a comparação do zero? O progresso e o resultado atuais serão perdidos.', confirmLabel: 'Refazer', danger: true }))) return
+		back = []
 		ranking.sortState = createSortState(ranking.topics.map((t) => t.id))
 		ranking.comparisons = []
 		ranking.result = null
@@ -66,7 +96,10 @@
 		<div class="result">
 			<header>
 				<h2>Resultado</h2>
-				<button onclick={restart}>Refazer comparação</button>
+				<span class="result-actions">
+					<button onclick={goBack} disabled={!canBack} title="Desfazer a última escolha e reabrir a comparação">↶ Voltar</button>
+					<button onclick={restart}>Refazer comparação</button>
+				</span>
 			</header>
 			<ol>
 				{#each ranking.result as r (r.topicId)}
@@ -74,7 +107,7 @@
 					{#if t}
 						<li ondblclick={() => (topicEdit.id = t.id)} title="Duplo clique para editar ou excluir">
 							<span class="rank">#{r.rank}</span>
-							<div class="thumb"><img src={t.img} alt="" style={imgStyle(t)} /></div>
+							<div class="thumb"><TopicImg topic={t} /></div>
 							<span class="name">{t.name}</span>
 						</li>
 					{/if}
@@ -91,17 +124,21 @@
 		<div class="duel">
 			{#if a}
 				<button class="card" onclick={() => choose('a')}>
-					<div class="thumb"><img src={a.img} alt="" style={imgStyle(a)} /></div>
+					<div class="thumb"><TopicImg topic={a} /></div>
 					<span class="name">{a.name}</span>
 				</button>
 			{/if}
 			<button class="tie" onclick={() => choose('tie')} title="Empate">=</button>
 			{#if b}
 				<button class="card" onclick={() => choose('b')}>
-					<div class="thumb"><img src={b.img} alt="" style={imgStyle(b)} /></div>
+					<div class="thumb"><TopicImg topic={b} /></div>
 					<span class="name">{b.name}</span>
 				</button>
 			{/if}
+		</div>
+		<div class="controls">
+			<button onclick={goBack} disabled={!canBack} title="Desfazer a última escolha">↶ Voltar</button>
+			<button onclick={skip} disabled={!canSkip} title="Não sei escolher agora: pergunta este item de novo mais tarde">Pular</button>
 		</div>
 	{/if}
 </div>
@@ -117,7 +154,7 @@
 		overflow-y: auto;
 	}
 	.hint {
-		opacity: 0.7;
+		opacity: 0.8;
 		margin: auto;
 	}
 	.progress-bar {
@@ -160,7 +197,7 @@
 		overflow: hidden;
 		background-color: var(--color-topic-bg);
 	}
-	.card .thumb img {
+	.card .thumb :global(img) {
 		width: 100%;
 		height: 100%;
 		object-fit: cover;
@@ -184,6 +221,27 @@
 		justify-content: space-between;
 		align-items: center;
 		margin-bottom: var(--gap);
+	}
+	.result-actions {
+		display: flex;
+		gap: 6px;
+	}
+	.controls {
+		display: flex;
+		gap: var(--gap);
+	}
+	.controls button {
+		min-height: 36px;
+		padding: 6px 14px;
+		border: var(--border-width) solid var(--color-accent);
+		background-color: var(--color-surface-dark);
+		color: var(--color-text);
+		cursor: pointer;
+	}
+	.controls button:disabled,
+	.result button:disabled {
+		opacity: 0.4;
+		cursor: default;
 	}
 	.result button {
 		padding: 6px 10px;
@@ -210,7 +268,7 @@
 		flex-shrink: 0;
 		width: 32px;
 		font-weight: 700;
-		opacity: 0.7;
+		opacity: 0.8;
 		text-align: center;
 	}
 	.thumb {
@@ -220,7 +278,7 @@
 		overflow: hidden;
 		background-color: var(--color-topic-bg);
 	}
-	.thumb img {
+	.thumb :global(img) {
 		width: 100%;
 		height: 100%;
 		object-fit: cover;

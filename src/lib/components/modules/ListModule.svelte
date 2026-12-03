@@ -4,7 +4,7 @@
 	// de Tier/Quadrant/Free, aqui não existe "barra lateral de não-posicionados" nem flutuação — todos
 	// os tópicos já estão sempre na lista, só a ordem muda. Por isso usa seu próprio mecanismo de
 	// arrasto (mais simples: reordena o array `order` diretamente), em vez de TopicCard.
-	import { imgStyle } from '#lib/domain/image'
+	import TopicImg from '#lib/components/TopicImg.svelte'
 	import { topicEdit } from '#lib/state/ui-prefs.svelte'
 	import type { ListRanking } from '#lib/domain/types'
 	import type { Workspace } from '#lib/state/workspace.svelte'
@@ -149,10 +149,10 @@
 					onpointerdown={(e) => onpointerdown(e, id)}>⠿</button
 				>
 				{#if ranking.display === 'sphere'}
-					<div class="sphere"><img src={t.img} alt="" style={imgStyle(t)} /></div>
+					<div class="sphere"><TopicImg topic={t} /></div>
 				{:else}
 					{#if ranking.display !== 'name'}
-						<div class="thumb"><img src={t.img} alt="" style={imgStyle(t)} /></div>
+						<div class="thumb"><TopicImg topic={t} /></div>
 					{/if}
 					{#if ranking.display !== 'image'}
 						<span class="name">{t.name}</span>
@@ -192,7 +192,7 @@
 		flex-shrink: 0;
 		width: 32px;
 		font-weight: 700;
-		opacity: 0.7;
+		opacity: 0.8;
 		text-align: center;
 	}
 	.move-buttons {
@@ -233,7 +233,7 @@
 		overflow: hidden;
 		background-color: var(--color-topic-bg);
 	}
-	.thumb img {
+	.thumb :global(img) {
 		width: 100%;
 		height: 100%;
 		object-fit: cover;
@@ -248,7 +248,7 @@
 		overflow: hidden;
 		background-color: var(--color-topic-bg);
 	}
-	.sphere img {
+	.sphere :global(img) {
 		width: 100%;
 		height: 100%;
 		object-fit: cover;

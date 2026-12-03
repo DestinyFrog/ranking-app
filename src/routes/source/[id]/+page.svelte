@@ -12,14 +12,19 @@
 		listRankings,
 		removeTopic,
 		renameRanking,
+		restoreRanking,
 		updateSourceMeta,
 		updateTopic
 	} from '#lib/domain/repo'
 	import { exportLibrary } from '#lib/domain/transfer'
-	import { isPlaceholder } from '#lib/domain/image'
 	import { topicMatches } from '#lib/domain/search'
 	import TopicModal from '#lib/components/TopicModal.svelte'
 	import { RANKING_TYPE_ICON, RANKING_TYPE_LABEL } from '#lib/domain/types'
+	import { confirmDialog, promptDialog, toast } from '#lib/state/feedback.svelte'
+	import ActionMenu from '#lib/components/ActionMenu.svelte'
+	import SearchBox from '#lib/components/SearchBox.svelte'
+	import TopicImg from '#lib/components/TopicImg.svelte'
+	import NewRankingDialog from '#lib/components/NewRankingDialog.svelte'
 	import type { Ranking, RankingType, Source, Topic } from '#lib/domain/types'
 
 	const sourceId = $derived(page.params.id!)
@@ -52,7 +57,7 @@
 
 	async function renameSource() {
 		if (!source) return
-		const name = prompt('Novo título da biblioteca:', source.title)?.trim().slice(0, 60)
+		const name = (await promptDialog({ title: 'Renomear biblioteca', label: 'Novo título', value: source.title, maxlength: 60 }))?.trim().slice(0, 60)
 		if (!name || name === source.title) return
 		const { sourceId: id } = await updateSourceMeta(source.id, { title: name })
 		await afterMutation(id)
@@ -60,7 +65,12 @@
 
 	async function editTags() {
 		if (!source) return
-		const raw = prompt('Tags de busca (separadas por vírgula, só usadas para buscar, não aparecem como metadado):', source.tags.join(', '))
+		const raw = await promptDialog({
+			title: 'Tags de busca',
+			label: 'Separadas por vírgula; só são usadas para buscar, não aparecem como metadado',
+			value: source.tags.join(', '),
+			multiline: true
+		})
 		if (raw === null) return
 		const tags = raw
 			.split(',')
@@ -97,27 +107,43 @@
 
 	// ---- novo ranking ----
 	let creatingRanking = $state(false)
-	let newRankingType = $state<RankingType>('tier')
-	let newRankingTitle = $state('')
-	const types: RankingType[] = ['tier', 'quadrant', 'free', 'list', 'pairwise']
 
-	async function submitNewRanking(ev: SubmitEvent) {
-		ev.preventDefault()
+	async function submitNewRanking(type: RankingType, title: string) {
 		if (!source) return
-		const r = await createRanking(source.id, newRankingType, newRankingTitle || RANKING_TYPE_LABEL[newRankingType])
+		const r = await createRanking(source.id, type, title)
 		creatingRanking = false
-		newRankingTitle = ''
 		goto(`/source/${source.id}/ranking/${r.id}`)
 	}
 
-	async function removeRanking(r: Ranking) {
-		if (!confirm(`Excluir o ranking "${r.title}"?`)) return
+	async function removeRanking(rk: Ranking) {
+		const r = $state.snapshot(rk) as Ranking
+		// ranking compartilhado: a sala local some junto, então só aqui vale confirmar de antemão
+		if (r.share) {
+			const ok = await confirmDialog({
+				title: 'Excluir ranking compartilhado',
+				message: `Excluir "${r.title}"? Ele sai deste dispositivo; o link continua existindo para quem já o tem.`,
+				confirmLabel: 'Excluir',
+				danger: true
+			})
+			if (!ok) return
+		}
 		await deleteRanking(r.id)
 		rankings = rankings.filter((x) => x.id !== r.id)
+		toast(`Ranking "${r.title}" excluído`, {
+			action: r.share
+				? undefined
+				: {
+						label: 'Desfazer',
+						run: async () => {
+							await restoreRanking(r)
+							if (source) rankings = await listRankings(source.id)
+						}
+					}
+		})
 	}
 
 	async function renameTheRanking(r: Ranking) {
-		const name = prompt('Novo título do ranking:', r.title)?.trim().slice(0, 60)
+		const name = (await promptDialog({ title: 'Renomear ranking', label: 'Novo título', value: r.title, maxlength: 60 }))?.trim().slice(0, 60)
 		if (!name || name === r.title) return
 		await renameRanking(r.id, name)
 		rankings = rankings.map((x) => (x.id === r.id ? { ...x, title: name } : x))
@@ -129,21 +155,31 @@
 
 	{#if notFound}
 		<p class="empty">Biblioteca não encontrada.</p>
-	{:else if source}
+	{:else if !source}
+		<div class="layout" aria-busy="true" aria-label="Carregando biblioteca">
+			<div class="left">
+				<div class="skeleton sk" style="height:34px;width:70%"></div>
+				<div class="skeleton sk" style="height:20px;width:40%;margin-top:14px"></div>
+				<div class="skeleton sk" style="height:64px;margin-top:24px"></div>
+				<div class="skeleton sk" style="height:64px;margin-top:8px"></div>
+			</div>
+			<div class="grid">{#each Array(12) as _, i (i)}<div class="skeleton sk" style="aspect-ratio:3/4"></div>{/each}</div>
+		</div>
+	{:else}
 		<div class="layout">
 			<div class="left">
 				<header class="meta">
 					<div class="title-row">
 						<h1>{source.title}</h1>
-						{#if source.kind === 'local'}<button class="icon" onclick={renameSource} title="Renomear" aria-label="Renomear">✎</button>{/if}
+						{#if source.kind === 'local'}<button class="btn sm" onclick={renameSource} title="Renomear" aria-label="Renomear biblioteca">✎</button>{/if}
 					</div>
 					<div class="badges">
 						<span class="badge" class:mine={source.kind === 'local'}>{source.kind === 'local' ? '● Local' : '◆ Nativo (edições criam uma cópia)'}</span>
 						{#if baseTitle}<span class="origin">forkada de "{baseTitle}"</span>{/if}
 					</div>
 					<div class="meta-actions">
-						<button class="export" onclick={doExportLibrary}>Exportar biblioteca (JSON)</button>
-						<button class="export" onclick={editTags} title="Tags de busca da biblioteca (não aparecem como metadado)">
+						<button class="btn sm" onclick={doExportLibrary}>Exportar biblioteca (JSON)</button>
+						<button class="btn sm" onclick={editTags} title="Tags de busca da biblioteca (não aparecem como metadado)">
 							Tags de busca{source.tags.length ? ` (${source.tags.length})` : ''}
 						</button>
 					</div>
@@ -152,24 +188,8 @@
 				<section class="rankings">
 					<div class="rankings-head">
 						<h2>Rankings</h2>
-						<button class="add" onclick={() => (creatingRanking = true)}>+ Novo ranking</button>
+						<button class="btn primary sm" onclick={() => (creatingRanking = true)} disabled={!source.topics.length} title={source.topics.length ? '' : 'Adicione tópicos à biblioteca primeiro'}>+ Novo ranking</button>
 					</div>
-					{#if creatingRanking}
-						<form class="new-ranking" onsubmit={submitNewRanking}>
-							<div class="type-picker">
-								{#each types as t (t)}
-									<button type="button" class:on={newRankingType === t} onclick={() => (newRankingType = t)}>
-										{RANKING_TYPE_ICON[t]} {RANKING_TYPE_LABEL[t]}
-									</button>
-								{/each}
-							</div>
-							<input bind:value={newRankingTitle} placeholder={RANKING_TYPE_LABEL[newRankingType]} maxlength="60" />
-							<div class="actions">
-								<button type="button" onclick={() => (creatingRanking = false)}>Cancelar</button>
-								<button type="submit" class="primary">Criar</button>
-							</div>
-						</form>
-					{/if}
 					{#if rankings.length}
 						<ul class="ranking-list">
 							{#each rankings as r (r.id)}
@@ -182,8 +202,13 @@
 										</span>
 									</a>
 									<div class="ranking-tools">
-										<button onclick={() => renameTheRanking(r)} aria-label="Renomear ranking" title="Renomear">✎</button>
-										<button onclick={() => removeRanking(r)} aria-label="Excluir ranking" title="Excluir">×</button>
+										<ActionMenu
+											label="Ações do ranking {r.title}"
+											items={[
+												{ label: 'Renomear', run: () => renameTheRanking(r) },
+												{ label: 'Excluir', run: () => removeRanking(r), danger: true }
+											]}
+										/>
 									</div>
 								</li>
 							{/each}
@@ -197,15 +222,15 @@
 			<section class="topics">
 				<div class="topics-head">
 					<h2>Tópicos ({source.topics.length})</h2>
-					<input type="search" placeholder="Buscar tópico…" aria-label="Buscar tópico" bind:value={query} />
-					<button class="add" onclick={() => (modalMode = 'add')}>+ Tópico</button>
+					<SearchBox bind:value={query} placeholder="Buscar tópico…  ( / )" label="Buscar tópico" />
+					<button class="btn primary sm" onclick={() => (modalMode = 'add')}>+ Tópico</button>
 				</div>
 				{#if visibleTopics.length}
 					<ul class="grid">
 						{#each visibleTopics as t (t.id)}
 							<li>
 								<button class="topic-card" onclick={() => (modalMode = { topic: t })}>
-									<img src={t.img} alt="" loading="lazy" class:placeholder={isPlaceholder(t.img)} />
+									<TopicImg topic={t} />
 									<span>{t.name}</span>
 								</button>
 							</li>
@@ -216,6 +241,10 @@
 				{/if}
 			</section>
 		</div>
+
+		{#if creatingRanking}
+			<NewRankingDialog sourceTitle={source.title} onCreate={submitNewRanking} onClose={() => (creatingRanking = false)} />
+		{/if}
 
 		{#if modalMode !== 'none'}
 			<TopicModal
@@ -294,13 +323,6 @@
 		align-items: center;
 		gap: 8px;
 	}
-	.icon {
-		padding: 4px 8px;
-		border: 0;
-		background-color: var(--color-surface-dark);
-		color: var(--color-text);
-		cursor: pointer;
-	}
 	.badges {
 		display: flex;
 		gap: 8px;
@@ -322,19 +344,12 @@
 	}
 	.origin {
 		font-size: 11px;
-		opacity: 0.6;
+		opacity: 0.8;
 		font-style: italic;
 	}
 	.meta-actions {
 		display: flex;
 		gap: 8px;
-	}
-	.export {
-		padding: 6px 10px;
-		border: 0;
-		background-color: var(--color-surface);
-		color: var(--color-text);
-		cursor: pointer;
 	}
 	.topics-head,
 	.rankings-head {
@@ -343,19 +358,8 @@
 		gap: var(--gap);
 		margin-bottom: 10px;
 	}
-	.topics-head input {
+	.topics-head :global(.search) {
 		flex: 1;
-		padding: 6px 8px;
-		background-color: var(--color-surface-dark);
-		border: var(--border-width) solid var(--color-surface-dark);
-		color: var(--color-text);
-	}
-	.add {
-		padding: 6px 12px;
-		border: 0;
-		background-color: var(--color-accent);
-		color: var(--color-text);
-		cursor: pointer;
 	}
 	.grid {
 		display: grid;
@@ -391,62 +395,16 @@
 	.topic-card:hover {
 		outline: var(--border-width) solid var(--color-accent);
 	}
-	.topic-card img {
+	.topic-card :global(img) {
 		width: 100%;
 		aspect-ratio: 3 / 4;
 		object-fit: cover;
 		background-color: var(--color-topic-bg);
 	}
-	.topic-card img.placeholder {
-		opacity: 0.7;
-	}
 	.topic-card span {
 		overflow: hidden;
 		text-overflow: ellipsis;
 		white-space: nowrap;
-	}
-	.new-ranking {
-		display: flex;
-		flex-direction: column;
-		gap: 8px;
-		padding: var(--gap);
-		margin-bottom: 12px;
-		background-color: var(--color-surface);
-	}
-	.type-picker {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 6px;
-	}
-	.type-picker button {
-		padding: 6px 10px;
-		border: var(--border-width) solid var(--color-accent);
-		background-color: var(--color-surface-dark);
-		color: var(--color-text);
-		cursor: pointer;
-	}
-	.type-picker button.on {
-		background-color: var(--color-accent);
-	}
-	.new-ranking input {
-		padding: 6px 8px;
-		background-color: var(--color-surface-dark);
-		border: var(--border-width) solid var(--color-surface-dark);
-		color: var(--color-text);
-	}
-	.new-ranking .actions {
-		display: flex;
-		gap: 8px;
-		justify-content: flex-end;
-	}
-	.new-ranking button {
-		padding: 6px 12px;
-		cursor: pointer;
-	}
-	.new-ranking .primary {
-		background-color: var(--color-accent);
-		border: 0;
-		color: var(--color-text);
 	}
 	.ranking-list {
 		display: flex;
@@ -482,7 +440,7 @@
 		min-width: 0;
 	}
 	.ranking-card small {
-		opacity: 0.7;
+		opacity: 0.8;
 	}
 	.ranking-tools {
 		display: flex;
@@ -490,18 +448,8 @@
 		gap: 2px;
 		padding: 0 6px;
 	}
-	.ranking-tools button {
-		padding: 6px 8px;
-		border: 0;
-		background: transparent;
-		color: var(--color-text);
-		cursor: pointer;
-		opacity: 0.6;
-	}
-	.ranking-tools button:hover {
-		opacity: 1;
-	}
 	.empty {
-		opacity: 0.7;
+		opacity: 0.8;
 	}
 </style>
+

@@ -8,13 +8,15 @@
 	import DisplaySelect from './DisplaySelect.svelte'
 	import SizeRange from './SizeRange.svelte'
 	import TopicCard from './TopicCard.svelte'
+	import SearchBox from './SearchBox.svelte'
 	import { topicEdit } from '#lib/state/ui-prefs.svelte'
 	import { sidebar, persistSidebar } from '#lib/state/ui-prefs.svelte'
 	import { topicMatches } from '#lib/domain/search'
+	import { dnd } from '#lib/state/dnd.svelte'
 	import type { Workspace } from '#lib/state/workspace.svelte'
 	import type { FreeRanking, Placement, QuadrantRanking, Ranking, TierRanking } from '#lib/domain/types'
 
-	let { workspace, showBar = true }: { workspace: Workspace; showBar?: boolean } = $props()
+	let { workspace, showBar = true, onAddTopic, shared = false }: { workspace: Workspace; showBar?: boolean; onAddTopic: () => void; shared?: boolean } = $props()
 
 	function hasPlacements(r: Ranking): r is TierRanking | QuadrantRanking | FreeRanking {
 		return r.type === 'tier' || r.type === 'quadrant' || r.type === 'free'
@@ -27,6 +29,7 @@
 	// tópicos flutuantes (pos) continuam renderizados aqui: o <li> fica no DOM da barra, mas
 	// vira position:fixed e passa a aparecer sobre o módulo onde foi solto (mesmo padrão do
 	// protótipo antigo). Só os colocados numa linha de tier (place) somem da barra.
+	const unplacedCount = $derived(ranking.topics.filter((t) => !placements[t.id]?.place).length)
 	const visible = $derived(ranking.topics.filter((t) => !placements[t.id]?.place && topicMatches(t, query)))
 
 	function onPlace(topicId: string, p: Placement) {
@@ -71,21 +74,24 @@
 </script>
 
 {#if sidebar.collapsed}
-	<button
-		class="reopen"
-		class:right={sidebar.side === 'right'}
-		onclick={() => {
-			sidebar.collapsed = false
-			persistSidebar()
-		}}
-		title="Mostrar barra de tópicos"
-		aria-label="Mostrar barra de tópicos"
-	>
-		{sidebar.side === 'left' ? '»' : '«'}
-	</button>
+	<div class="reopen" class:right={sidebar.side === 'right'}>
+		<button
+			onclick={() => {
+				sidebar.collapsed = false
+				persistSidebar()
+			}}
+			title="Mostrar barra de tópicos"
+			aria-label="Mostrar barra de tópicos"
+		>
+			{sidebar.side === 'left' ? '»' : '«'}
+		</button>
+		<button class="reopen-label" onclick={() => { sidebar.collapsed = false; persistSidebar() }} title="Mostrar barra de tópicos" aria-label="Mostrar barra de tópicos">Tópicos</button>
+		<button onclick={onAddTopic} title="Adicionar tópico" aria-label="Adicionar tópico">+</button>
+	</div>
 {:else}
-	<aside id="left-bar" class="sidebar" class:right={sidebar.side === 'right'} style:width={`${sidebar.width}px`}>
+	<aside id="left-bar" class="sidebar" class:drop-target={dnd.overBar} class:right={sidebar.side === 'right'} style:width={`${sidebar.width}px`}>
 		<div class="toolbar">
+			<button class="add-topic" onclick={onAddTopic} title="Adicionar um tópico a este ranking{shared ? ' (todos que têm o link verão)' : ''}">+ Tópico</button>
 			<DisplaySelect bind:display={ranking.display} />
 			<SizeRange bind:size={ranking.size} />
 			<div class="sidebar-actions">
@@ -113,7 +119,7 @@
 		</div>
 
 		{#if showBar}
-			<input type="search" class="search" placeholder="Buscar tópico…" aria-label="Buscar tópico pelo nome" bind:value={query} />
+			<div class="search"><SearchBox compact bind:value={query} placeholder="Buscar tópico…  ( / )" label="Buscar tópico pelo nome" count={query.trim() ? `${visible.length} de ${unplacedCount}` : `${unplacedCount} a colocar`} /></div>
 			<ul class="ul-topic">
 				{#each visible as topic (topic.id)}
 					<TopicCard
@@ -129,7 +135,15 @@
 						onKeyMove={ranking.type === 'tier' ? (action) => onKeyMoveFromBar(topic.id, action) : undefined}
 					/>
 				{:else}
-					<p class="empty">Nenhum tópico encontrado.</p>
+					<p class="empty">
+						{#if query.trim()}
+							Nenhum tópico encontrado.
+						{:else if !ranking.topics.length}
+							Nenhum tópico ainda. Use “+ Tópico” para adicionar.
+						{:else}
+							Todos os tópicos já foram colocados.
+						{/if}
+					</p>
 				{/each}
 			</ul>
 		{/if}
@@ -157,12 +171,60 @@
 	.sidebar.right {
 		order: 2;
 	}
+	/* durante um arrasto: soltar aqui devolve o tópico à barra */
+	.sidebar.drop-target {
+		outline: 3px dashed var(--color-text);
+		outline-offset: -6px;
+	}
+	.add-topic {
+		min-height: 34px;
+		border: 0;
+		background-color: var(--color-accent);
+		color: var(--color-text);
+		font-weight: 600;
+		cursor: pointer;
+	}
+	/* celular: a barra vira uma gaveta embaixo (a largura/lado salvos são do desktop e não comem a
+	   área do módulo onde o tópico é solto). O id #left-bar continua valendo para o hit-test do arrasto. */
 	@media (max-width: 760px) {
-		/* a largura/lado é uma preferência salva do desktop; numa tela de celular ela não pode
-		   comer a área do módulo (onde o tópico é solto) — por isso um teto à parte aqui, além do
-		   clamp já aplicado ao redimensionar (ui-prefs.svelte.ts / onResizeMove) */
 		.sidebar {
-			max-width: min(60vw, 210px);
+			order: 2;
+			width: 100% !important;
+			height: 38dvh;
+			padding: 8px var(--gap);
+			border-top: var(--border-width) solid var(--color-accent);
+		}
+		.sidebar.right {
+			order: 2;
+		}
+		.toolbar {
+			flex-direction: row;
+			flex-wrap: wrap;
+			align-items: center;
+		}
+		.toolbar > :global(*) {
+			flex: 1 1 110px;
+		}
+		.sidebar-actions {
+			flex: 0 0 auto !important;
+		}
+		.resize-handle {
+			display: none;
+		}
+		.reopen,
+		.reopen.right {
+			flex-direction: row;
+			order: 2;
+			width: 100%;
+			height: 44px;
+			border-top: var(--border-width) solid var(--color-accent);
+		}
+		.reopen .reopen-label {
+			writing-mode: horizontal-tb;
+			flex: 1;
+		}
+		.reopen button {
+			min-width: 56px;
 		}
 	}
 	.toolbar {
@@ -177,6 +239,7 @@
 	}
 	.sidebar-actions button {
 		flex: 1;
+		min-height: 30px;
 		padding: 4px;
 		border: var(--border-width) solid var(--color-accent);
 		background-color: var(--color-surface-dark);
@@ -184,13 +247,7 @@
 		cursor: pointer;
 	}
 	.search {
-		width: 100%;
-		padding: 4px 6px;
 		margin-bottom: var(--gap);
-		border: var(--border-width) solid var(--color-surface-dark);
-		background-color: var(--color-surface-dark);
-		color: var(--color-text);
-		font-size: 12px;
 	}
 	.ul-topic {
 		display: flex;
@@ -205,30 +262,63 @@
 	}
 	.empty {
 		font-size: 12px;
-		opacity: 0.7;
+		opacity: 0.8;
 	}
+	/* alça de redimensionar: faixa de 14px (fácil de acertar) com um filete que aparece ao passar o mouse */
 	.resize-handle {
 		position: absolute;
 		top: 0;
-		right: -3px;
-		width: 6px;
+		right: -7px;
+		z-index: 5;
+		width: 14px;
 		height: 100%;
 		cursor: ew-resize;
 		touch-action: none;
 	}
+	.resize-handle::after {
+		content: '';
+		position: absolute;
+		top: 0;
+		bottom: 0;
+		left: 5px;
+		width: 4px;
+		border-radius: 2px;
+		background-color: var(--color-accent);
+		opacity: 0;
+		transition: opacity 0.15s;
+	}
+	.resize-handle:hover::after,
+	.resize-handle:active::after {
+		opacity: 1;
+	}
 	.sidebar.right .resize-handle {
 		right: auto;
-		left: -3px;
+		left: -7px;
 	}
 	.reopen {
+		display: flex;
+		flex-direction: column;
 		flex-shrink: 0;
-		width: 22px;
+		width: 28px;
 		height: 100%;
-		border: 0;
 		background-color: var(--color-surface);
+		order: 0;
+	}
+	.reopen button {
+		min-height: 40px;
+		border: 0;
+		background: transparent;
 		color: var(--color-text);
 		cursor: pointer;
-		order: 0;
+	}
+	.reopen button:hover {
+		background-color: var(--color-accent);
+	}
+	.reopen .reopen-label {
+		flex: 1;
+		writing-mode: vertical-rl;
+		font-size: 12px;
+		letter-spacing: 0.06em;
 	}
 	.reopen.right {
 		order: 2;

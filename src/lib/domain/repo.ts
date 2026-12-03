@@ -39,6 +39,8 @@ export interface LibraryEntry {
 	topicCount: number
 	/** quantos Rankings desta Source existem, por tipo (só tipos com pelo menos 1 aparecem) */
 	rankingCounts: Partial<Record<RankingType, number>>
+	/** última atividade (edição da biblioteca ou de um ranking dela), para ordenar por recentes */
+	lastActivity: string
 }
 
 /** Catálogo da tela de biblioteca: templates nativos + Sources locais do navegador. */
@@ -47,7 +49,9 @@ export async function listLibrary(): Promise<LibraryEntry[]> {
 	const natives = nativeTemplates.map(materializeNative)
 	const allRankings = await db.rankings.toArray()
 	const countsBySource = new Map<string, Partial<Record<RankingType, number>>>()
+	const activity = new Map<string, string>()
 	for (const r of allRankings) {
+		if (r.updatedAt > (activity.get(r.sourceId) ?? '')) activity.set(r.sourceId, r.updatedAt)
 		const counts = countsBySource.get(r.sourceId) ?? {}
 		counts[r.type] = (counts[r.type] ?? 0) + 1
 		countsBySource.set(r.sourceId, counts)
@@ -55,7 +59,8 @@ export async function listLibrary(): Promise<LibraryEntry[]> {
 	return [...locals, ...natives].map((source) => ({
 		source,
 		topicCount: source.topics.length,
-		rankingCounts: countsBySource.get(source.id) ?? {}
+		rankingCounts: countsBySource.get(source.id) ?? {},
+		lastActivity: [source.updatedAt, activity.get(source.id) ?? ''].sort().pop()!
 	}))
 }
 
@@ -324,4 +329,9 @@ export async function deleteRanking(id: string): Promise<void> {
 	const r = await db.rankings.get(id)
 	await db.rankings.delete(id)
 	if (r?.share) await db.rooms.delete(r.share.room)
+}
+
+/** Desfaz uma exclusão de ranking (recoloca o objeto como estava). */
+export async function restoreRanking(ranking: Ranking): Promise<void> {
+	await db.rankings.put(ranking)
 }

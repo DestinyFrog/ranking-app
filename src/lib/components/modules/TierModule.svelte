@@ -2,8 +2,12 @@
 	import TopicCard from '../TopicCard.svelte'
 	import { topicEdit } from '#lib/state/ui-prefs.svelte'
 	import { peers } from '#lib/collab/sync.svelte'
-	import { imgStyle, nameFontSize } from '#lib/domain/image'
+	import { nameFontSize } from '#lib/domain/image'
 	import { newId } from '#lib/domain/id'
+	import TopicImg from '#lib/components/TopicImg.svelte'
+	import { dnd } from '#lib/state/dnd.svelte'
+	import { undo } from '#lib/state/history.svelte'
+	import { toast } from '#lib/state/feedback.svelte'
 	import type { TierRanking } from '#lib/domain/types'
 	import type { Workspace } from '#lib/state/workspace.svelte'
 
@@ -42,11 +46,13 @@
 		ranking.rows.push({ id: newId('row-'), label: 'Novo', color: '#7fbfff' })
 	}
 	function removeRow(id: string) {
+		const label = ranking.rows.find((r) => r.id === id)?.label
 		release(id)
 		ranking.rows.splice(
 			ranking.rows.findIndex((r) => r.id === id),
 			1
 		)
+		toast(`Linha “${label}” removida`, { action: { label: 'Desfazer', run: undo } })
 	}
 	function move(index: number, dir: -1 | 1) {
 		const j = index + dir
@@ -87,7 +93,7 @@
 					<button onclick={() => removeRow(row.id)} aria-label="Remover">×</button>
 				</div>
 			</div>
-			<ul class="area" data-row-id={row.id}>
+			<ul class="area" class:drop-target={dnd.row === row.id} data-row-id={row.id}>
 				{#each topicsIn(row.id) as t (t.id)}
 					<TopicCard
 						topic={t}
@@ -106,12 +112,15 @@
 						agreed={agreed(t.id)}
 					/>
 				{/each}
+				{#if !topicsIn(row.id).length && !ghostsIn(row.id).length}
+					<li class="placeholder" aria-hidden="true">{dnd.active ? 'Solte aqui' : 'Arraste tópicos para esta linha'}</li>
+				{/if}
 				{#each ghostsIn(row.id) as g (g.by + g.t.id)}
 					<li class="ghost" class:sphere={ranking.display === 'sphere'} style:--peer={peers.colors[g.by] ?? 'currentColor'} title="{g.t.name} — posição de outra pessoa">
 						{#if ranking.display !== 'image' && ranking.display !== 'sphere'}<header style:font-size="{nameFontSize(g.t.name)}px"><span class="clamp">{g.t.name}</span></header>{/if}
 						{#if ranking.display !== 'name'}
 							<div class="frame" class:round={ranking.display === 'sphere'}>
-								<img src={g.t.img} alt="" draggable="false" style={imgStyle(g.t)} />
+								<TopicImg topic={g.t} />
 							</div>
 						{/if}
 					</li>
@@ -163,17 +172,24 @@
 	}
 	.tools {
 		display: flex;
-		gap: 2px;
-		opacity: 0.35;
+		flex-wrap: wrap;
+		gap: 4px;
+		opacity: 0.75;
 		transition: opacity 0.15s;
+	}
+	/* sem hover (toque): as ferramentas ficam sempre visíveis e com alvo maior */
+	@media (hover: none) {
+		.tools {
+			opacity: 1;
+		}
 	}
 	.label:hover .tools,
 	.label:focus-within .tools {
 		opacity: 1;
 	}
 	.tools button {
-		width: 20px;
-		height: 20px;
+		width: 26px;
+		height: 26px;
 		padding: 0;
 		border: 0;
 		background: rgb(0 0 0 / 0.2);
@@ -184,9 +200,16 @@
 		opacity: 0.3;
 		cursor: default;
 	}
+	@media (pointer: coarse) {
+		.tools button,
+		.tools input[type='color'] {
+			width: 34px !important;
+			height: 34px !important;
+		}
+	}
 	.tools input[type='color'] {
-		width: 20px;
-		height: 20px;
+		width: 26px;
+		height: 26px;
 		padding: 0;
 		border: 0;
 		background: none;
@@ -203,6 +226,24 @@
 	}
 	.area :global(.topic) {
 		margin-bottom: 0;
+	}
+	.area {
+		transition: background-color 0.12s;
+	}
+	/* linha sob o ponteiro durante um arrasto */
+	.area.drop-target {
+		background-color: color-mix(in srgb, var(--color-accent) 28%, transparent);
+		outline: 2px dashed var(--color-text);
+		outline-offset: -4px;
+	}
+	.placeholder {
+		align-self: center;
+		margin: auto;
+		padding: 8px;
+		font-size: 13px;
+		opacity: 0.75;
+		pointer-events: none;
+		user-select: none;
 	}
 	.ghost {
 		width: var(--cell-size);
@@ -244,7 +285,7 @@
 		border-radius: 50%;
 		overflow: hidden; /* a imagem (e o zoom/enquadramento) fica recortada no círculo */
 	}
-	.ghost img {
+	.ghost :global(img) {
 		display: block;
 		width: 100%;
 		height: 100%;

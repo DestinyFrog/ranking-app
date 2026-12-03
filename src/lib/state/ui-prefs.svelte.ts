@@ -9,10 +9,8 @@ interface SidebarPrefs {
 }
 
 function load(): SidebarPrefs {
-	// no celular a barra ocupava largura demais e sobrava pouco espaço pra soltar um tópico no
-	// módulo — sem preferência salva ainda, começa fechada numa tela estreita (mesmo padrão do
-	// protótipo antigo: no mobile as gavetas começam fechadas).
-	const defaults: SidebarPrefs = { width: 190, side: 'left', collapsed: window.innerWidth < 760 }
+	// no celular a barra vira uma gaveta embaixo (ver Sidebar.svelte), então começa aberta também.
+	const defaults: SidebarPrefs = { width: 190, side: 'left', collapsed: false }
 	try {
 		const raw = localStorage.getItem(KEY)
 		if (raw) return { ...defaults, ...JSON.parse(raw) }
@@ -34,3 +32,26 @@ export function persistSidebar() {
 
 /** Tópico do Ranking aberto no modal de edição/exclusão (duplo clique no cartão). */
 export const topicEdit = $state<{ id: string | null }>({ id: null })
+
+// Dica de uso do editor de ranking: aparece até ser dispensada (preferência do dispositivo).
+const HINT_KEY = 'ui:hint-dismissed'
+export const hints = $state<{ dismissed: boolean }>({
+	dismissed: (() => {
+		try {
+			return localStorage.getItem(HINT_KEY) === '1'
+		} catch {
+			return false
+		}
+	})()
+})
+export function dismissHint() {
+	hints.dismissed = true
+	try {
+		localStorage.setItem(HINT_KEY, '1')
+	} catch {
+		/* ignora */
+	}
+}
+
+/** Painel de atalhos de teclado (abre com "?"). */
+export const shortcuts = $state({ open: false })

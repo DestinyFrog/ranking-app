@@ -5,7 +5,9 @@
 	// (linha de tier / barra / flutuando), indexação fracionária de rank. Portado quase ao pé da
 	// letra de old/src/lib/Topic.svelte, mas parametrizado (sem depender de um store global) para
 	// poder ser reusado pelos módulos Tier, Quadrant e Free.
-	import { isPlaceholder, imgStyle, nameFontSize } from '#lib/domain/image'
+	import { isPlaceholder, nameFontSize } from '#lib/domain/image'
+	import TopicImg from './TopicImg.svelte'
+	import { dnd } from '#lib/state/dnd.svelte'
 	import type { Placement, Topic, TopicDisplay } from '#lib/domain/types'
 
 	let {
@@ -158,6 +160,72 @@
 		const y = Math.min(Math.max(0, ev.clientY - offset_y), Math.max(0, maxY))
 		element.style.left = `${x}px`
 		element.style.top = `${y}px`
+		if (!feedbackQueued) {
+			feedbackQueued = true
+			requestAnimationFrame(() => {
+				feedbackQueued = false
+				if (dragging) showFeedback(ev.clientX, ev.clientY)
+			})
+		}
+	}
+
+	// ---- feedback visual do arrasto: linha de destino, barra e marcador de inserção ----
+	let feedbackQueued = false
+	let marked: HTMLElement | null = null
+	function clearFeedback() {
+		marked?.classList.remove('drop-before', 'drop-after')
+		marked = null
+		dnd.active = false
+		dnd.row = null
+		dnd.overBar = false
+	}
+
+	/** Hit-test: de qual linha/barra o ponteiro está e entre quais irmãos o cartão entraria. */
+	function locate(clientX: number, clientY: number) {
+		const rect = element.getBoundingClientRect()
+		element.style.pointerEvents = 'none' // para o hit-test não achar o próprio tópico
+		const stack = document.elementsFromPoint(clientX, clientY)
+		element.style.pointerEvents = ''
+
+		const rowEl = stack.map((e) => e.closest<HTMLElement>('[data-row-id]')).find(Boolean) ?? null
+		const isFloating = (e: Element) => e.closest<HTMLElement>('.topic')?.style.position === 'fixed'
+		const overBar = stack.some((e) => e.closest('#left-bar') && !isFloating(e))
+
+		let others: { el: HTMLElement; rank: number }[] = []
+		let at = 0
+		if (rowEl && !overBar) {
+			others = [...rowEl.querySelectorAll<HTMLElement>('[data-id]')]
+				.filter((li) => li !== element)
+				.map((li) => ({ el: li, rank: Number(li.dataset.rank) }))
+				.filter((o) => !Number.isNaN(o.rank))
+				.sort((a, b) => a.rank - b.rank)
+			const cx = rect.left + rect.width / 2
+			others.forEach(({ el }, i) => {
+				const r = el.getBoundingClientRect()
+				const above = r.bottom < clientY
+				const sameLineLeft = clientY <= r.bottom && clientY >= r.top && r.left + r.width / 2 < cx
+				if (above || sameLineLeft) at = i + 1
+			})
+		}
+		return { rect, rowEl, overBar, others, at }
+	}
+
+	function showFeedback(clientX: number, clientY: number) {
+		const { rowEl, overBar, others, at } = locate(clientX, clientY)
+		dnd.active = true
+		dnd.overBar = overBar
+		dnd.row = rowEl && !overBar ? (rowEl.dataset.rowId ?? null) : null
+		marked?.classList.remove('drop-before', 'drop-after')
+		marked = null
+		if (dnd.row && others.length) {
+			if (at < others.length) {
+				marked = others[at].el
+				marked.classList.add('drop-before')
+			} else {
+				marked = others[others.length - 1].el
+				marked.classList.add('drop-after')
+			}
+		}
 	}
 
 	function clearInline() {
@@ -169,30 +237,11 @@
 
 	// Decide onde o tópico fica ao soltar: barra, linha de tier ou flutuando
 	function drop(ev: PointerEvent) {
-		const rect = element.getBoundingClientRect()
-		element.style.pointerEvents = 'none' // para o hit-test não achar o próprio tópico
-		const stack = document.elementsFromPoint(ev.clientX, ev.clientY)
-		element.style.pointerEvents = ''
-
-		const rowEl = stack.map((e) => e.closest<HTMLElement>('[data-row-id]')).find(Boolean)
-		const isFloating = (e: Element) => e.closest<HTMLElement>('.topic')?.style.position === 'fixed'
-		const overBar = stack.some((e) => e.closest('#left-bar') && !isFloating(e))
+		const { rowEl, overBar, others, at } = locate(ev.clientX, ev.clientY)
+		clearFeedback()
 
 		if (rowEl && !overBar) {
 			const row = rowEl.dataset.rowId!
-			const others = [...rowEl.querySelectorAll<HTMLElement>('[data-id]')]
-				.filter((li) => li !== element)
-				.map((li) => ({ el: li, rank: Number(li.dataset.rank) }))
-				.filter((o) => !Number.isNaN(o.rank))
-				.sort((a, b) => a.rank - b.rank)
-			const cx = rect.left + rect.width / 2
-			let at = 0
-			others.forEach(({ el }, i) => {
-				const r = el.getBoundingClientRect()
-				const above = r.bottom < ev.clientY
-				const sameLineLeft = ev.clientY <= r.bottom && ev.clientY >= r.top && r.left + r.width / 2 < cx
-				if (above || sameLineLeft) at = i + 1
-			})
 			const lo = others[at - 1]?.rank ?? (others[at]?.rank ?? 0) - 2
 			const hi = others[at]?.rank ?? lo + 2
 			clearInline()
@@ -217,7 +266,10 @@
 			registerTap()
 		}
 		pending = null
-		if (dragging && ev.type === 'pointercancel') clearInline()
+		if (dragging && ev.type === 'pointercancel') {
+			clearInline()
+			clearFeedback()
+		}
 		if (dragging && ev.type === 'pointerup') {
 			drop(ev)
 			const click = Math.hypot(ev.clientX - down_x, ev.clientY - down_y) < 5
@@ -259,7 +311,7 @@
 >
 	{#if display === 'sphere'}
 		<div class="sphere" role="img" aria-label={topic.name} title={topic.name}>
-			<img src={topic.img} alt="" draggable="false" style={imgStyle(topic)} />
+			<TopicImg {topic} />
 		</div>
 	{:else}
 		{#if display !== 'image'}
@@ -269,7 +321,7 @@
 			</header>
 		{/if}
 		{#if display !== 'name'}
-			<div class="frame"><img src={topic.img} alt={topic.name} draggable="false" style={imgStyle(topic)} /></div>
+			<div class="frame"><TopicImg {topic} alt={topic.name} /></div>
 		{/if}
 	{/if}
 	{#if agreed}<span class="agree" aria-hidden="true">🤝</span>{/if}
@@ -301,6 +353,13 @@
 	}
 	.topic.floating {
 		touch-action: none;
+	}
+	/* marcador de inserção durante o arrasto: barra clara ao lado do cartão vizinho */
+	:global(.topic.drop-before) {
+		box-shadow: -6px 0 0 -1px var(--color-text);
+	}
+	:global(.topic.drop-after) {
+		box-shadow: 6px 0 0 -1px var(--color-text);
 	}
 	.topic header {
 		position: relative;
@@ -372,14 +431,14 @@
 		aspect-ratio: 3 / 4;
 		background-color: var(--color-topic-bg);
 	}
-	.sphere img {
+	.sphere :global(img) {
 		position: absolute;
 		inset: 0;
 		width: 100%;
 		height: 100%;
 		object-fit: cover;
 	}
-	.frame img {
+	.frame :global(img) {
 		display: block;
 		width: 100%;
 		height: 100%;

@@ -28,6 +28,16 @@ export function download(name: string, data: unknown) {
 	URL.revokeObjectURL(a.href)
 }
 
+export function downloadBlob(name: string, blob: Blob) {
+	const a = document.createElement('a')
+	a.href = URL.createObjectURL(blob)
+	a.download = name
+	a.click()
+	setTimeout(() => URL.revokeObjectURL(a.href), 1000)
+}
+
+export const fileSlug = slug
+
 export function exportLibrary(source: Source) {
 	const topics = source.topics.map(({ name, img, zoom, ox, oy, tags }) => ({ name, img, zoom, ox, oy, tags }))
 	download(`${slug(source.title)}.library.json`, { version: 1, kind: 'library', title: source.title, topics } satisfies LibraryFile)

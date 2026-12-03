@@ -29,6 +29,9 @@ export function createWorkspace(initial: Ranking) {
 	return { state, frame, frameEl }
 }
 
+/** Estado do autosave local (mostrado no cabeçalho). */
+export const saveStatus = $state<{ status: 'saved' | 'saving' | 'error' }>({ status: 'saved' })
+
 export type Workspace = ReturnType<typeof createWorkspace>
 
 /**
@@ -42,9 +45,16 @@ export function setupAutosave(getWorkspace: () => Workspace | null) {
 	let saveTimer: ReturnType<typeof setTimeout>
 	let lastRankingId: string | null = null
 
-	const persist = () => {
+	const persist = async () => {
 		const ws = getWorkspace()
-		if (ws) void updateRanking(structuredClone($state.snapshot(ws.state.ranking)) as Ranking)
+		if (!ws) return
+		saveStatus.status = 'saving'
+		try {
+			await updateRanking(structuredClone($state.snapshot(ws.state.ranking)) as Ranking)
+			saveStatus.status = 'saved'
+		} catch {
+			saveStatus.status = 'error'
+		}
 	}
 
 	$effect(() => {
@@ -58,6 +68,7 @@ export function setupAutosave(getWorkspace: () => Workspace | null) {
 			return
 		}
 		void json
+		saveStatus.status = 'saving'
 		clearTimeout(saveTimer)
 		saveTimer = setTimeout(persist, 150)
 	})
