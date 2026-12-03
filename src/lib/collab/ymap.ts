@@ -71,3 +71,29 @@ export function fromMap(y: Y.Map<unknown>, flat = false): Plain {
 	}
 	return out
 }
+
+/**
+ * Atualiza `target` (estado reativo) in-place para ficar igual a `src`, tocando só o que mudou:
+ * objetos e itens de lista com `id` mantêm a identidade, então a UI não re-renderiza (nem pisca)
+ * o que não foi alterado por uma atualização remota.
+ */
+export function patchInto(target: Plain, src: Plain) {
+	for (const k of Object.keys(target)) if (!(k in src)) delete target[k]
+	for (const [k, v] of Object.entries(src)) {
+		const cur = target[k]
+		if (deepEqual(cur, v)) continue
+		if (isObj(v) && isObj(cur)) patchInto(cur, v)
+		else if (Array.isArray(v) && Array.isArray(cur) && v.every((e) => isObj(e) && 'id' in e) && cur.every((e) => isObj(e) && 'id' in e)) {
+			const byId = new Map((cur as Plain[]).map((e) => [e.id, e]))
+			const next = (v as Plain[]).map((e) => {
+				const old = byId.get(e.id)
+				if (!old) return e
+				patchInto(old, e)
+				return old
+			})
+			if (next.length !== cur.length || next.some((e, i) => e !== cur[i])) cur.splice(0, cur.length, ...next)
+		} else target[k] = v
+	}
+}
+
+export { deepEqual }

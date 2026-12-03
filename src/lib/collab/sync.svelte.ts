@@ -6,7 +6,7 @@ import { db } from '#lib/domain/db'
 import type { Placement, Ranking } from '#lib/domain/types'
 import type { Workspace } from '#lib/state/workspace.svelte'
 import { fromB64, toB64 } from './b64'
-import { fromMap, syncMap, childMap } from './ymap'
+import { fromMap, syncMap, childMap, patchInto, deepEqual } from './ymap'
 
 /**
  * Estado reativo do ranking compartilhado aberto. Cada pessoa tem o seu próprio ranking (as posições
@@ -120,8 +120,12 @@ export function startSync(ws: Workspace, room: string) {
 	peers.me = me.by
 	const readPeers = () => {
 		peers.color = users.get(me.by) ?? ''
-		peers.colors = Object.fromEntries(users.entries())
-		peers.placements = Object.fromEntries([...pl.keys()].filter((by) => by !== me.by).map((by) => [by, placementsOf(pl, by)]))
+		const colors = Object.fromEntries(users.entries())
+		if (!deepEqual($state.snapshot(peers.colors), colors)) peers.colors = colors
+		const next = Object.fromEntries([...pl.keys()].filter((by) => by !== me.by).map((by) => [by, placementsOf(pl, by)]))
+		// só troca o que mudou: reatribuir tudo faz os fantasmas dos outros re-renderizarem (piscarem)
+		for (const by of Object.keys(peers.placements)) if (!(by in next)) delete peers.placements[by]
+		for (const [by, p] of Object.entries(next)) if (!deepEqual($state.snapshot(peers.placements[by]), p)) peers.placements[by] = p
 	}
 	pl.observeDeep(readPeers)
 	users.observe(readPeers)
@@ -174,7 +178,7 @@ export function startSync(ws: Workspace, room: string) {
 	function applyRemoteToState() {
 		if (!remoteChanged) return
 		remoteChanged = false
-		ws.state.ranking = docToRanking(root, share(), mine())
+		patchInto(ws.state.ranking as unknown as Plain, docToRanking(root, share(), mine()) as unknown as Plain)
 	}
 
 	async function push() {
