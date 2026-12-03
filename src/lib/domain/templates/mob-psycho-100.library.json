@@ -1,0 +1,537 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Mob Psycho 100 - Personagens",
+  "topics": [
+    {
+      "name": "Akagi",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/b/b0/Akagi.jpg/revision/latest?cb=20190113183555",
+      "tags": []
+    },
+    {
+      "name": "Arataka Reigen",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/3/34/Reigen_Fullbody.png/revision/latest?cb=20220513110837",
+      "tags": []
+    },
+    {
+      "name": "Bandai",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/8/89/BandaiAnimeAv.png/revision/latest?cb=20160903132629",
+      "tags": []
+    },
+    {
+      "name": "Banshomaru Shinra",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/d/d5/229070.png/revision/latest?cb=20201224162404",
+      "tags": []
+    },
+    {
+      "name": "Boss",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/6/67/Boss.png/revision/latest?cb=20160712054627",
+      "tags": []
+    },
+    {
+      "name": "Ceiling Crasher",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/1/17/Ceiling_Crasher2.png/revision/latest?cb=20191215163808",
+      "tags": []
+    },
+    {
+      "name": "Chihiro",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/a/a7/Chihiro.png/revision/latest?cb=20191201172452",
+      "tags": []
+    },
+    {
+      "name": "Daichi Shiratori",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/6/6a/Daichi_Shiratori_anime2.png/revision/latest?cb=20160817054026",
+      "tags": []
+    },
+    {
+      "name": "Dash Granny",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/8/89/Dash_granny.png/revision/latest?cb=20191217191529",
+      "tags": []
+    },
+    {
+      "name": "Dimple",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/1/1a/Dimple_anime_fullbody.png/revision/latest?cb=20201224130747",
+      "tags": []
+    },
+    {
+      "name": "Dozen Roshuto",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/d/df/DouzenRoshuuAv.png/revision/latest?cb=20190226234154",
+      "tags": []
+    },
+    {
+      "name": "Ebiwara",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/0/0e/EbiwaraPortrait.png/revision/latest?cb=20190305010704",
+      "tags": []
+    },
+    {
+      "name": "Emi",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/5/51/229069.png/revision/latest?cb=20201224161855",
+      "tags": []
+    },
+    {
+      "name": "Fuji",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/a/aa/FujiAnimeAv.png/revision/latest?cb=20160903132540",
+      "tags": []
+    },
+    {
+      "name": "Fukuda",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/3/32/Fukuda_Anime.png/revision/latest?cb=20190308023032",
+      "tags": []
+    },
+    {
+      "name": "Furutachi",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/9/9f/FurutachiPortrait.png/revision/latest?cb=20190305234045",
+      "tags": []
+    },
+    {
+      "name": "Go Asahi",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/d/d7/Asahi.png/revision/latest?cb=20190311010655",
+      "tags": []
+    },
+    {
+      "name": "Gozu",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/3/31/GozuAnimeAv.png/revision/latest?cb=20160903132725",
+      "tags": []
+    },
+    {
+      "name": "Hanako",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/8/89/Hanako_anime.png/revision/latest?cb=20160712054629",
+      "tags": []
+    },
+    {
+      "name": "Haru",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/7/73/Haru.jpg/revision/latest?cb=20260720144528",
+      "tags": []
+    },
+    {
+      "name": "Haruaki Amakusa",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/c/c3/Yokaidude.png/revision/latest?cb=20191201172831",
+      "tags": []
+    },
+    {
+      "name": "Haruto Kijibayashi",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/4/4a/Kjbyashianimesquare.png/revision/latest?cb=20191120205741",
+      "tags": []
+    },
+    {
+      "name": "Hideki Yamamura",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/1/1d/Hideki_Yamamura_anime2.png/revision/latest?cb=20160801213906",
+      "tags": []
+    },
+    {
+      "name": "Higashio",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/1/11/Higashio_Anime.png/revision/latest?cb=20190308023025",
+      "tags": []
+    },
+    {
+      "name": "Hikaru Tokugawa",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/4/44/Tokugawa_anime.png/revision/latest?cb=20160719041535",
+      "tags": []
+    },
+    {
+      "name": "Hiroshi Kumagawa",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/8/86/Hiroshi_Kumagawa_anime2.png/revision/latest?cb=20160801213906",
+      "tags": []
+    },
+    {
+      "name": "Hiroshi Shibata",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/a/aa/Shibata_Anime.png/revision/latest?cb=20190311232948",
+      "tags": []
+    },
+    {
+      "name": "Hiroshi Yabe",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/c/c0/Hiroshi-yabe-160433.jpg/revision/latest?cb=20190315135320",
+      "tags": []
+    },
+    {
+      "name": "Hitoshi",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/3/3c/Hitoshi.png/revision/latest?cb=20191201173129",
+      "tags": []
+    },
+    {
+      "name": "Human-Faced Dog",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/f/f8/Human_faced_dog_anime.png/revision/latest?cb=20191217200315",
+      "tags": []
+    },
+    {
+      "name": "Ichi Mezato",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/0/06/Ichi_Mezato.png/revision/latest?cb=20220519151945",
+      "tags": []
+    },
+    {
+      "name": "Igarashi",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/d/d6/IgarashiPortrait.png/revision/latest?cb=20190305234108",
+      "tags": []
+    },
+    {
+      "name": "Ishiguro",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/6/6e/Ishiguro_anime.png/revision/latest?cb=20160907033529",
+      "tags": []
+    },
+    {
+      "name": "Ishihara",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/2/26/IshiharaPortrait.png/revision/latest?cb=20190311232928",
+      "tags": []
+    },
+    {
+      "name": "Joseph",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/9/9f/Joseph_Anime.png/revision/latest?cb=20190311020531",
+      "tags": []
+    },
+    {
+      "name": "Jun Sagawa",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/8/85/Jun_Sagawa_anime.png/revision/latest?cb=20160719054715",
+      "tags": []
+    },
+    {
+      "name": "Kaito Shiratori",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/b/b7/Kaito_Shiratori_anime2.png/revision/latest?cb=20160817054027",
+      "tags": []
+    },
+    {
+      "name": "Katsuya Serizawa",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/6/67/Serizawa_Fullbody2.png/revision/latest?cb=20220513155435",
+      "tags": []
+    },
+    {
+      "name": "Keiji Mogami",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/6/67/Mogami_Kenjii.png/revision/latest?cb=20201224162136",
+      "tags": []
+    },
+    {
+      "name": "Keiko",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/5/52/Keiko.png/revision/latest?cb=20191215181105",
+      "tags": []
+    },
+    {
+      "name": "Kenji Mitsuura",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/1/10/Mitsuura2.png/revision/latest?cb=20190311010343",
+      "tags": []
+    },
+    {
+      "name": "Kirin Jodo",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/3/35/KirinJodoPortrait.png/revision/latest?cb=20190307221724",
+      "tags": []
+    },
+    {
+      "name": "Kuchisake-onna",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/9/92/The_dragger.png/revision/latest?cb=20191215162356",
+      "tags": []
+    },
+    {
+      "name": "Kyohei Morishige",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/d/de/Quiff.png/revision/latest?cb=20200106141718",
+      "tags": []
+    },
+    {
+      "name": "Maki",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/2/21/Maki.png/revision/latest?cb=20191217193119",
+      "tags": []
+    },
+    {
+      "name": "Mameta Inukawa",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/4/42/Inugawa_anime.png/revision/latest?cb=20160719044724",
+      "tags": []
+    },
+    {
+      "name": "Mari",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/4/4f/Mari.png/revision/latest?cb=20191201173918",
+      "tags": []
+    },
+    {
+      "name": "Mariko",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/6/6e/Mariko.jpg/revision/latest?cb=20190225182704",
+      "tags": []
+    },
+    {
+      "name": "Masashi Asagiri",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/8/8a/Asagiri_Father.png/revision/latest?cb=20190311004508",
+      "tags": []
+    },
+    {
+      "name": "Matsuo",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/d/d7/Matsuo_anime.png/revision/latest?cb=20191110205840",
+      "tags": []
+    },
+    {
+      "name": "Megumu Koyama",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/7/78/Koyama_World_Domination_Outfit.png/revision/latest?cb=20190307214303",
+      "tags": []
+    },
+    {
+      "name": "Miguel",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/4/44/MiguelPortrait.png/revision/latest?cb=20190306002956",
+      "tags": []
+    },
+    {
+      "name": "Mimic",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/a/a8/Mimic.png/revision/latest?cb=20191215165908",
+      "tags": []
+    },
+    {
+      "name": "Minori Asagiri",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/7/74/Minori_School.png/revision/latest?cb=20191122192441",
+      "tags": []
+    },
+    {
+      "name": "Miyagawa",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/8/80/Miyagawa_anime2.png/revision/latest?cb=20160912202649",
+      "tags": []
+    },
+    {
+      "name": "Momozo Takenaka",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/6/6c/Takenaka_Anime.png/revision/latest?cb=20221130194803",
+      "tags": []
+    },
+    {
+      "name": "Mr. Kageyama",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/d/dd/Mr_kageyama.png/revision/latest?cb=20191217202523",
+      "tags": []
+    },
+    {
+      "name": "Mrs. Kageyama",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/0/0b/Mrs_kageyama.png/revision/latest?cb=20191217202614",
+      "tags": []
+    },
+    {
+      "name": "Mukai",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/a/a5/MukaiAnimeAv.png/revision/latest?cb=20160912185940",
+      "tags": []
+    },
+    {
+      "name": "Muraki",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/e/eb/Muraki_World_Domination_Outfit.png/revision/latest?cb=20190307214320",
+      "tags": []
+    },
+    {
+      "name": "Musashi Goda",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/5/5a/Musashi_Goda_Fullb.png/revision/latest?cb=20201224160717",
+      "tags": []
+    },
+    {
+      "name": "Muto",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/9/9d/Mutou_anime.png/revision/latest?cb=20160907033531",
+      "tags": []
+    },
+    {
+      "name": "Nozomu Hatori",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/0/0c/235225.jpg/revision/latest?cb=20201224104343",
+      "tags": []
+    },
+    {
+      "name": "Origo Hoshida",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/1/1b/Origo_Hoshida.png/revision/latest?cb=20190312154605",
+      "tags": []
+    },
+    {
+      "name": "Otsuki",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/d/d4/Otsuki_Anime.png/revision/latest?cb=20190308023046",
+      "tags": []
+    },
+    {
+      "name": "Psycho Helmet",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/1/1e/Psycho-Helmet-Anime.png/revision/latest?cb=20221019174312",
+      "tags": []
+    },
+    {
+      "name": "Red Raincoat",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/f/f5/Red_raincoat.png/revision/latest?cb=20191217193850",
+      "tags": []
+    },
+    {
+      "name": "Rei Kurosaki",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/e/e1/Kurosaki.png/revision/latest?cb=20190311011007",
+      "tags": []
+    },
+    {
+      "name": "Reika Aoba",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/4/42/Aoba.png/revision/latest?cb=20191217190642",
+      "tags": []
+    },
+    {
+      "name": "Ritsu Kageyama",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/a/a5/Kageyama_Ritsu.png/revision/latest?cb=20220519130223",
+      "tags": []
+    },
+    {
+      "name": "Rusty",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/f/fe/Rusty.png/revision/latest?cb=20191215165746",
+      "tags": []
+    },
+    {
+      "name": "Ryo Shimazaki",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/3/3c/6851000-5158795298-latest.png/revision/latest?cb=20201224122947",
+      "tags": []
+    },
+    {
+      "name": "Ryohei Shimura",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/a/af/Ryohei_Shimura_anime2.png/revision/latest?cb=20160801213907",
+      "tags": []
+    },
+    {
+      "name": "Sakakibara",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/2/26/SakakibaraPortrait.png/revision/latest?cb=20190305010739",
+      "tags": []
+    },
+    {
+      "name": "Scent-Ghoul",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/5/51/Scent-Ghoul.png/revision/latest?cb=20160719012424",
+      "tags": []
+    },
+    {
+      "name": "Shida Nakayama",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/b/b5/Nerd.png/revision/latest?cb=20200106142628",
+      "tags": []
+    },
+    {
+      "name": "Shigeo Kageyama",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/b/b7/Mob_Fullbody.png/revision/latest?cb=20220513153327",
+      "tags": []
+    },
+    {
+      "name": "Shinji Kamuro",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/c/cb/ShinjiKamuroPortrait.png/revision/latest?cb=20190306004200",
+      "tags": []
+    },
+    {
+      "name": "Shirihiko Saruta",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/e/e7/Sarutaanimesquare.png/revision/latest?cb=20191120210025",
+      "tags": []
+    },
+    {
+      "name": "Sho Suzuki",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/1/1c/Sho_Suzuki.png/revision/latest?cb=20201224161149",
+      "tags": []
+    },
+    {
+      "name": "Sophia Kirari",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/3/30/Sophia_Kirari.jpg/revision/latest?cb=20221006114255",
+      "tags": []
+    },
+    {
+      "name": "Sugimoto",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/0/06/Sugimoto.png/revision/latest?cb=20191217195055",
+      "tags": []
+    },
+    {
+      "name": "Takeshi Hoshino",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/a/a9/Hoshino.png/revision/latest?cb=20190311011252",
+      "tags": []
+    },
+    {
+      "name": "Takeuchi",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/5/52/Takeuchi_anime3.png/revision/latest?cb=20160907034418",
+      "tags": []
+    },
+    {
+      "name": "Takuya Kamuro",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/0/0a/Kamuro.png/revision/latest?cb=20191201174513",
+      "tags": []
+    },
+    {
+      "name": "Tamaki",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/e/e9/TamakiPortrait.png/revision/latest?cb=20190305234247",
+      "tags": []
+    },
+    {
+      "name": "Taro",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/d/d4/Taro_anime.png/revision/latest?cb=20160712054629",
+      "tags": []
+    },
+    {
+      "name": "Tenga Onigawara",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/6/68/Tenga_Onigawara.png/revision/latest?cb=20160719032804",
+      "tags": []
+    },
+    {
+      "name": "Terada",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/6/60/Terada_World_Domination.png/revision/latest?cb=20190307214231",
+      "tags": []
+    },
+    {
+      "name": "Teruki Hanazawa",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/e/ee/Tumblr_pibgder0zQ1usxrt2_540.png/revision/latest?cb=20220519072240",
+      "tags": []
+    },
+    {
+      "name": "Toichiro Suzuki",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/f/f2/Touichirou_suzuki.png/revision/latest?cb=20201224161436",
+      "tags": []
+    },
+    {
+      "name": "Tome Kurata",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/c/c7/Tome_Winter_Outfit.png/revision/latest?cb=20221124151821",
+      "tags": []
+    },
+    {
+      "name": "Toshiki Minegishi",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/7/75/Minecraft.png/revision/latest?cb=20191210184819",
+      "tags": []
+    },
+    {
+      "name": "Tsubomi Takane",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/6/6a/Tsubomi_Full_Body.png/revision/latest?cb=20220519150121",
+      "tags": []
+    },
+    {
+      "name": "Tsuchinoko",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/8/86/Tsuchinokodead.png/revision/latest?cb=20230519203628",
+      "tags": []
+    },
+    {
+      "name": "Tsuchiya",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/f/fd/Tsuchiya_anime.png/revision/latest?cb=20160907033532",
+      "tags": []
+    },
+    {
+      "name": "Tsuyoshi Edano",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/5/52/TsuyoshiEdanoPortrait.png/revision/latest?cb=20190311014050",
+      "tags": []
+    },
+    {
+      "name": "Udo",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/b/b3/UdoPortrait.png/revision/latest?cb=20190306002941",
+      "tags": []
+    },
+    {
+      "name": "Unnamed stalker",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/0/0d/UnnamedStalkerProfile.png/revision/latest?cb=20220917193712",
+      "tags": []
+    },
+    {
+      "name": "Unnamed stalker victim",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/8/86/StalkerVictimProfile.png/revision/latest?cb=20220917205456",
+      "tags": []
+    },
+    {
+      "name": "Wriggle Wriggle",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/c/c9/Wiggly_Figure.png/revision/latest?cb=20160719051421",
+      "tags": []
+    },
+    {
+      "name": "XXXX",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/a/af/XXXX.png/revision/latest?cb=20221123113232",
+      "tags": []
+    },
+    {
+      "name": "Yamazaki",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/3/38/Yamazaki.jpg/revision/latest?cb=20190113122638",
+      "tags": []
+    },
+    {
+      "name": "Yanagawa",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/f/fe/YanagawaPortrait.png/revision/latest?cb=20190305234311",
+      "tags": []
+    },
+    {
+      "name": "Yusuke Sakurai",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/2/2f/Sakurai_anime.png/revision/latest?cb=20160907033531",
+      "tags": []
+    },
+    {
+      "name": "Yuuto Kenzaki",
+      "img": "https://static.wikia.nocookie.net/mob-psycho-100/images/f/f9/KanzakiAnimeAv.png/revision/latest?cb=20160903132503",
+      "tags": []
+    }
+  ]
+}

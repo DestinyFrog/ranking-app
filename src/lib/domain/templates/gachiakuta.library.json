@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Gachiakuta - Personagens",
+  "topics": [
+    {
+      "name": "Arkha Corvus",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/5/54/Arkha_Corvus_%28Anime%29.png/revision/latest?cb=20250827165318",
+      "tags": []
+    },
+    {
+      "name": "Rudo Surebrec",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/8/89/Rudo_Surebrec_%28Anime%29.png/revision/latest?cb=20250314021037",
+      "tags": []
+    },
+    {
+      "name": "Enjin",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/9/92/Enjin_%28Anime%29.png/revision/latest?cb=20250314044250",
+      "tags": []
+    },
+    {
+      "name": "Zanka Nijiku",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/8/86/Zanka_Nijiku_%28Anime%29.png/revision/latest?cb=20250314044429",
+      "tags": []
+    },
+    {
+      "name": "Riyo Reaper",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/f/fe/Riyo_Reaper_%28Anime%29.png/revision/latest?cb=20250314044805",
+      "tags": []
+    },
+    {
+      "name": "Eishia Stilza",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/b/b6/Eishia_Stilza_%28Anime%29.png/revision/latest?cb=20250826111050",
+      "tags": []
+    },
+    {
+      "name": "Shikage",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/f/ff/Shikage_Anime.png/revision/latest?cb=20251012155857",
+      "tags": []
+    },
+    {
+      "name": "Tamsy Caines",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/1/14/Tamsy_Caines_%28Anime%29.png/revision/latest?cb=20250819042657",
+      "tags": []
+    },
+    {
+      "name": "Delmon Gates",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/b/b8/Delmon_Gates_%28Anime%29.png/revision/latest?cb=20250819042706",
+      "tags": []
+    },
+    {
+      "name": "Bro Santa",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/f/fd/Bro_Santa_%28Anime%29.png/revision/latest?cb=20250826111217",
+      "tags": []
+    },
+    {
+      "name": "Dear Santa",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/0/0d/Dear_Santa_%28Anime%29.png/revision/latest?cb=20250826111337",
+      "tags": []
+    },
+    {
+      "name": "Guita Hebby Fantasia",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/f/fe/Guita_Hebby_Fantasia_%28Anime%29.png/revision/latest?cb=20251007111029",
+      "tags": []
+    },
+    {
+      "name": "Semiu Grier",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/4/4e/Semiu_Grier_%28Anime%29.png/revision/latest?cb=20250729041230",
+      "tags": []
+    },
+    {
+      "name": "Amo Empool",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/0/09/Amo_Empool_%28Anime%29.png/revision/latest?cb=20250909111641",
+      "tags": []
+    },
+    {
+      "name": "August Stilza",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/0/01/August_Stilza_%28Anime%29.png/revision/latest?cb=20250902105434",
+      "tags": []
+    },
+    {
+      "name": "Fu Orostor",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/1/18/Fu_Orostor_%28Anime%29.png/revision/latest?cb=20251007111309",
+      "tags": []
+    },
+    {
+      "name": "Gris Rubion",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/8/85/Gris_Rubion_%28Anime%29.png/revision/latest?cb=20250729041310",
+      "tags": []
+    },
+    {
+      "name": "Follo Tunito",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/3/37/Follo_Tunito_%28Anime%29.png/revision/latest?cb=20250729041750",
+      "tags": []
+    },
+    {
+      "name": "Tomme Mima",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/6/6b/Tomme_Mima_%28Anime%29.png/revision/latest?cb=20250729041756",
+      "tags": []
+    },
+    {
+      "name": "Mildretta",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/8/83/Mildretta.png/revision/latest?cb=20240917210733",
+      "tags": []
+    },
+    {
+      "name": "Meriege",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/3/38/Meriege_profile.png/revision/latest?cb=20240912143619",
+      "tags": []
+    },
+    {
+      "name": "Zodyl Typhon",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/d/d5/Zodyl_Typhon_%28Anime%29.png/revision/latest?cb=20251007110902",
+      "tags": []
+    },
+    {
+      "name": "Jabber Wonger",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/f/f6/Jabber_Wonger_%28Anime%29.png/revision/latest?cb=20250607200533",
+      "tags": []
+    },
+    {
+      "name": "Cthoni Andor",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/6/60/Cthoni_Andor_%28Anime%29.png/revision/latest?cb=20250819042713",
+      "tags": []
+    },
+    {
+      "name": "Momoa Rukel",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/d/df/Momoa_Full_Body.png/revision/latest?cb=20241120191711",
+      "tags": []
+    },
+    {
+      "name": "Bundus Begalkeit",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/e/e9/Bundus_Begalkeit_%28Anime%29.png/revision/latest?cb=20251007111423",
+      "tags": []
+    },
+    {
+      "name": "Noerde Hew Amozo",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/c/c7/Noerde_Hew_Amozo_%28Anime%29.png/revision/latest?cb=20251007111156",
+      "tags": []
+    },
+    {
+      "name": "Konza",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/b/bb/Konza_Anime.png/revision/latest?cb=20250811081756",
+      "tags": []
+    },
+    {
+      "name": "Kyouka Nijiku",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/1/18/Kyouka_Anime.png/revision/latest?cb=20251222104132",
+      "tags": []
+    },
+    {
+      "name": "Hyo",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/d/d0/Hyo_Anime.png/revision/latest?cb=20251104035018",
+      "tags": []
+    },
+    {
+      "name": "Goka Nijiku",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/0/06/Goka_Nijiku_Full_Body.jpeg/revision/latest?cb=20251005014714",
+      "tags": []
+    },
+    {
+      "name": "Mymo",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/7/71/Mymo_Voice.jpg/revision/latest?cb=20251103150436",
+      "tags": []
+    },
+    {
+      "name": "Felix Men Samat",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/6/6e/Felix.png/revision/latest?cb=20250603161606",
+      "tags": []
+    },
+    {
+      "name": "Gil Viper",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/6/64/Gil.png/revision/latest?cb=20250603162233",
+      "tags": []
+    },
+    {
+      "name": "Mister",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/7/75/Mister_Anime.webp/revision/latest?cb=20251025002428",
+      "tags": []
+    },
+    {
+      "name": "Kuro",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/b/b8/Kuro.png/revision/latest?cb=20240409162800",
+      "tags": []
+    },
+    {
+      "name": "Alice Stilza",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/7/70/Alice_Stilza_%28Anime%29.png/revision/latest?cb=20250722132157",
+      "tags": []
+    },
+    {
+      "name": "Gnomulas Ridd",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/b/b2/Gnomulas_Ridd_Anime.png/revision/latest?cb=20250929175517",
+      "tags": []
+    },
+    {
+      "name": "Alan",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/a/a8/Alan.png/revision/latest?cb=20250308045029",
+      "tags": []
+    },
+    {
+      "name": "Wing",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/2/27/Wing.png/revision/latest?cb=20250415235441",
+      "tags": []
+    },
+    {
+      "name": "Too Lily",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/3/3d/Gachiakuta_Too_Lily_Vol_16.png/revision/latest?cb=20250826042445",
+      "tags": []
+    },
+    {
+      "name": "Gountess Knock",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/9/9b/Gountess_Clean.png/revision/latest?cb=20260128064538",
+      "tags": []
+    },
+    {
+      "name": "Canis Surebrec",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/5/51/Canis_Surebrec.png/revision/latest?cb=20240730170953",
+      "tags": []
+    },
+    {
+      "name": "Alto Surebrec",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/0/07/AltoSurebrec.jpg/revision/latest?cb=20260414212812",
+      "tags": []
+    },
+    {
+      "name": "Macaca Icol",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/3/33/No_Picture_Available.png/revision/latest?cb=20240425234231",
+      "tags": []
+    },
+    {
+      "name": "Gob",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/e/e5/Gob_Anime.png/revision/latest?cb=20250907183610",
+      "tags": []
+    },
+    {
+      "name": "Remlin Tysark",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/a/a9/Remlin_Tysark_%28Anime%29.png/revision/latest?cb=20250902105552",
+      "tags": []
+    },
+    {
+      "name": "Regto",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/a/ac/Regto_%28Anime%29.png/revision/latest?cb=20250607171554",
+      "tags": []
+    },
+    {
+      "name": "Chiwa",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/7/74/Chiwa_%28Anime%29.png/revision/latest?cb=20250701185410",
+      "tags": []
+    },
+    {
+      "name": "The Watchman",
+      "img": "https://static.wikia.nocookie.net/gachiakuta/images/c/c4/Watchman_anime.png/revision/latest?cb=20260225035609",
+      "tags": []
+    }
+  ]
+}

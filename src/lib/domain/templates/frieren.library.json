@@ -1,0 +1,417 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Frieren e a Jornada para o Além - Personagens",
+  "topics": [
+    {
+      "name": "Aura",
+      "img": "https://static.wikia.nocookie.net/frieren/images/e/e3/Aura_anime_profile.png/revision/latest?cb=20231013174846",
+      "tags": []
+    },
+    {
+      "name": "Blei",
+      "img": "https://static.wikia.nocookie.net/frieren/images/b/b8/Blei_anime_profile.png/revision/latest?cb=20240316152525",
+      "tags": []
+    },
+    {
+      "name": "Böse",
+      "img": "https://static.wikia.nocookie.net/frieren/images/2/28/B%C3%B6se_anime_portrait.png/revision/latest?cb=20240324101539",
+      "tags": []
+    },
+    {
+      "name": "Clematis",
+      "img": "https://static.wikia.nocookie.net/frieren/images/b/ba/Clematis_manga_profile.png/revision/latest?cb=20240911111750",
+      "tags": []
+    },
+    {
+      "name": "Demon King",
+      "img": "https://static.wikia.nocookie.net/frieren/images/c/c1/Demon_king.png/revision/latest?cb=20210513143838",
+      "tags": []
+    },
+    {
+      "name": "Denken",
+      "img": "https://static.wikia.nocookie.net/frieren/images/1/16/Denken_anime_profile.png/revision/latest?cb=20240122054418",
+      "tags": []
+    },
+    {
+      "name": "Draht",
+      "img": "https://static.wikia.nocookie.net/frieren/images/8/80/Draht_anime_profile.png/revision/latest?cb=20231013174845",
+      "tags": []
+    },
+    {
+      "name": "Dünste",
+      "img": "https://static.wikia.nocookie.net/frieren/images/0/05/D%C3%BCnste_anime_profile.png/revision/latest?cb=20250227083648",
+      "tags": []
+    },
+    {
+      "name": "Edel",
+      "img": "https://static.wikia.nocookie.net/frieren/images/6/6a/Edel_anime_profile.png/revision/latest?cb=20240119235333",
+      "tags": []
+    },
+    {
+      "name": "Ehre",
+      "img": "https://static.wikia.nocookie.net/frieren/images/f/ff/Ehre_anime_profile.png/revision/latest?cb=20240122054234",
+      "tags": []
+    },
+    {
+      "name": "Eisen",
+      "img": "https://static.wikia.nocookie.net/frieren/images/9/97/Eisen_anime_profile.png/revision/latest?cb=20230714205930",
+      "tags": []
+    },
+    {
+      "name": "Emperor",
+      "img": "https://static.wikia.nocookie.net/frieren/images/6/6c/Emperor_manga_profile.png/revision/latest?cb=20250828040902",
+      "tags": []
+    },
+    {
+      "name": "Ewig the Sage",
+      "img": "https://static.wikia.nocookie.net/frieren/images/8/85/Ewig_the_Sage_anime_portrait.png/revision/latest?cb=20241019094146",
+      "tags": []
+    },
+    {
+      "name": "Falsch",
+      "img": "https://static.wikia.nocookie.net/frieren/images/f/f8/Falsch_anime_profile.png/revision/latest?cb=20240305212431",
+      "tags": []
+    },
+    {
+      "name": "Fass",
+      "img": "https://static.wikia.nocookie.net/frieren/images/0/09/Fass_anime_portrait.png/revision/latest?cb=20260213183857",
+      "tags": []
+    },
+    {
+      "name": "Fern",
+      "img": "https://static.wikia.nocookie.net/frieren/images/3/3a/Fern_anime_profile.png/revision/latest?cb=20230807091524",
+      "tags": []
+    },
+    {
+      "name": "Flamme",
+      "img": "https://static.wikia.nocookie.net/frieren/images/f/f7/Flamme_anime_profile.png/revision/latest?cb=20230923154155",
+      "tags": []
+    },
+    {
+      "name": "Frieren",
+      "img": "https://static.wikia.nocookie.net/frieren/images/3/35/Frieren_anime_profile.png/revision/latest?cb=20230521074853",
+      "tags": []
+    },
+    {
+      "name": "Fräse",
+      "img": "https://static.wikia.nocookie.net/frieren/images/c/c2/Fr%C3%A4se_manga_profile.png/revision/latest?cb=20241211055112",
+      "tags": []
+    },
+    {
+      "name": "Gabel",
+      "img": "https://static.wikia.nocookie.net/frieren/images/b/b4/Gabel_anime_portrait.png/revision/latest?cb=20241020111346",
+      "tags": []
+    },
+    {
+      "name": "Gazelle",
+      "img": "https://static.wikia.nocookie.net/frieren/images/4/47/Gazelle_manga_profile.png/revision/latest?cb=20240911111749",
+      "tags": []
+    },
+    {
+      "name": "Genau",
+      "img": "https://static.wikia.nocookie.net/frieren/images/3/3a/Genau_anime_profile.png/revision/latest?cb=20240122054155",
+      "tags": []
+    },
+    {
+      "name": "Glück",
+      "img": "https://static.wikia.nocookie.net/frieren/images/a/ac/Gl%C3%BCck_manga_profile.png/revision/latest?cb=20220612083456",
+      "tags": []
+    },
+    {
+      "name": "Goddess of Creation",
+      "img": "https://static.wikia.nocookie.net/frieren/images/c/c2/Goddess_of_Creation.png/revision/latest?cb=20250824195142",
+      "tags": []
+    },
+    {
+      "name": "Graf Dach",
+      "img": "https://static.wikia.nocookie.net/frieren/images/9/9d/Graf_Dach_anime_profile.png/revision/latest?cb=20260123163836",
+      "tags": []
+    },
+    {
+      "name": "Graf Granat",
+      "img": "https://static.wikia.nocookie.net/frieren/images/8/8f/Graf_Granat_anime_profile.png/revision/latest?cb=20231020190047",
+      "tags": []
+    },
+    {
+      "name": "Grau",
+      "img": "https://static.wikia.nocookie.net/frieren/images/7/78/Grau_manga_profile.png/revision/latest?cb=20250806061459",
+      "tags": []
+    },
+    {
+      "name": "Grausam",
+      "img": "https://static.wikia.nocookie.net/frieren/images/8/86/Grausam.png/revision/latest?cb=20240225012505",
+      "tags": []
+    },
+    {
+      "name": "Heiter",
+      "img": "https://static.wikia.nocookie.net/frieren/images/f/f2/Heiter_anime_profile.png/revision/latest?cb=20230714205913",
+      "tags": []
+    },
+    {
+      "name": "Hero of the South",
+      "img": "https://static.wikia.nocookie.net/frieren/images/a/a7/Hero_of_the_South_anime_profile.png/revision/latest?cb=20260123161209",
+      "tags": []
+    },
+    {
+      "name": "Himmel",
+      "img": "https://static.wikia.nocookie.net/frieren/images/9/92/Himmel_anime_profile.png/revision/latest?cb=20230714204210",
+      "tags": []
+    },
+    {
+      "name": "Iris",
+      "img": "https://static.wikia.nocookie.net/frieren/images/d/d1/Iris_manga_profile.png/revision/latest?cb=20240911111750",
+      "tags": []
+    },
+    {
+      "name": "Kanne",
+      "img": "https://static.wikia.nocookie.net/frieren/images/1/18/Kanne_anime_profile.png/revision/latest?cb=20240111211248",
+      "tags": []
+    },
+    {
+      "name": "Kanone",
+      "img": "https://static.wikia.nocookie.net/frieren/images/2/29/Kanone_manga_profile.png/revision/latest?cb=20240317045436",
+      "tags": []
+    },
+    {
+      "name": "Kiesel",
+      "img": "https://static.wikia.nocookie.net/frieren/images/4/46/Kiesel_manga_portrait.png/revision/latest?cb=20240214094555",
+      "tags": []
+    },
+    {
+      "name": "Kraft",
+      "img": "https://static.wikia.nocookie.net/frieren/images/9/98/Kraft_anime_profile.png/revision/latest?cb=20231116105354",
+      "tags": []
+    },
+    {
+      "name": "Kreis",
+      "img": "https://static.wikia.nocookie.net/frieren/images/6/6c/Gorilla_EP13.png/revision/latest?cb=20231203020409",
+      "tags": []
+    },
+    {
+      "name": "Lager",
+      "img": "https://static.wikia.nocookie.net/frieren/images/c/c7/Lager_manga_profile.png/revision/latest?cb=20250806062307",
+      "tags": []
+    },
+    {
+      "name": "Land",
+      "img": "https://static.wikia.nocookie.net/frieren/images/2/27/Land_anime_profile.png/revision/latest?cb=20240122054349",
+      "tags": []
+    },
+    {
+      "name": "Laufen",
+      "img": "https://static.wikia.nocookie.net/frieren/images/d/d6/Laufen_anime_profile.png/revision/latest?cb=20240122054300",
+      "tags": []
+    },
+    {
+      "name": "Lawine",
+      "img": "https://static.wikia.nocookie.net/frieren/images/1/14/Lawine_anime_profile.png/revision/latest?cb=20240122063623",
+      "tags": []
+    },
+    {
+      "name": "Lehrer",
+      "img": "https://static.wikia.nocookie.net/frieren/images/5/55/Lehrer_manga_profile.png/revision/latest?cb=20251015194229",
+      "tags": []
+    },
+    {
+      "name": "Lektüre",
+      "img": "https://static.wikia.nocookie.net/frieren/images/0/0f/Lekt%C3%BCre_manga_profile.png/revision/latest?cb=20220615163520",
+      "tags": []
+    },
+    {
+      "name": "Lernen",
+      "img": "https://static.wikia.nocookie.net/frieren/images/b/bf/Lernen_anime_profile.png/revision/latest?cb=20240322163224",
+      "tags": []
+    },
+    {
+      "name": "Lineal",
+      "img": "https://static.wikia.nocookie.net/frieren/images/3/34/Lineal_manga_profile.png/revision/latest?cb=20240425150616",
+      "tags": []
+    },
+    {
+      "name": "Linie",
+      "img": "https://static.wikia.nocookie.net/frieren/images/b/b7/Linie_anime_profile.png/revision/latest?cb=20231013174846",
+      "tags": []
+    },
+    {
+      "name": "Lore",
+      "img": "https://static.wikia.nocookie.net/frieren/images/7/70/Lore_manga_profile.png/revision/latest?cb=20240911111751",
+      "tags": []
+    },
+    {
+      "name": "Länge",
+      "img": "https://static.wikia.nocookie.net/frieren/images/8/84/L%C3%A4nge_anime_profile.png/revision/latest?cb=20240218081817",
+      "tags": []
+    },
+    {
+      "name": "Löwe",
+      "img": "https://static.wikia.nocookie.net/frieren/images/c/cd/L%C3%B6we_manga_profile.png/revision/latest?cb=20240424094244",
+      "tags": []
+    },
+    {
+      "name": "Lügner",
+      "img": "https://static.wikia.nocookie.net/frieren/images/1/1a/L%C3%BCgner_anime_profile.png/revision/latest?cb=20231013174846",
+      "tags": []
+    },
+    {
+      "name": "Macht",
+      "img": "https://static.wikia.nocookie.net/frieren/images/8/83/Macht_anime_profile.png/revision/latest?cb=20260328090630",
+      "tags": []
+    },
+    {
+      "name": "Methode",
+      "img": "https://static.wikia.nocookie.net/frieren/images/2/20/Methode_anime_profile.png/revision/latest?cb=20240213200512",
+      "tags": []
+    },
+    {
+      "name": "Milliarde",
+      "img": "https://static.wikia.nocookie.net/frieren/images/8/83/Milliarde_anime_profile.png/revision/latest?cb=20260222012321",
+      "tags": []
+    },
+    {
+      "name": "Minus",
+      "img": "https://static.wikia.nocookie.net/frieren/images/f/f5/Minus_manga_profile.png/revision/latest?cb=20240913175342",
+      "tags": []
+    },
+    {
+      "name": "Neu",
+      "img": "https://static.wikia.nocookie.net/frieren/images/1/14/Neu_manga_profile.png/revision/latest?cb=20240317045438",
+      "tags": []
+    },
+    {
+      "name": "Orden",
+      "img": "https://static.wikia.nocookie.net/frieren/images/c/c8/Orden_anime_portrait.png/revision/latest?cb=20240415000654",
+      "tags": []
+    },
+    {
+      "name": "Qual",
+      "img": "https://static.wikia.nocookie.net/frieren/images/9/92/Qual_anime_profile.png/revision/latest?cb=20230923154155",
+      "tags": []
+    },
+    {
+      "name": "Radaal",
+      "img": "https://static.wikia.nocookie.net/frieren/images/3/3b/Radaal_manga_profile.png/revision/latest?cb=20240917141038",
+      "tags": []
+    },
+    {
+      "name": "Revolte",
+      "img": "https://static.wikia.nocookie.net/frieren/images/8/80/Revolte_anime_profile.png/revision/latest?cb=20260219081730",
+      "tags": []
+    },
+    {
+      "name": "Richter",
+      "img": "https://static.wikia.nocookie.net/frieren/images/8/8d/Richter_anime_profile.png/revision/latest?cb=20240122054326",
+      "tags": []
+    },
+    {
+      "name": "Rivale",
+      "img": "https://static.wikia.nocookie.net/frieren/images/7/7a/Rivale_manga_profile.png/revision/latest?cb=20231205082819",
+      "tags": []
+    },
+    {
+      "name": "Routine",
+      "img": "https://static.wikia.nocookie.net/frieren/images/4/42/Routine_manga_profile.png/revision/latest?cb=20240911111752",
+      "tags": []
+    },
+    {
+      "name": "Scharf",
+      "img": "https://static.wikia.nocookie.net/frieren/images/6/61/Scharf_anime_profile.png/revision/latest?cb=20240119214744",
+      "tags": []
+    },
+    {
+      "name": "Schlacht",
+      "img": "https://static.wikia.nocookie.net/frieren/images/6/63/Schlacht_anime_profile.png/revision/latest?cb=20260123154304",
+      "tags": []
+    },
+    {
+      "name": "Schritt",
+      "img": "https://static.wikia.nocookie.net/frieren/images/9/94/Schritt_manga_profile.png/revision/latest?cb=20240911111753",
+      "tags": []
+    },
+    {
+      "name": "Sein",
+      "img": "https://static.wikia.nocookie.net/frieren/images/8/8d/Sein_anime_profile.png/revision/latest?cb=20231128092945",
+      "tags": []
+    },
+    {
+      "name": "Sein's Brother",
+      "img": "https://static.wikia.nocookie.net/frieren/images/7/74/Sein%27s_Brother_anime_profile.png/revision/latest?cb=20231130115522",
+      "tags": []
+    },
+    {
+      "name": "Sense",
+      "img": "https://static.wikia.nocookie.net/frieren/images/7/72/Sense_anime_profile.png/revision/latest?cb=20240122054036",
+      "tags": []
+    },
+    {
+      "name": "Serie",
+      "img": "https://static.wikia.nocookie.net/frieren/images/6/6a/Serie_anime_profile.png/revision/latest?cb=20240201093453",
+      "tags": []
+    },
+    {
+      "name": "Solitär",
+      "img": "https://static.wikia.nocookie.net/frieren/images/9/91/Solit%C3%A4r_manga_profile.png/revision/latest?cb=20240325152334",
+      "tags": []
+    },
+    {
+      "name": "Stark",
+      "img": "https://static.wikia.nocookie.net/frieren/images/4/45/Stark_anime_profile.png/revision/latest?cb=20230807091552",
+      "tags": []
+    },
+    {
+      "name": "Stoltz",
+      "img": "https://static.wikia.nocookie.net/frieren/images/a/ae/Stoltz_anime_profile.png/revision/latest?cb=20231123092131",
+      "tags": []
+    },
+    {
+      "name": "Ton",
+      "img": "https://static.wikia.nocookie.net/frieren/images/3/3f/Ton_anime_profile.png/revision/latest?cb=20240219202150",
+      "tags": []
+    },
+    {
+      "name": "Tot",
+      "img": "https://static.wikia.nocookie.net/frieren/images/a/a3/Tot_manga_profile.png/revision/latest?cb=20231205082753",
+      "tags": []
+    },
+    {
+      "name": "Voll",
+      "img": "https://static.wikia.nocookie.net/frieren/images/9/94/Voll_anime_profile.png/revision/latest?cb=20240112113350",
+      "tags": []
+    },
+    {
+      "name": "Wahrheit",
+      "img": "https://static.wikia.nocookie.net/frieren/images/5/56/Wahrheit_manga_portrait.png/revision/latest?cb=20241226164448",
+      "tags": []
+    },
+    {
+      "name": "Weg",
+      "img": "https://static.wikia.nocookie.net/frieren/images/9/9f/Weg_manga_profile.png/revision/latest?cb=20250306122108",
+      "tags": []
+    },
+    {
+      "name": "Wehrlos",
+      "img": "https://static.wikia.nocookie.net/frieren/images/f/fa/Wehrlos_manga_profile.png/revision/latest?cb=20241208215704",
+      "tags": []
+    },
+    {
+      "name": "Wirbel",
+      "img": "https://static.wikia.nocookie.net/frieren/images/3/36/Wirbel_anime_profile.png/revision/latest?cb=20240122054656",
+      "tags": []
+    },
+    {
+      "name": "Wolf",
+      "img": "https://static.wikia.nocookie.net/frieren/images/9/98/Wolf_manga_profile.png/revision/latest?cb=20240911111754",
+      "tags": []
+    },
+    {
+      "name": "Zart",
+      "img": "https://static.wikia.nocookie.net/frieren/images/b/bd/Zart_manga_profile.png/revision/latest?cb=20240314202412",
+      "tags": []
+    },
+    {
+      "name": "Übel",
+      "img": "https://static.wikia.nocookie.net/frieren/images/9/97/%C3%9Cbel_anime_profile.png/revision/latest?cb=20240122054527",
+      "tags": []
+    }
+  ]
+}

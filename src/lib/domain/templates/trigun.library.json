@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Trigun - Personagens",
+  "topics": [
+    {
+      "name": "Amelia Ann McFly",
+      "img": "https://static.wikia.nocookie.net/trigun/images/a/a3/600px-Badlands_rumble_22_hornet_pistol_2.jpg/revision/latest?cb=20200401200047",
+      "tags": []
+    },
+    {
+      "name": "Badwick",
+      "img": "https://static.wikia.nocookie.net/trigun/images/4/46/Badwick.png/revision/latest?cb=20130331195737",
+      "tags": []
+    },
+    {
+      "name": "Balzac Beauregard",
+      "img": "https://static.wikia.nocookie.net/trigun/images/2/2e/Balzac_Beauregard.png/revision/latest?cb=20220627210546",
+      "tags": []
+    },
+    {
+      "name": "Beremy",
+      "img": "https://static.wikia.nocookie.net/trigun/images/d/d0/Beremy_trigun_51433.jpg/revision/latest?cb=20140610143110",
+      "tags": []
+    },
+    {
+      "name": "Caine the Longshot",
+      "img": "https://static.wikia.nocookie.net/trigun/images/c/c8/Cainelongshotanime.jpg/revision/latest?cb=20090808235405",
+      "tags": []
+    },
+    {
+      "name": "Chapel the Evergreen",
+      "img": "https://static.wikia.nocookie.net/trigun/images/9/97/Chapel_th_Evergreen.jpg/revision/latest?cb=20120921024722",
+      "tags": []
+    },
+    {
+      "name": "Chinpei Nebraska",
+      "img": "https://static.wikia.nocookie.net/trigun/images/d/d1/Chinpeimanga.jpg/revision/latest?cb=20090813043432",
+      "tags": []
+    },
+    {
+      "name": "Chronica",
+      "img": "https://static.wikia.nocookie.net/trigun/images/c/c0/Cc7e9c108970_-_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg/revision/latest?cb=20110422081837",
+      "tags": []
+    },
+    {
+      "name": "Chuck Lee",
+      "img": "https://static.wikia.nocookie.net/trigun/images/8/87/Chuck_Lee.png/revision/latest?cb=20221227133523",
+      "tags": []
+    },
+    {
+      "name": "Clair",
+      "img": "https://static.wikia.nocookie.net/trigun/images/3/3f/Clair_trigun_51529.jpg/revision/latest?cb=20140610144421",
+      "tags": []
+    },
+    {
+      "name": "Cliff Schezar",
+      "img": "https://static.wikia.nocookie.net/trigun/images/5/54/Cliff.jpg/revision/latest?cb=20120113155837",
+      "tags": []
+    },
+    {
+      "name": "Dick Bostok",
+      "img": "https://static.wikia.nocookie.net/trigun/images/d/dc/Trigun_Ep4_Screenshot_Love_and_Peace_007.jpg/revision/latest?cb=20140101023324",
+      "tags": []
+    },
+    {
+      "name": "Domina",
+      "img": "https://static.wikia.nocookie.net/trigun/images/9/91/Dominamanga.jpg/revision/latest?cb=20090809002907",
+      "tags": []
+    },
+    {
+      "name": "Dominique the Cyclops",
+      "img": "https://static.wikia.nocookie.net/trigun/images/8/84/Dominiqueanime.jpg/revision/latest?cb=20090809004009",
+      "tags": []
+    },
+    {
+      "name": "Elizabeth",
+      "img": "https://static.wikia.nocookie.net/trigun/images/7/78/Eliz.jpg/revision/latest?cb=20100223054504",
+      "tags": []
+    },
+    {
+      "name": "Frank Marlon",
+      "img": "https://static.wikia.nocookie.net/trigun/images/2/22/Frank_Marlon.jpg/revision/latest?cb=20130126063907",
+      "tags": []
+    },
+    {
+      "name": "Gasback",
+      "img": "https://static.wikia.nocookie.net/trigun/images/b/b4/106859.jpg/revision/latest?cb=20120319040956",
+      "tags": []
+    },
+    {
+      "name": "Helen",
+      "img": "https://static.wikia.nocookie.net/trigun/images/0/06/Mother.jpg/revision/latest?cb=20130331200745",
+      "tags": []
+    },
+    {
+      "name": "Helen and Tania's mother",
+      "img": "https://static.wikia.nocookie.net/trigun/images/0/06/Mother.jpg/revision/latest?cb=20130331200745",
+      "tags": []
+    },
+    {
+      "name": "Hoppered the Gauntlet",
+      "img": "https://static.wikia.nocookie.net/trigun/images/4/40/Hoppered.jpg/revision/latest?cb=20100530224639",
+      "tags": []
+    },
+    {
+      "name": "Ingway",
+      "img": "https://static.wikia.nocookie.net/trigun/images/0/0c/Ingway.jpg/revision/latest?cb=20130324114805",
+      "tags": []
+    },
+    {
+      "name": "Jessica",
+      "img": "https://static.wikia.nocookie.net/trigun/images/8/85/Jessica_trigun_51950.jpg/revision/latest?cb=20140610140530",
+      "tags": []
+    },
+    {
+      "name": "Julius",
+      "img": "https://static.wikia.nocookie.net/trigun/images/f/f3/Julius_and_Moore.jpg/revision/latest?cb=20130331201322",
+      "tags": []
+    },
+    {
+      "name": "Kaite Trevisick",
+      "img": "https://static.wikia.nocookie.net/trigun/images/b/bf/KAITE.jpg/revision/latest?cb=20130126054138",
+      "tags": []
+    },
+    {
+      "name": "Kanta Nebraska",
+      "img": "https://static.wikia.nocookie.net/trigun/images/2/23/Kantaanime.jpg/revision/latest?cb=20090813044252",
+      "tags": []
+    },
+    {
+      "name": "Kesskass",
+      "img": "https://static.wikia.nocookie.net/trigun/images/1/1a/15539.jpg/revision/latest?cb=20130128200217",
+      "tags": []
+    },
+    {
+      "name": "Kuroneko",
+      "img": "https://static.wikia.nocookie.net/trigun/images/7/77/Black_Cat.jpg/revision/latest?cb=20100223051700",
+      "tags": []
+    },
+    {
+      "name": "Leonof the Puppet-Master",
+      "img": "https://static.wikia.nocookie.net/trigun/images/b/b5/Puppetmaster.jpg/revision/latest?cb=20100226101319",
+      "tags": []
+    },
+    {
+      "name": "List of floating ship residents",
+      "img": "https://static.wikia.nocookie.net/trigun/images/8/85/Jessica_trigun_51950.jpg/revision/latest?cb=20140610140530",
+      "tags": []
+    },
+    {
+      "name": "Lob",
+      "img": "https://static.wikia.nocookie.net/trigun/images/8/8e/Lob.jpg/revision/latest?cb=20100321025417",
+      "tags": []
+    },
+    {
+      "name": "Loose Ruth",
+      "img": "https://static.wikia.nocookie.net/trigun/images/b/bf/LooseRuth.png/revision/latest?cb=20120825031602",
+      "tags": []
+    },
+    {
+      "name": "Marianne",
+      "img": "https://static.wikia.nocookie.net/trigun/images/e/ec/Marianne.jpg/revision/latest?cb=20120530205000",
+      "tags": []
+    },
+    {
+      "name": "Mary",
+      "img": "https://static.wikia.nocookie.net/trigun/images/a/aa/Mary.png/revision/latest?cb=20120827190307",
+      "tags": []
+    },
+    {
+      "name": "Moore",
+      "img": "https://static.wikia.nocookie.net/trigun/images/f/f3/Julius_and_Moore.jpg/revision/latest?cb=20130331201322",
+      "tags": []
+    },
+    {
+      "name": "Nebraska Family",
+      "img": "https://static.wikia.nocookie.net/trigun/images/6/62/NebraskaFamily.png/revision/latest?cb=20120824190818",
+      "tags": []
+    },
+    {
+      "name": "Neil",
+      "img": "https://static.wikia.nocookie.net/trigun/images/2/2f/Neil.png/revision/latest?cb=20221228113627",
+      "tags": []
+    },
+    {
+      "name": "Nicholas D. Wolfwood",
+      "img": "https://static.wikia.nocookie.net/trigun/images/7/7f/Wolfwood_anime_infobox.png/revision/latest?cb=20220412121513",
+      "tags": []
+    },
+    {
+      "name": "Patricia Nebraska",
+      "img": "https://static.wikia.nocookie.net/trigun/images/0/02/Patriciaanime.jpg/revision/latest?cb=20090813044605",
+      "tags": []
+    },
+    {
+      "name": "Roberto De Niro",
+      "img": "https://static.wikia.nocookie.net/trigun/images/9/9d/Trigun-Stampede-Roberto.jpg/revision/latest?cb=20221226181100",
+      "tags": []
+    },
+    {
+      "name": "Tonkichi Nebraska",
+      "img": "https://static.wikia.nocookie.net/trigun/images/7/7f/Tonkichianime.jpg/revision/latest?cb=20090813044058",
+      "tags": []
+    },
+    {
+      "name": "Vash the Stampede",
+      "img": "https://static.wikia.nocookie.net/trigun/images/d/d5/Vashthestampedeanime.PNG/revision/latest?cb=20220317143141",
+      "tags": []
+    },
+    {
+      "name": "Zazie the Beast",
+      "img": "https://static.wikia.nocookie.net/trigun/images/d/da/StampedeDandy.png/revision/latest?cb=20221228202532",
+      "tags": []
+    }
+  ]
+}

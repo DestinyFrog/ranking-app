@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "To Be Hero X - Personagens",
+  "topics": [
+    {
+      "name": "Nice",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/4/43/Nice_Cropped.png/revision/latest?cb=20250709182450",
+      "tags": []
+    },
+    {
+      "name": "Wreck",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/4/49/Wreck_Villain.png/revision/latest?cb=20250709203312",
+      "tags": []
+    },
+    {
+      "name": "Firm Man",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/8/8a/Firm_Man_Hero.png/revision/latest?cb=20250705033908",
+      "tags": []
+    },
+    {
+      "name": "Shang De",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/b/b8/Shang.jpeg/revision/latest?cb=20250709013456",
+      "tags": []
+    },
+    {
+      "name": "Miss J",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/4/4f/Miss_Juan.png/revision/latest?cb=20250710010318",
+      "tags": []
+    },
+    {
+      "name": "E-Soul",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/7/78/E-Soul.png/revision/latest?cb=20250630184227",
+      "tags": []
+    },
+    {
+      "name": "Dragon Boy",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/c/c0/Chara3.png/revision/latest?cb=20241213215138",
+      "tags": []
+    },
+    {
+      "name": "Ghostblade",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/8/8f/Ghostblade_Character_IMG.png/revision/latest?cb=20241213215411",
+      "tags": []
+    },
+    {
+      "name": "Yan Mo",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/a/a5/Yen_Mo_39_AC.png/revision/latest?cb=20250708175923",
+      "tags": []
+    },
+    {
+      "name": "Little Johnny",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/8/87/Little_Johnny_Hero.png/revision/latest?cb=20250703165629",
+      "tags": []
+    },
+    {
+      "name": "Big Johnny",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/6/68/Big_Johnny_Image.png/revision/latest?cb=20250702021235",
+      "tags": []
+    },
+    {
+      "name": "Queen",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/5/5e/Queen_Character_IMG.png/revision/latest?cb=20241213214758",
+      "tags": []
+    },
+    {
+      "name": "Lucky Cyan",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/0/0f/Lucky_Cyan_Character_IMG.png/revision/latest?cb=20241213220300",
+      "tags": []
+    },
+    {
+      "name": "Bowa",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/9/9f/Bowa_%28Hero%29.jpg/revision/latest?cb=20250727200738",
+      "tags": []
+    },
+    {
+      "name": "Micky",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/5/54/Micky.png/revision/latest?cb=20250711010906",
+      "tags": []
+    },
+    {
+      "name": "Ken",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/5/5d/Ken_28_AC.png/revision/latest?cb=20250709180303",
+      "tags": []
+    },
+    {
+      "name": "Liu Zhen",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/d/d6/Liu_Zhen_36_AC.png/revision/latest?cb=20250708174105",
+      "tags": []
+    },
+    {
+      "name": "Loli",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/c/ce/Chara6.png/revision/latest?cb=20241213215930",
+      "tags": []
+    },
+    {
+      "name": "Ahu",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/8/87/Ahu.png/revision/latest?cb=20241222233854",
+      "tags": []
+    },
+    {
+      "name": "Zac",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/a/ad/Zac_39_AC.png/revision/latest?cb=20250709175723",
+      "tags": []
+    },
+    {
+      "name": "Liu Ge",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/3/3a/Liu_Ge.png/revision/latest?cb=20250823053750",
+      "tags": []
+    },
+    {
+      "name": "Ah Sheng",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/c/c8/Ah_Sheng_hero_suit.png/revision/latest?cb=20250730170102",
+      "tags": []
+    },
+    {
+      "name": "Vortex",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/5/52/Vortex.png/revision/latest?cb=20250727030606",
+      "tags": []
+    },
+    {
+      "name": "Phobiaclone",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/b/b1/Maybe_Phobiclone_Split.png/revision/latest?cb=20250819150055",
+      "tags": []
+    },
+    {
+      "name": "Mr. Matchstick",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/8/8b/Mr._Matchstick_2.png/revision/latest?cb=20250618015455",
+      "tags": []
+    },
+    {
+      "name": "Ms. Blazing Fire",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/c/c2/Ms._Blazing_Fire.png/revision/latest?cb=20250525195619",
+      "tags": []
+    },
+    {
+      "name": "Smile",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/7/75/Smile_Looking_Happy.png/revision/latest?cb=20250522045943",
+      "tags": []
+    },
+    {
+      "name": "Hero X",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/6/6a/Chara1.png/revision/latest?cb=20241213214537",
+      "tags": []
+    },
+    {
+      "name": "Zero",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/2/20/Zero_Previous.png/revision/latest?cb=20250609204739",
+      "tags": []
+    },
+    {
+      "name": "Wolf Girl",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/c/ce/Wolf_Girl_Costume.png/revision/latest?cb=20250702172118",
+      "tags": []
+    },
+    {
+      "name": "Magic Shadow",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/c/c9/Magic_Shadow.jpg/revision/latest?cb=20250611173314",
+      "tags": []
+    },
+    {
+      "name": "Cheng Yaojin",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/b/b4/Cheng_Yaojin_Civilian.png/revision/latest?cb=20250709064805",
+      "tags": []
+    },
+    {
+      "name": "DJ Shindig",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/3/39/DJ_Shindig.png/revision/latest?cb=20250629012805",
+      "tags": []
+    },
+    {
+      "name": "Ah Qiu",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/f/f9/Ah_Chu_icon.webp/revision/latest?cb=20250728003144",
+      "tags": []
+    },
+    {
+      "name": "Chaya",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/1/1f/Chaya.png/revision/latest?cb=20250915165851",
+      "tags": []
+    },
+    {
+      "name": "Da Hu",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/b/b8/Da_Hu.jpg/revision/latest?cb=20250623070648",
+      "tags": []
+    },
+    {
+      "name": "Er Hu",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/4/4a/Er_Hu.jpg/revision/latest?cb=20250623070204",
+      "tags": []
+    },
+    {
+      "name": "Da Xiong",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/9/91/Da_Xiong.png/revision/latest?cb=20250629015048",
+      "tags": []
+    },
+    {
+      "name": "Granny Wang",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/3/3b/Granny_Wang.png/revision/latest?cb=20250915164036",
+      "tags": []
+    },
+    {
+      "name": "Li Yan",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/d/df/Li_Yan_year_39.png/revision/latest?cb=20250930193827",
+      "tags": []
+    },
+    {
+      "name": "Luo",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/3/38/Luo_34_AC.png/revision/latest?cb=20250709215522",
+      "tags": []
+    },
+    {
+      "name": "Luo Tong",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/5/56/Luo_Tong.png/revision/latest?cb=20250629173256",
+      "tags": []
+    },
+    {
+      "name": "Nattapong",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/4/4a/Nattapong.png/revision/latest?cb=20250915165904",
+      "tags": []
+    },
+    {
+      "name": "Pomelo",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/d/d7/Pomelo.png/revision/latest?cb=20250709173802",
+      "tags": []
+    },
+    {
+      "name": "Xia Qing",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/2/21/Xia_Qing_3D.png/revision/latest?cb=20250710005702",
+      "tags": []
+    },
+    {
+      "name": "Shang Chao",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/9/91/Shang_Chao_Casual.png/revision/latest?cb=20250709070333",
+      "tags": []
+    },
+    {
+      "name": "The Dean",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/6/60/The_Dean_23_AC.png/revision/latest?cb=20250708173951",
+      "tags": []
+    },
+    {
+      "name": "Wang Nuonuo",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/9/9e/Wang_Nuonuo.png/revision/latest?cb=20250629013753",
+      "tags": []
+    },
+    {
+      "name": "Willa",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/1/10/Willa.png/revision/latest?cb=20250915165833",
+      "tags": []
+    },
+    {
+      "name": "Xin Ya",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/6/67/Xin_Ya.png/revision/latest?cb=20250907181709",
+      "tags": []
+    },
+    {
+      "name": "Zhang Lan",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/9/93/Zhang_Lan.png/revision/latest?cb=20250713025648",
+      "tags": []
+    },
+    {
+      "name": "Zhao",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/9/93/Zhao.png/revision/latest?cb=20250627004907",
+      "tags": []
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Brawl Stars - Personagens",
+  "topics": [
+    {
+      "name": "Shelly",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/5/5e/Shelly_Skin-Default.png/revision/latest?cb=20251013023733",
+      "tags": []
+    },
+    {
+      "name": "Colt",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/8/8a/Colt_Skin-Default.png/revision/latest?cb=20260907174546",
+      "tags": []
+    },
+    {
+      "name": "Piper",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/5/5d/Piper_Skin-Default.png/revision/latest?cb=20251018180616",
+      "tags": []
+    },
+    {
+      "name": "El Primo",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/0/04/El_Primo_Skin-Default.png/revision/latest?cb=20250215023611",
+      "tags": []
+    },
+    {
+      "name": "Dynamike",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/6/6e/Dynamike_Skin-Default.png/revision/latest?cb=20260505183731",
+      "tags": []
+    },
+    {
+      "name": "Barley",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/3/3c/Barley_Skin-Default.png/revision/latest?cb=20251113125930",
+      "tags": []
+    },
+    {
+      "name": "Tick",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/b/b1/Tick_Skin-Default.png/revision/latest?cb=20250716191643",
+      "tags": []
+    },
+    {
+      "name": "Stu",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/b/b8/Stu_Skin-Default.png/revision/latest?cb=20250928173516",
+      "tags": []
+    },
+    {
+      "name": "Rosa",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/3/34/Rosa_Skin-Default.png/revision/latest?cb=20250922131552",
+      "tags": []
+    },
+    {
+      "name": "Rico",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/7/71/Rico_Skin-Default.png/revision/latest?cb=20251031110328",
+      "tags": []
+    },
+    {
+      "name": "Edgar",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/2/2b/Edgar_Skin-Default.png/revision/latest?cb=20230219113721",
+      "tags": []
+    },
+    {
+      "name": "Emz",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/e/e0/Emz_Skin-Default.png/revision/latest?cb=20251124225846",
+      "tags": []
+    },
+    {
+      "name": "Bull",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/b/b7/Bull_Skin-Default.png/revision/latest?cb=20250909063616",
+      "tags": []
+    },
+    {
+      "name": "Brock",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/7/70/Brock_Skin-Default.png/revision/latest?cb=20250913182015",
+      "tags": []
+    },
+    {
+      "name": "Nita",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/3/36/Nita_Skin-Default.png/revision/latest?cb=20251122003823",
+      "tags": []
+    },
+    {
+      "name": "Poco",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/2/24/Poco_Skin-Default.png/revision/latest?cb=20230225175317",
+      "tags": []
+    },
+    {
+      "name": "Jessie",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/1/15/Jessie_Skin-Default.png/revision/latest?cb=20250208020531",
+      "tags": []
+    },
+    {
+      "name": "Darryl",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/6/66/Darryl_Skin-Default.png/revision/latest?cb=20220422040724",
+      "tags": []
+    },
+    {
+      "name": "Penny",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/d/d6/Penny_Skin-Default.png/revision/latest?cb=20260420210155",
+      "tags": []
+    },
+    {
+      "name": "Carl",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/4/46/Carl_Skin-Default.png/revision/latest?cb=20251029185614",
+      "tags": []
+    },
+    {
+      "name": "8-Bit",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/c/c1/8-Bit_Skin-Default.png/revision/latest?cb=20251219210721",
+      "tags": []
+    },
+    {
+      "name": "Jacky",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/5/52/Jacky_Skin-Default.png/revision/latest?cb=20200430211047",
+      "tags": []
+    },
+    {
+      "name": "Gus",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/4/41/Gus_Skin-Default.png/revision/latest?cb=20251011033746",
+      "tags": []
+    },
+    {
+      "name": "Bo",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/e/ee/Bo_Skin-Default.png/revision/latest?cb=20251127075651",
+      "tags": []
+    },
+    {
+      "name": "Pam",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/6/68/Pam_Skin-Default.png/revision/latest?cb=20201129223707",
+      "tags": []
+    },
+    {
+      "name": "Frank",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/5/55/Frank_Skin-Default.png/revision/latest?cb=20250208034133",
+      "tags": []
+    },
+    {
+      "name": "Bibi",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/c/c4/Bibi_Skin-Default.png/revision/latest?cb=20250922222505",
+      "tags": []
+    },
+    {
+      "name": "Bea",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/7/73/Bea_Skin-Default.png/revision/latest?cb=20210319100234",
+      "tags": []
+    },
+    {
+      "name": "Gale",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/1/1e/Gale_Skin-Default.png/revision/latest?cb=20220208174401",
+      "tags": []
+    },
+    {
+      "name": "Nani",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/2/20/Nani_Skin-Default.png/revision/latest?cb=20201128223906",
+      "tags": []
+    },
+    {
+      "name": "Colette",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/6/63/Colette_Skin-Default.png/revision/latest?cb=20201113164723",
+      "tags": []
+    },
+    {
+      "name": "Belle",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/d/d9/Belle_Skin-Default.png/revision/latest?cb=20251126050516",
+      "tags": []
+    },
+    {
+      "name": "Grom",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/0/0a/Grom_Skin-Default.png/revision/latest?cb=20251209060950",
+      "tags": []
+    },
+    {
+      "name": "Griff",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/0/0f/Griff_Skin-Default.png/revision/latest?cb=20230202181146",
+      "tags": []
+    },
+    {
+      "name": "Ash",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/4/40/Ash_Skin-Default.png/revision/latest?cb=20230704155152",
+      "tags": []
+    },
+    {
+      "name": "Lola",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/f/f1/Lola_Skin-Default.png/revision/latest?cb=20211130034036",
+      "tags": []
+    },
+    {
+      "name": "Bonnie",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/9/90/Bonnie_Skin-Default.png/revision/latest?cb=20220527173920",
+      "tags": []
+    },
+    {
+      "name": "Sam",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/8/87/Sam_Skin-Default.png/revision/latest?cb=20230206220911",
+      "tags": []
+    },
+    {
+      "name": "Mandy",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/9/95/Mandy_Skin-Default.png/revision/latest?cb=20230213231248",
+      "tags": []
+    },
+    {
+      "name": "Maisie",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/6/6a/Maisie_Skin-Default.png/revision/latest?cb=20240302211932",
+      "tags": []
+    },
+    {
+      "name": "Hank",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/7/7f/Hank_Skin-Default.png/revision/latest?cb=20230427101653",
+      "tags": []
+    },
+    {
+      "name": "Pearl",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/8/81/Pearl_Skin-Default.png/revision/latest?cb=20230907024954",
+      "tags": []
+    },
+    {
+      "name": "Larry & Lawrie",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/f/ff/Larry_%26_Lawrie_Skin-Default.png/revision/latest?cb=20240207083536",
+      "tags": []
+    },
+    {
+      "name": "Angelo",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/3/3e/Angelo_Skin-Default.png/revision/latest?cb=20240226185621",
+      "tags": []
+    },
+    {
+      "name": "Berry",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/f/f6/Berry_Skin-Default.png/revision/latest?cb=20250919190005",
+      "tags": []
+    },
+    {
+      "name": "Shade",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/6/64/Shade_Skin-Default.png/revision/latest?cb=20241029215101",
+      "tags": []
+    },
+    {
+      "name": "Meeple",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/2/27/Meeple_Skin-Default.png/revision/latest?cb=20241214062419",
+      "tags": []
+    },
+    {
+      "name": "Trunk",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/5/5a/Trunk_Skin-Default.png/revision/latest?cb=20250625150733",
+      "tags": []
+    },
+    {
+      "name": "Bolt",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/e/e6/Bolt_Skin-Default.png/revision/latest?cb=20261106163029",
+      "tags": []
+    },
+    {
+      "name": "Mortis",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/b/b2/Mortis_Skin-Default.png/revision/latest?cb=20251020175238",
+      "tags": []
+    },
+    {
+      "name": "Tara",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/a/a7/Tara_Skin-Default.png/revision/latest?cb=20251221182616",
+      "tags": []
+    },
+    {
+      "name": "Gene",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/5/54/Gene_Skin-Default.png/revision/latest?cb=20200608115231",
+      "tags": []
+    },
+    {
+      "name": "Mr. P",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/a/a4/Mr._P_Skin-Default.png/revision/latest?cb=20251225175556",
+      "tags": []
+    },
+    {
+      "name": "Max",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/3/33/Max_Skin-Default.png/revision/latest?cb=20201110222310",
+      "tags": []
+    },
+    {
+      "name": "Sprout",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/e/ec/Sprout_Skin-Default.png/revision/latest?cb=20260702213728",
+      "tags": []
+    },
+    {
+      "name": "Lou",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/6/60/Lou_Skin-Default.png/revision/latest?cb=20230705221518",
+      "tags": []
+    },
+    {
+      "name": "Byron",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/4/41/Byron_Skin-Default.png/revision/latest?cb=20220608200025",
+      "tags": []
+    },
+    {
+      "name": "Ruffs",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/4/40/Ruffs_Skin-Default.png/revision/latest?cb=20230210101310",
+      "tags": []
+    },
+    {
+      "name": "Squeak",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/c/cf/Squeak_Skin-Default.png/revision/latest?cb=20230127144034",
+      "tags": []
+    },
+    {
+      "name": "Buzz",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/6/62/Buzz_Skin-Default.png/revision/latest?cb=20220123071159",
+      "tags": []
+    },
+    {
+      "name": "Fang",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/4/48/Fang_Skin-Default.png/revision/latest?cb=20251220195908",
+      "tags": []
+    },
+    {
+      "name": "Eve",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/3/3e/Eve_Skin-Default.png/revision/latest?cb=20251220171358",
+      "tags": []
+    },
+    {
+      "name": "Janet",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/a/a7/Janet_Skin-Default.png/revision/latest?cb=20230127120905",
+      "tags": []
+    },
+    {
+      "name": "Otis",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/f/fe/Otis_Skin-Default.png/revision/latest?cb=20261111210514",
+      "tags": []
+    },
+    {
+      "name": "Buster",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/e/e3/Buster_Skin-Default.png/revision/latest?cb=20230204163432",
+      "tags": []
+    },
+    {
+      "name": "Gray",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/e/ed/Gray_Skin-Default.png/revision/latest?cb=20230118044908",
+      "tags": []
+    },
+    {
+      "name": "R-T",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/b/b7/R-T_Skin-Default.png/revision/latest?cb=20240803092909",
+      "tags": []
+    },
+    {
+      "name": "Willow",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/4/40/Willow_Skin-Default.png/revision/latest?cb=20240805095318",
+      "tags": []
+    },
+    {
+      "name": "Doug",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/4/4d/Doug_Skin-Default.png/revision/latest?cb=20260326184421",
+      "tags": []
+    },
+    {
+      "name": "Chuck",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/a/a6/Chuck_Skin-Default.png/revision/latest?cb=20230907154111",
+      "tags": []
+    },
+    {
+      "name": "Charlie",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/0/07/Charlie_Skin-Default.png/revision/latest?cb=20231022194111",
+      "tags": []
+    },
+    {
+      "name": "Mico",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/d/da/Mico_Skin-Default.png/revision/latest?cb=20250929001313",
+      "tags": []
+    },
+    {
+      "name": "Melodie",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/1/1f/Melodie_Skin-Default.png/revision/latest?cb=20240228162702",
+      "tags": []
+    },
+    {
+      "name": "Lily",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/6/6a/Lily_Skin-Default.png/revision/latest?cb=20240420171855",
+      "tags": []
+    },
+    {
+      "name": "Clancy",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/9/90/Clancy_Skin-Default.png/revision/latest?cb=20250618230811",
+      "tags": []
+    },
+    {
+      "name": "Moe",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/c/c9/Moe_Skin-Default.png/revision/latest?cb=20250919185859",
+      "tags": []
+    },
+    {
+      "name": "Juju",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/e/e8/Juju_Skin-Default.png/revision/latest?cb=20241029215018",
+      "tags": []
+    },
+    {
+      "name": "Ollie",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/d/d3/Ollie_Skin-Default.png/revision/latest?cb=20251226013021",
+      "tags": []
+    },
+    {
+      "name": "Lumi",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/5/53/Lumi_Skin-Default.png/revision/latest?cb=20250226113935",
+      "tags": []
+    },
+    {
+      "name": "Finx",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/3/31/Finx_Skin-Default.png/revision/latest?cb=20251008203912",
+      "tags": []
+    },
+    {
+      "name": "Jae-Yong",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/3/3f/Jae-yong_Skin-Default.png/revision/latest?cb=20250424170043",
+      "tags": []
+    },
+    {
+      "name": "Alli",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/b/b9/Alli_Skin-Default.png/revision/latest?cb=20250625150836",
+      "tags": []
+    },
+    {
+      "name": "Mina",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/6/6d/Mina_Skin-Default.png/revision/latest?cb=20260519233909",
+      "tags": []
+    },
+    {
+      "name": "Ziggy",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/4/4f/Ziggy_Skin-Default.png/revision/latest?cb=20251021214924",
+      "tags": []
+    },
+    {
+      "name": "Gigi",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/5/52/Gigi_Skin-Default.png/revision/latest?cb=20251029114229",
+      "tags": []
+    },
+    {
+      "name": "Glowy",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/c/cd/Glowy_Skin-Default.png/revision/latest?cb=20251215172355",
+      "tags": []
+    },
+    {
+      "name": "Najia",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/9/91/Najia_Skin-Default.png/revision/latest?cb=20261106163215",
+      "tags": []
+    },
+    {
+      "name": "Damian",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/1/13/Damian_Skin-Default.png/revision/latest?cb=20261106162926",
+      "tags": []
+    },
+    {
+      "name": "Starr Nova",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/2/26/Starr_Nova_Skin-Default.png/revision/latest?cb=20261106195814",
+      "tags": []
+    },
+    {
+      "name": "Wendy",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/2/26/Wendy_Skin-Default.png/revision/latest?cb=20260628173626",
+      "tags": []
+    },
+    {
+      "name": "Cosmo",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/8/8e/Cosmo_Skin-Default.png/revision/latest?cb=20260831065558",
+      "tags": []
+    },
+    {
+      "name": "Vince",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/9/99/Vince_Skin-Default.png/revision/latest?cb=20260831173546",
+      "tags": []
+    },
+    {
+      "name": "Rey",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/1/17/Rey_Skin-Default.png/revision/latest?cb=20261105234025",
+      "tags": []
+    },
+    {
+      "name": "Ruby",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/a/a9/Ruby_Skin-Default.png/revision/latest?cb=20261105232658",
+      "tags": []
+    },
+    {
+      "name": "Spike",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/8/8e/Spike_Skin-Default.png/revision/latest?cb=20230630135425",
+      "tags": []
+    },
+    {
+      "name": "Crow",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/a/a2/Crow_Skin-Default.png/revision/latest?cb=20201107182328",
+      "tags": []
+    },
+    {
+      "name": "Leon",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/3/33/Leon_Skin-Default.png/revision/latest?cb=20251010150951",
+      "tags": []
+    },
+    {
+      "name": "Sandy",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/8/80/Sandy_Skin-Default.png/revision/latest?cb=20200226195634",
+      "tags": []
+    },
+    {
+      "name": "Surge",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/c/cf/Surge_Skin-Default.png/revision/latest?cb=20260330130915",
+      "tags": []
+    },
+    {
+      "name": "Amber",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/a/a3/Amber_Skin-Default.png/revision/latest?cb=20230123182941",
+      "tags": []
+    },
+    {
+      "name": "Meg",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/e/e2/Meg_Skin-Default.png/revision/latest?cb=20261112131619",
+      "tags": []
+    },
+    {
+      "name": "Chester",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/4/48/Chester_Skin-Default.png/revision/latest?cb=20260326184513",
+      "tags": []
+    },
+    {
+      "name": "Cordelius",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/1/1d/Cordelius_Skin-Default.png/revision/latest?cb=20251003231650",
+      "tags": []
+    },
+    {
+      "name": "Kit",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/1/15/Kit_Skin-Default.png/revision/latest?cb=20250921014921",
+      "tags": []
+    },
+    {
+      "name": "Draco",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/f/fe/Draco_Skin-Default.png/revision/latest?cb=20251116165253",
+      "tags": []
+    },
+    {
+      "name": "Kenji",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/0/08/Kenji_Skin-Default.png/revision/latest?cb=20250913113858",
+      "tags": []
+    },
+    {
+      "name": "Pierce",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/e/e4/Pierce_Skin-Default.png/revision/latest?cb=20251215050033",
+      "tags": []
+    },
+    {
+      "name": "Nori",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/6/6a/Nori_Skin-Default.png/revision/latest?cb=20261106163323",
+      "tags": []
+    },
+    {
+      "name": "Thunder Frogs",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/a/ac/Thunder_Frogs_Skin-Default.png/revision/latest?cb=20261102161922",
+      "tags": []
+    },
+    {
+      "name": "Kaze",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/4/4d/Kaze_Skin-Default.png/revision/latest?cb=20250424194117",
+      "tags": []
+    },
+    {
+      "name": "Sirius",
+      "img": "https://static.wikia.nocookie.net/brawlstars/images/e/ee/Sirius_Skin-Default.png/revision/latest?cb=20261107130554",
+      "tags": []
+    },
+    {
+      "name": "Ahu",
+      "img": "https://static.wikia.nocookie.net/to-be-herox/images/8/87/Ahu.png/revision/latest?cb=20241222233854",
+      "tags": []
+    }
+  ]
+}

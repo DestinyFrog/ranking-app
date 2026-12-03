@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Samurai Champloo - Personagens",
+  "topics": [
+    {
+      "name": "Aohabu",
+      "img": "https://static.wikia.nocookie.net/champloo/images/2/26/Aohabu.PNG/revision/latest?cb=20210207205420",
+      "tags": []
+    },
+    {
+      "name": "Bantou",
+      "img": "https://static.wikia.nocookie.net/champloo/images/c/c9/Bantou_1.PNG/revision/latest?cb=20210208021930",
+      "tags": []
+    },
+    {
+      "name": "Budokiba",
+      "img": "https://static.wikia.nocookie.net/champloo/images/d/db/Budokiba.jpg/revision/latest?cb=20240805104917",
+      "tags": []
+    },
+    {
+      "name": "Bundai",
+      "img": "https://static.wikia.nocookie.net/champloo/images/8/83/Bundai.jpg/revision/latest?cb=20200720161218",
+      "tags": []
+    },
+    {
+      "name": "Daigorou",
+      "img": "https://static.wikia.nocookie.net/champloo/images/3/37/Daigorou.jpg/revision/latest?cb=20120908211454",
+      "tags": []
+    },
+    {
+      "name": "Denkibou",
+      "img": "https://static.wikia.nocookie.net/champloo/images/b/b6/Denkibou.jpg/revision/latest?cb=20240724214322",
+      "tags": []
+    },
+    {
+      "name": "Enshiro Mariya",
+      "img": "https://static.wikia.nocookie.net/champloo/images/9/9d/Enshirou_Mariya.PNG/revision/latest?cb=20210118064549",
+      "tags": []
+    },
+    {
+      "name": "Fuu",
+      "img": "https://static.wikia.nocookie.net/champloo/images/b/ba/Fuu.jpg/revision/latest?cb=20120621040931",
+      "tags": []
+    },
+    {
+      "name": "Ginsa Momochi",
+      "img": "https://static.wikia.nocookie.net/champloo/images/4/4d/Ginsa.PNG/revision/latest?cb=20210303032859",
+      "tags": []
+    },
+    {
+      "name": "Hanjiro",
+      "img": "https://static.wikia.nocookie.net/champloo/images/d/de/Husband_Hanjiro.PNG/revision/latest?cb=20210529065141",
+      "tags": []
+    },
+    {
+      "name": "Hankichi Otowa",
+      "img": "https://static.wikia.nocookie.net/champloo/images/8/83/Hankichi_Otowa.PNG/revision/latest?cb=20210303032354",
+      "tags": []
+    },
+    {
+      "name": "Heitaro Kawara",
+      "img": "https://static.wikia.nocookie.net/champloo/images/c/c2/Heitaro_Kawara.jpg/revision/latest?cb=20240727191140",
+      "tags": []
+    },
+    {
+      "name": "Hishikawa Moronobu",
+      "img": "https://static.wikia.nocookie.net/champloo/images/d/d2/Hishiwaka_moronbu.jpg/revision/latest?cb=20200718213215",
+      "tags": []
+    },
+    {
+      "name": "Hotaru",
+      "img": "https://static.wikia.nocookie.net/champloo/images/2/2f/53495.jpg/revision/latest?cb=20120714042419",
+      "tags": []
+    },
+    {
+      "name": "Ichiemon",
+      "img": "https://static.wikia.nocookie.net/champloo/images/9/93/Ichiemon.PNG/revision/latest?cb=20230113210919",
+      "tags": []
+    },
+    {
+      "name": "Inuyama",
+      "img": "https://static.wikia.nocookie.net/champloo/images/b/b8/20200814_225446.jpg/revision/latest?cb=20200814221204",
+      "tags": []
+    },
+    {
+      "name": "Ishimatsu",
+      "img": "https://static.wikia.nocookie.net/champloo/images/3/37/5457-419041949.jpg/revision/latest?cb=20200418041446",
+      "tags": []
+    },
+    {
+      "name": "Jin",
+      "img": "https://static.wikia.nocookie.net/champloo/images/e/ec/Jin.jpg/revision/latest?cb=20120619045500",
+      "tags": []
+    },
+    {
+      "name": "Johnny",
+      "img": "https://static.wikia.nocookie.net/champloo/images/d/d2/Johnny.PNG/revision/latest?cb=20230113205335",
+      "tags": []
+    },
+    {
+      "name": "Joji Titsingh",
+      "img": "https://static.wikia.nocookie.net/champloo/images/f/f7/48415.jpg/revision/latest?cb=20200418024500",
+      "tags": []
+    },
+    {
+      "name": "Kagemaru",
+      "img": "https://static.wikia.nocookie.net/champloo/images/8/80/Kagemaru.png/revision/latest?cb=20200718173734",
+      "tags": []
+    },
+    {
+      "name": "Kaikizou",
+      "img": "https://static.wikia.nocookie.net/champloo/images/b/b9/Kaikizou.PNG/revision/latest?cb=20210529070915",
+      "tags": []
+    },
+    {
+      "name": "Kariya Kagetoki",
+      "img": "https://static.wikia.nocookie.net/champloo/images/9/99/Kariya_Kagetoki.jpg/revision/latest?cb=20240724131127",
+      "tags": []
+    },
+    {
+      "name": "Kikuzo and Ogin",
+      "img": "https://static.wikia.nocookie.net/champloo/images/c/c9/Kikuzo_and_Ogin.jpg/revision/latest?cb=20120803095445",
+      "tags": []
+    },
+    {
+      "name": "Kinogasa",
+      "img": "https://static.wikia.nocookie.net/champloo/images/1/1a/Kinogasa.PNG/revision/latest?cb=20210207205252",
+      "tags": []
+    },
+    {
+      "name": "Kogoro",
+      "img": "https://static.wikia.nocookie.net/champloo/images/9/99/Kogoro.PNG/revision/latest?cb=20210303033002",
+      "tags": []
+    },
+    {
+      "name": "Koza",
+      "img": "https://static.wikia.nocookie.net/champloo/images/0/0d/Koza.jpg/revision/latest?cb=20240724155049",
+      "tags": []
+    },
+    {
+      "name": "Luigi",
+      "img": "https://static.wikia.nocookie.net/champloo/images/3/38/Luigi_1.PNG/revision/latest?cb=20210214192709",
+      "tags": []
+    },
+    {
+      "name": "Matsunosuke Shibui",
+      "img": "https://static.wikia.nocookie.net/champloo/images/7/7e/Matsunosuke.jpg/revision/latest?cb=20120728234945",
+      "tags": []
+    },
+    {
+      "name": "Momo",
+      "img": "https://static.wikia.nocookie.net/champloo/images/d/d2/Momo.png/revision/latest?cb=20120703060853",
+      "tags": []
+    },
+    {
+      "name": "Mugen",
+      "img": "https://static.wikia.nocookie.net/champloo/images/3/3c/Mugen.jpg/revision/latest?cb=20240723190936",
+      "tags": []
+    },
+    {
+      "name": "Mukuro",
+      "img": "https://static.wikia.nocookie.net/champloo/images/b/bf/Mukuro.jpg/revision/latest?cb=20240724153352",
+      "tags": []
+    },
+    {
+      "name": "Nagamitsu",
+      "img": "https://static.wikia.nocookie.net/champloo/images/1/1f/Nagamitsu.jpg/revision/latest?cb=20200715221706",
+      "tags": []
+    },
+    {
+      "name": "Ogura",
+      "img": "https://static.wikia.nocookie.net/champloo/images/1/10/Ogura.PNG/revision/latest?cb=20210205080157",
+      "tags": []
+    },
+    {
+      "name": "Okuru",
+      "img": "https://static.wikia.nocookie.net/champloo/images/9/9e/Okuru.jpg/revision/latest?cb=20200716164856",
+      "tags": []
+    },
+    {
+      "name": "Oniwakamaru",
+      "img": "https://static.wikia.nocookie.net/champloo/images/1/14/Oniwakamaru.jpg/revision/latest?cb=20120709002854",
+      "tags": []
+    },
+    {
+      "name": "Oppressed Citizen",
+      "img": "https://static.wikia.nocookie.net/champloo/images/e/ee/Opressed_Citizen.png/revision/latest?cb=20120809045134",
+      "tags": []
+    },
+    {
+      "name": "Oryuu",
+      "img": "https://static.wikia.nocookie.net/champloo/images/d/dc/Oryuu.PNG/revision/latest?cb=20210207040929",
+      "tags": []
+    },
+    {
+      "name": "Osuzu",
+      "img": "https://static.wikia.nocookie.net/champloo/images/d/d3/Osuzu.jpg/revision/latest?cb=20120909070728",
+      "tags": []
+    },
+    {
+      "name": "Pervy Guard",
+      "img": "https://static.wikia.nocookie.net/champloo/images/2/2b/Pervy_Guard.jpg/revision/latest?cb=20120823034208",
+      "tags": []
+    },
+    {
+      "name": "Rikiei Nagatomi",
+      "img": "https://static.wikia.nocookie.net/champloo/images/a/a9/Rikiei.jpg/revision/latest?cb=20240727185046",
+      "tags": []
+    },
+    {
+      "name": "Rodriguez",
+      "img": "https://static.wikia.nocookie.net/champloo/images/8/82/Rodriguez.PNG/revision/latest?cb=20210214192930",
+      "tags": []
+    },
+    {
+      "name": "Roukishi",
+      "img": "https://static.wikia.nocookie.net/champloo/images/9/98/Old_Man.png/revision/latest?cb=20200418164923",
+      "tags": []
+    },
+    {
+      "name": "Ryujiro Sasaki",
+      "img": "https://static.wikia.nocookie.net/champloo/images/e/e0/Sasaki_Ryujiro.jpg/revision/latest?cb=20120703050457",
+      "tags": []
+    },
+    {
+      "name": "Sakami Manzou",
+      "img": "https://static.wikia.nocookie.net/champloo/images/9/99/Sakami.jpg/revision/latest?cb=20200718172305",
+      "tags": []
+    },
+    {
+      "name": "Sara",
+      "img": "https://static.wikia.nocookie.net/champloo/images/8/8f/Sara.jpg/revision/latest?cb=20240724184433",
+      "tags": []
+    },
+    {
+      "name": "Saruhashi and Kiji",
+      "img": "https://static.wikia.nocookie.net/champloo/images/b/bb/Saruhashi_and_Kiji.jpg/revision/latest?cb=20120717211719",
+      "tags": []
+    },
+    {
+      "name": "Sawa",
+      "img": "https://static.wikia.nocookie.net/champloo/images/d/d4/Sawa.PNG/revision/latest?cb=20210121064430",
+      "tags": []
+    },
+    {
+      "name": "Seishirou Momoi",
+      "img": "https://static.wikia.nocookie.net/champloo/images/7/74/Momoi.PNG/revision/latest?cb=20210208021551",
+      "tags": []
+    },
+    {
+      "name": "Seizo Kasumi",
+      "img": "https://static.wikia.nocookie.net/champloo/images/a/ad/Seizo_Kasumi.jpg/revision/latest?cb=20240726200206",
+      "tags": []
+    },
+    {
+      "name": "Shige",
+      "img": "https://static.wikia.nocookie.net/champloo/images/7/74/Shige.png/revision/latest?cb=20260316035715",
+      "tags": []
+    },
+    {
+      "name": "Shino",
+      "img": "https://static.wikia.nocookie.net/champloo/images/5/5a/Shino.jpg/revision/latest?cb=20240726145755",
+      "tags": []
+    },
+    {
+      "name": "Shinsuke",
+      "img": "https://static.wikia.nocookie.net/champloo/images/9/98/Shinsuke.jpg/revision/latest?cb=20240724132416",
+      "tags": []
+    },
+    {
+      "name": "Shiren",
+      "img": "https://static.wikia.nocookie.net/champloo/images/e/ed/Shiren.jpg/revision/latest?cb=20200715174303",
+      "tags": []
+    },
+    {
+      "name": "Shoryu",
+      "img": "https://static.wikia.nocookie.net/champloo/images/1/1a/Shoryu.jpg/revision/latest?cb=20240724181453",
+      "tags": []
+    },
+    {
+      "name": "Sousuke Kawara",
+      "img": "https://static.wikia.nocookie.net/champloo/images/5/59/Sousuke.jpg/revision/latest?cb=20240724133313",
+      "tags": []
+    },
+    {
+      "name": "Tomonoshin Shibui",
+      "img": "https://static.wikia.nocookie.net/champloo/images/c/cb/Tomonoshin.jpg/revision/latest?cb=20120627220515",
+      "tags": []
+    },
+    {
+      "name": "Toube",
+      "img": "https://static.wikia.nocookie.net/champloo/images/b/b5/Toube.jpg/revision/latest?cb=20240724210609",
+      "tags": []
+    },
+    {
+      "name": "Uhori",
+      "img": "https://static.wikia.nocookie.net/champloo/images/a/a1/Uhori.PNG/revision/latest?cb=20210529205527",
+      "tags": []
+    },
+    {
+      "name": "Umanosuke",
+      "img": "https://static.wikia.nocookie.net/champloo/images/a/a0/Umanosuke.jpg/revision/latest?cb=20240724212118",
+      "tags": []
+    },
+    {
+      "name": "Xavier III",
+      "img": "https://static.wikia.nocookie.net/champloo/images/a/a4/Xavier_III.jpg/revision/latest?cb=20240724183334",
+      "tags": []
+    },
+    {
+      "name": "Yamane",
+      "img": "https://static.wikia.nocookie.net/champloo/images/1/13/Yamane.PNG/revision/latest?cb=20210207205113",
+      "tags": []
+    },
+    {
+      "name": "Yatsuha Imano",
+      "img": "https://static.wikia.nocookie.net/champloo/images/e/ec/Yatsuha_by_samurai_champloo_clu.jpg/revision/latest?cb=20180813161422",
+      "tags": []
+    },
+    {
+      "name": "Yukimaru",
+      "img": "https://static.wikia.nocookie.net/champloo/images/b/bf/Yukimaru.jpg/revision/latest?cb=20200716170347",
+      "tags": []
+    },
+    {
+      "name": "Yuri",
+      "img": "https://static.wikia.nocookie.net/champloo/images/b/b7/Yuri.jpg/revision/latest?cb=20200719213845",
+      "tags": []
+    },
+    {
+      "name": "Zuikou",
+      "img": "https://static.wikia.nocookie.net/champloo/images/f/f0/Zuikou.PNG/revision/latest?cb=20210208021113",
+      "tags": []
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Jaadugar: A Witch in Mongolia - Personagens",
+  "topics": [
+    {
+      "name": "Ahmad",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/c/c8/Ahmad.png/revision/latest?cb=20260805233815",
+      "tags": []
+    },
+    {
+      "name": "Anis",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/c/cd/Anis_-_Anime.png/revision/latest?cb=20260704203253",
+      "tags": []
+    },
+    {
+      "name": "Arghun",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/d/d1/Arghun.png/revision/latest?cb=20260913005859",
+      "tags": []
+    },
+    {
+      "name": "Arghun's Lover",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/f/fa/Arghun%27s_Lover.png/revision/latest?cb=20260905202935",
+      "tags": []
+    },
+    {
+      "name": "Ariq Böke",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/6/64/Ariq_B%C3%B6ke.png/revision/latest?cb=20260913010541",
+      "tags": []
+    },
+    {
+      "name": "Batu",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/b/be/Batu.png/revision/latest?cb=20260811174805",
+      "tags": []
+    },
+    {
+      "name": "Boraqchin",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/7/79/Boraqchin.png/revision/latest?cb=20260905203419",
+      "tags": []
+    },
+    {
+      "name": "Börte",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/7/70/B%C3%B6rte.png/revision/latest?cb=20260830140757",
+      "tags": []
+    },
+    {
+      "name": "Chagatai",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/d/d5/Chagatai.png/revision/latest?cb=20260809011426",
+      "tags": []
+    },
+    {
+      "name": "Changchun",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/b/b3/Changchun.png/revision/latest?cb=20260806005608",
+      "tags": []
+    },
+    {
+      "name": "Chinqai",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/6/65/Chinqai.png/revision/latest?cb=20260809025441",
+      "tags": []
+    },
+    {
+      "name": "Dayir Usun",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/4/47/Dayir_Usun.png/revision/latest?cb=20260806023439",
+      "tags": []
+    },
+    {
+      "name": "Edgu Temur",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/7/77/Edgu_Temur.png/revision/latest?cb=20260811185344",
+      "tags": []
+    },
+    {
+      "name": "Fatima",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/3/3e/Fatima.png/revision/latest?cb=20260805235804",
+      "tags": []
+    },
+    {
+      "name": "Genghis Khan",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/e/e3/Genghis_Khan.png/revision/latest?cb=20260823194450",
+      "tags": []
+    },
+    {
+      "name": "Guyuk",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/c/cc/Guyuk.png/revision/latest?cb=20260905204216",
+      "tags": []
+    },
+    {
+      "name": "Hulegu",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/c/c7/Hulegu.png/revision/latest?cb=20260913010807",
+      "tags": []
+    },
+    {
+      "name": "Ilcidai",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/c/cc/Ilcidai.png/revision/latest?cb=20260913005441",
+      "tags": []
+    },
+    {
+      "name": "Ilügei",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/a/a2/Il%C3%BCgei_-_Anime.png/revision/latest?cb=20260903212623",
+      "tags": []
+    },
+    {
+      "name": "Jochi",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/c/c4/Jochi.png/revision/latest?cb=20260809031841",
+      "tags": []
+    },
+    {
+      "name": "Juvayni",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/e/eb/Juvayni.png/revision/latest?cb=20260908043004",
+      "tags": []
+    },
+    {
+      "name": "Khulan",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/4/46/Khulan.png/revision/latest?cb=20260806021042",
+      "tags": []
+    },
+    {
+      "name": "Kirgistani",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/2/23/Kirgistani.png/revision/latest?cb=20260806015117",
+      "tags": []
+    },
+    {
+      "name": "Kochu",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/d/df/Kochu.png/revision/latest?cb=20260823194954",
+      "tags": []
+    },
+    {
+      "name": "Koden",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/0/05/Koden.png/revision/latest?cb=20260823195028",
+      "tags": []
+    },
+    {
+      "name": "Korguz",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/e/e4/Korguz_-_Manga.png/revision/latest?cb=20260811184734",
+      "tags": []
+    },
+    {
+      "name": "Kublai",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/c/cf/Kublai.png/revision/latest?cb=20260811213623",
+      "tags": []
+    },
+    {
+      "name": "Kultukan",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/1/1f/Kultukan.png/revision/latest?cb=20260806022107",
+      "tags": []
+    },
+    {
+      "name": "Körgen",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/6/6a/K%C3%B6rgen.png/revision/latest?cb=20260821223406",
+      "tags": []
+    },
+    {
+      "name": "Mikhail",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/6/6c/Mikhail.png/revision/latest?cb=20260806001752",
+      "tags": []
+    },
+    {
+      "name": "Muhammad",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/2/29/Muhammad.png/revision/latest?cb=20260806004242",
+      "tags": []
+    },
+    {
+      "name": "Möge",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/6/6f/M%C3%B6ge.png/revision/latest?cb=20260809044000",
+      "tags": []
+    },
+    {
+      "name": "Möngke",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/9/95/M%C3%B6ngke.png/revision/latest?cb=20260913003945",
+      "tags": []
+    },
+    {
+      "name": "Oghul Qaimish",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/5/53/Oghul_Qaimish.png/revision/latest?cb=20260901192956",
+      "tags": []
+    },
+    {
+      "name": "Orda",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/f/fc/Orda.png/revision/latest?cb=20260811174747",
+      "tags": []
+    },
+    {
+      "name": "Otai",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/2/21/Otai.png/revision/latest?cb=20260809031110",
+      "tags": []
+    },
+    {
+      "name": "Qadaq",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/f/f7/Qadaq.png/revision/latest?cb=20260806014405",
+      "tags": []
+    },
+    {
+      "name": "Sharaf al-Din",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/1/13/Sharaf_al-Din.png/revision/latest?cb=20260811185240",
+      "tags": []
+    },
+    {
+      "name": "Shi Tianze",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/f/f4/Shi_Tianze.png/revision/latest?cb=20260918124024",
+      "tags": []
+    },
+    {
+      "name": "Shigi Quduqu",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/d/d5/Shigi_Quduqu.png/revision/latest?cb=20260829233731",
+      "tags": []
+    },
+    {
+      "name": "Shira",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/a/a2/Shira.png/revision/latest?cb=20260806005014",
+      "tags": []
+    },
+    {
+      "name": "Sitara",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/f/f0/Sitara_E7.png/revision/latest?cb=20260809040023",
+      "tags": []
+    },
+    {
+      "name": "Sorghaghtani",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/7/77/Sorghaghtani.png/revision/latest?cb=20260806010216",
+      "tags": []
+    },
+    {
+      "name": "Subutai",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/7/75/Subutai.png/revision/latest?cb=20260823194139",
+      "tags": []
+    },
+    {
+      "name": "Temüge",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/c/c5/Tem%C3%BCge.png/revision/latest?cb=20260806013040",
+      "tags": []
+    },
+    {
+      "name": "Toghril",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/e/eb/Toghril.png/revision/latest?cb=20261002012542",
+      "tags": []
+    },
+    {
+      "name": "Tolui",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/0/05/Tolui.png/revision/latest?cb=20260806012021",
+      "tags": []
+    },
+    {
+      "name": "Töregene",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/d/db/T%C3%B6regene.png/revision/latest?cb=20260806014843",
+      "tags": []
+    },
+    {
+      "name": "Uncle",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/8/86/Uncle.png/revision/latest?cb=20260805234032",
+      "tags": []
+    },
+    {
+      "name": "Yesügei",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/a/a7/Yes%C3%BCgei.png/revision/latest?cb=20261002010623",
+      "tags": []
+    },
+    {
+      "name": "Zumurrud",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/e/ef/Zumurrud.png/revision/latest?cb=20260805234242",
+      "tags": []
+    },
+    {
+      "name": "Ögedei",
+      "img": "https://static.wikia.nocookie.net/jaadugar/images/2/2f/%C3%96gedei.png/revision/latest?cb=20260806023239",
+      "tags": []
+    }
+  ]
+}

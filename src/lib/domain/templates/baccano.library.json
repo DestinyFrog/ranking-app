@@ -1,0 +1,682 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Baccano - Personagens",
+  "topics": [
+    {
+      "name": "Adele",
+      "img": "https://static.wikia.nocookie.net/baccano/images/a/aa/Adele.png/revision/latest?cb=20170620174540",
+      "tags": []
+    },
+    {
+      "name": "Aging",
+      "img": "https://static.wikia.nocookie.net/baccano/images/f/f3/Aging.png/revision/latest?cb=20180828163155",
+      "tags": []
+    },
+    {
+      "name": "Alkins",
+      "img": "https://static.wikia.nocookie.net/baccano/images/6/65/Alkins.png/revision/latest?cb=20171020155645",
+      "tags": []
+    },
+    {
+      "name": "Angelo",
+      "img": "https://static.wikia.nocookie.net/baccano/images/8/8c/Angelo_prof.png/revision/latest?cb=20191229170925",
+      "tags": []
+    },
+    {
+      "name": "Annie",
+      "img": "https://static.wikia.nocookie.net/baccano/images/0/01/Annie.png/revision/latest?cb=20220209155150",
+      "tags": []
+    },
+    {
+      "name": "Barnes",
+      "img": "https://static.wikia.nocookie.net/baccano/images/e/ea/Barnes_%28old%29.png/revision/latest?cb=20161031212132",
+      "tags": []
+    },
+    {
+      "name": "Bartolo Runorata",
+      "img": "https://static.wikia.nocookie.net/baccano/images/1/1f/EK_Bartolo_Runorata.jpg/revision/latest?cb=20170814160443",
+      "tags": []
+    },
+    {
+      "name": "Begg Garrott",
+      "img": "https://static.wikia.nocookie.net/baccano/images/3/34/Begg.png/revision/latest?cb=20200403173355",
+      "tags": []
+    },
+    {
+      "name": "Benjamin and Samantha",
+      "img": "https://static.wikia.nocookie.net/baccano/images/0/00/LN_Benjamin.png/revision/latest?cb=20180210092317",
+      "tags": []
+    },
+    {
+      "name": "Berga Gandor",
+      "img": "https://static.wikia.nocookie.net/baccano/images/2/28/Bergandor.jpg/revision/latest?cb=20150811104930",
+      "tags": []
+    },
+    {
+      "name": "Bill Sullivan",
+      "img": "https://static.wikia.nocookie.net/baccano/images/6/69/Ch011_Bill.png/revision/latest?cb=20170203172419",
+      "tags": []
+    },
+    {
+      "name": "Bobby Splot",
+      "img": "https://static.wikia.nocookie.net/baccano/images/c/c7/Bobby.png/revision/latest?cb=20200403171036",
+      "tags": []
+    },
+    {
+      "name": "Bride",
+      "img": "https://static.wikia.nocookie.net/baccano/images/9/97/Baccano%21_-_Bride.png/revision/latest?cb=20200403031921",
+      "tags": []
+    },
+    {
+      "name": "Carl Dignis",
+      "img": "https://static.wikia.nocookie.net/baccano/images/1/16/Carl_Digness.png/revision/latest?cb=20180919195912",
+      "tags": []
+    },
+    {
+      "name": "Carla Alvarez Santoña",
+      "img": "https://static.wikia.nocookie.net/baccano/images/b/b8/Carla_headshot.png/revision/latest?cb=20190109085404",
+      "tags": []
+    },
+    {
+      "name": "Carnea Kaufman",
+      "img": "https://static.wikia.nocookie.net/baccano/images/b/b0/Carnea_1.png/revision/latest?cb=20200403171418",
+      "tags": []
+    },
+    {
+      "name": "Carol",
+      "img": "https://static.wikia.nocookie.net/baccano/images/5/53/E01_CarolProfile.png/revision/latest?cb=20200924174748",
+      "tags": []
+    },
+    {
+      "name": "Carzelio Runorata",
+      "img": "https://static.wikia.nocookie.net/baccano/images/a/a1/Carzelio.jpg/revision/latest?cb=20160105182724",
+      "tags": []
+    },
+    {
+      "name": "Celice Artia",
+      "img": "https://static.wikia.nocookie.net/baccano/images/e/ed/Silis.png/revision/latest?cb=20180901023441",
+      "tags": []
+    },
+    {
+      "name": "Chaini",
+      "img": "https://static.wikia.nocookie.net/baccano/images/e/ed/LN20_Chaini.png/revision/latest?cb=20180827163622",
+      "tags": []
+    },
+    {
+      "name": "Chané Laforet",
+      "img": "https://static.wikia.nocookie.net/baccano/images/5/5d/2ngc2gn.png/revision/latest?cb=20130714120633",
+      "tags": []
+    },
+    {
+      "name": "Charkie",
+      "img": "https://static.wikia.nocookie.net/baccano/images/c/cc/Charkie.png/revision/latest?cb=20171023134237",
+      "tags": []
+    },
+    {
+      "name": "Charon Walken",
+      "img": "https://static.wikia.nocookie.net/baccano/images/c/c9/EK_Charon.jpg/revision/latest?cb=20170629194646",
+      "tags": []
+    },
+    {
+      "name": "Christopher Shaldred",
+      "img": "https://static.wikia.nocookie.net/baccano/images/8/88/Christopher1935.jpg/revision/latest?cb=20230824114618",
+      "tags": []
+    },
+    {
+      "name": "Claudia Walken",
+      "img": "https://static.wikia.nocookie.net/baccano/images/3/34/Claudia.png/revision/latest?cb=20191218190048",
+      "tags": []
+    },
+    {
+      "name": "Czeslaw Meyer",
+      "img": "https://static.wikia.nocookie.net/baccano/images/a/a3/Czes.png/revision/latest?cb=20130718104622",
+      "tags": []
+    },
+    {
+      "name": "Dallas Genoard",
+      "img": "https://static.wikia.nocookie.net/baccano/images/e/eb/E04_Dallas.jpg/revision/latest?cb=20180428121612",
+      "tags": []
+    },
+    {
+      "name": "Dalton Strauss",
+      "img": "https://static.wikia.nocookie.net/baccano/images/b/b8/Dalton.png/revision/latest?cb=20191218014043",
+      "tags": []
+    },
+    {
+      "name": "Denkurō Tōgō",
+      "img": "https://static.wikia.nocookie.net/baccano/images/e/ec/LN11_Denkurou.png/revision/latest?cb=20190818085608",
+      "tags": []
+    },
+    {
+      "name": "Dez Nibiru",
+      "img": "https://static.wikia.nocookie.net/baccano/images/a/a0/Dez.png/revision/latest?cb=20180829201233",
+      "tags": []
+    },
+    {
+      "name": "Donald Brown",
+      "img": "https://static.wikia.nocookie.net/baccano/images/2/2d/Ch011_Donald.png/revision/latest?cb=20170203172448",
+      "tags": []
+    },
+    {
+      "name": "Donatello",
+      "img": "https://static.wikia.nocookie.net/baccano/images/d/d3/Donatello_profile.png/revision/latest?cb=20160422213859",
+      "tags": []
+    },
+    {
+      "name": "Donny",
+      "img": "https://static.wikia.nocookie.net/baccano/images/5/51/Donny.png/revision/latest?cb=20170422151836",
+      "tags": []
+    },
+    {
+      "name": "Dune",
+      "img": "https://static.wikia.nocookie.net/baccano/images/c/c6/Dune.png/revision/latest?cb=20171011202108",
+      "tags": []
+    },
+    {
+      "name": "Edith",
+      "img": "https://static.wikia.nocookie.net/baccano/images/0/09/Edith.png/revision/latest?cb=20130718110614",
+      "tags": []
+    },
+    {
+      "name": "Edward Noah",
+      "img": "https://static.wikia.nocookie.net/baccano/images/a/a4/Anime_Noah.jpg/revision/latest?cb=20131005214648",
+      "tags": []
+    },
+    {
+      "name": "Elean Duga",
+      "img": "https://static.wikia.nocookie.net/baccano/images/9/9c/Elean.jpg/revision/latest?cb=20180523054033",
+      "tags": []
+    },
+    {
+      "name": "Elita",
+      "img": "https://static.wikia.nocookie.net/baccano/images/e/ed/Elita.png/revision/latest?cb=20180522235310",
+      "tags": []
+    },
+    {
+      "name": "Elmer C. Albatross",
+      "img": "https://static.wikia.nocookie.net/baccano/images/f/f8/16_Elmer_prof.png/revision/latest?cb=20170212155947",
+      "tags": []
+    },
+    {
+      "name": "Ennis",
+      "img": "https://static.wikia.nocookie.net/baccano/images/8/8b/Ennis2.png/revision/latest?cb=20130718102234",
+      "tags": []
+    },
+    {
+      "name": "Esperanza C. Boroñal",
+      "img": "https://static.wikia.nocookie.net/baccano/images/5/51/Esperanza_C._Broniare.jpg/revision/latest?cb=20100908124539",
+      "tags": []
+    },
+    {
+      "name": "Eve Genoard",
+      "img": "https://static.wikia.nocookie.net/baccano/images/6/64/Eve.png/revision/latest?cb=20170620180605",
+      "tags": []
+    },
+    {
+      "name": "Fang Lin-Shan",
+      "img": "https://static.wikia.nocookie.net/baccano/images/8/80/LN2_Fang.png/revision/latest?cb=20200504065249",
+      "tags": []
+    },
+    {
+      "name": "Feldt Nibiru",
+      "img": "https://static.wikia.nocookie.net/baccano/images/d/d8/Feldt.png/revision/latest?cb=20180829201209",
+      "tags": []
+    },
+    {
+      "name": "Felix Walken",
+      "img": "https://static.wikia.nocookie.net/baccano/images/f/f0/EK_Felix.jpg/revision/latest?cb=20170814160930",
+      "tags": []
+    },
+    {
+      "name": "Fil",
+      "img": "https://static.wikia.nocookie.net/baccano/images/6/69/Phil.jpg/revision/latest?cb=20150811114611",
+      "tags": []
+    },
+    {
+      "name": "Firo Prochainezo",
+      "img": "https://static.wikia.nocookie.net/baccano/images/1/17/EK_Firo.jpg/revision/latest?cb=20170620215207",
+      "tags": []
+    },
+    {
+      "name": "Frank",
+      "img": "https://static.wikia.nocookie.net/baccano/images/f/fb/LN09_Frank.png/revision/latest?cb=20181006222703",
+      "tags": []
+    },
+    {
+      "name": "Fred",
+      "img": "https://static.wikia.nocookie.net/baccano/images/d/d7/Fred.png/revision/latest?cb=20171022180137",
+      "tags": []
+    },
+    {
+      "name": "Gabriel and Juliano",
+      "img": "https://static.wikia.nocookie.net/baccano/images/b/bb/Gabriel.jpg/revision/latest?cb=20160619192910",
+      "tags": []
+    },
+    {
+      "name": "Goose Perkins",
+      "img": "https://static.wikia.nocookie.net/baccano/images/7/77/E02_Goose.png/revision/latest?cb=20180204205430",
+      "tags": []
+    },
+    {
+      "name": "Graham Specter",
+      "img": "https://static.wikia.nocookie.net/baccano/images/f/f1/Graham_LN.png/revision/latest?cb=20180919200753",
+      "tags": []
+    },
+    {
+      "name": "Gregoire",
+      "img": "https://static.wikia.nocookie.net/baccano/images/1/13/Gregoire.jpg/revision/latest?cb=20180520182848",
+      "tags": []
+    },
+    {
+      "name": "Gretto Avaro",
+      "img": "https://static.wikia.nocookie.net/baccano/images/9/9c/Gretto_1711.png/revision/latest?cb=20170624040126",
+      "tags": []
+    },
+    {
+      "name": "Gustav St. Germain",
+      "img": "https://static.wikia.nocookie.net/baccano/images/a/ab/LN09_Gustav.png/revision/latest?cb=20181202091129",
+      "tags": []
+    },
+    {
+      "name": "Gustavo Bagetta",
+      "img": "https://static.wikia.nocookie.net/baccano/images/f/f7/LN04_Gustavo.png/revision/latest?cb=20190318121926",
+      "tags": []
+    },
+    {
+      "name": "Henry",
+      "img": "https://static.wikia.nocookie.net/baccano/images/1/1e/Henry.png/revision/latest?cb=20180523054514",
+      "tags": []
+    },
+    {
+      "name": "Hong Chi-Mei",
+      "img": "https://static.wikia.nocookie.net/baccano/images/0/04/LN09_Chi.png/revision/latest?cb=20181006223215",
+      "tags": []
+    },
+    {
+      "name": "Huey Laforet",
+      "img": "https://static.wikia.nocookie.net/baccano/images/9/9a/EK_Huey.jpg/revision/latest?cb=20170621025451",
+      "tags": []
+    },
+    {
+      "name": "Humpty",
+      "img": "https://static.wikia.nocookie.net/baccano/images/6/68/LN12_Humpty.png/revision/latest?cb=20200403171959",
+      "tags": []
+    },
+    {
+      "name": "Illness",
+      "img": "https://static.wikia.nocookie.net/baccano/images/7/7d/Illness.png/revision/latest?cb=20200403040928",
+      "tags": []
+    },
+    {
+      "name": "Isaac & Miria",
+      "img": "https://static.wikia.nocookie.net/baccano/images/f/fc/Isaacmiria.png/revision/latest?cb=20130718135826",
+      "tags": []
+    },
+    {
+      "name": "Jack",
+      "img": "https://static.wikia.nocookie.net/baccano/images/8/8d/Jack_LN.png/revision/latest?cb=20180714202204",
+      "tags": []
+    },
+    {
+      "name": "Jacques-Rosé Boronial",
+      "img": "https://static.wikia.nocookie.net/baccano/images/2/26/Jrb.PNG/revision/latest?cb=20200528020926",
+      "tags": []
+    },
+    {
+      "name": "Jacuzzi Splot",
+      "img": "https://static.wikia.nocookie.net/baccano/images/6/6c/EK_Jacuzzi.jpg/revision/latest?cb=20170621145720",
+      "tags": []
+    },
+    {
+      "name": "Jon Panel",
+      "img": "https://static.wikia.nocookie.net/baccano/images/a/a8/Jon.jpg/revision/latest?cb=20161101000336",
+      "tags": []
+    },
+    {
+      "name": "Jorgi",
+      "img": "https://static.wikia.nocookie.net/baccano/images/7/78/Ch010_Jorgi.png/revision/latest?cb=20180519200029",
+      "tags": []
+    },
+    {
+      "name": "Kanshichirou Yaguruma",
+      "img": "https://static.wikia.nocookie.net/baccano/images/6/67/Yaguruma_2.png/revision/latest?cb=20160423001246",
+      "tags": []
+    },
+    {
+      "name": "Kate Gandor",
+      "img": "https://static.wikia.nocookie.net/baccano/images/b/b1/Kate.jpg/revision/latest?cb=20150811112603",
+      "tags": []
+    },
+    {
+      "name": "Keith Gandor",
+      "img": "https://static.wikia.nocookie.net/baccano/images/c/c0/1935-C_Keith_G.png/revision/latest?cb=20161218034431",
+      "tags": []
+    },
+    {
+      "name": "Krieck",
+      "img": "https://static.wikia.nocookie.net/baccano/images/a/ab/Klik.png/revision/latest?cb=20181218100055",
+      "tags": []
+    },
+    {
+      "name": "Ladd Russo",
+      "img": "https://static.wikia.nocookie.net/baccano/images/1/14/EK_Ladd.jpg/revision/latest?cb=20170627092806",
+      "tags": []
+    },
+    {
+      "name": "Lana",
+      "img": "https://static.wikia.nocookie.net/baccano/images/f/f3/Lana.png/revision/latest?cb=20221111202405",
+      "tags": []
+    },
+    {
+      "name": "Laz Smith",
+      "img": "https://static.wikia.nocookie.net/baccano/images/e/e1/Smith_Profile.png/revision/latest?cb=20210826061025",
+      "tags": []
+    },
+    {
+      "name": "Lebreau Fermet Viralesque",
+      "img": "https://static.wikia.nocookie.net/baccano/images/7/7a/LN22_Lebreau.png/revision/latest?cb=20180420112030",
+      "tags": []
+    },
+    {
+      "name": "Leeza Laforet",
+      "img": "https://static.wikia.nocookie.net/baccano/images/f/f3/Leeza.png/revision/latest?cb=20130718121143",
+      "tags": []
+    },
+    {
+      "name": "Leila",
+      "img": "https://static.wikia.nocookie.net/baccano/images/b/b5/Leila.png/revision/latest?cb=20200927222655",
+      "tags": []
+    },
+    {
+      "name": "Lester",
+      "img": "https://static.wikia.nocookie.net/baccano/images/8/87/Lester.png/revision/latest?cb=20160726152856",
+      "tags": []
+    },
+    {
+      "name": "Lia Lin-Shan",
+      "img": "https://static.wikia.nocookie.net/baccano/images/8/80/Lia_manga.png/revision/latest?cb=20170101224509",
+      "tags": []
+    },
+    {
+      "name": "Lua Klein",
+      "img": "https://static.wikia.nocookie.net/baccano/images/5/57/Lua_Klein.jpg/revision/latest?cb=20150118163110",
+      "tags": []
+    },
+    {
+      "name": "Luchino B. Campanella",
+      "img": "https://static.wikia.nocookie.net/baccano/images/0/05/Luchino.png/revision/latest?cb=20200403031448",
+      "tags": []
+    },
+    {
+      "name": "Luck Gandor",
+      "img": "https://static.wikia.nocookie.net/baccano/images/5/56/Luck_Gandor.jpg/revision/latest?cb=20170327113641",
+      "tags": []
+    },
+    {
+      "name": "Lucrezia de Dormentaire",
+      "img": "https://static.wikia.nocookie.net/baccano/images/4/44/Lucrezia_headshot.png/revision/latest?cb=20180326000123",
+      "tags": []
+    },
+    {
+      "name": "Maiza Avaro",
+      "img": "https://static.wikia.nocookie.net/baccano/images/0/07/Maiza.png/revision/latest?cb=20170620161647",
+      "tags": []
+    },
+    {
+      "name": "Manfred Beriam",
+      "img": "https://static.wikia.nocookie.net/baccano/images/3/35/Manfred_LN.png/revision/latest?cb=20180422140525",
+      "tags": []
+    },
+    {
+      "name": "Maria Barcelito",
+      "img": "https://static.wikia.nocookie.net/baccano/images/5/53/Maria01.jpg/revision/latest?cb=20150118164449",
+      "tags": []
+    },
+    {
+      "name": "Mark Wilmens",
+      "img": "https://static.wikia.nocookie.net/baccano/images/f/fb/Mark.jpg/revision/latest?cb=20190308075444",
+      "tags": []
+    },
+    {
+      "name": "Mary Beriam",
+      "img": "https://static.wikia.nocookie.net/baccano/images/b/b9/Vol3_Mary.png/revision/latest?cb=20181027232829",
+      "tags": []
+    },
+    {
+      "name": "Melody",
+      "img": "https://static.wikia.nocookie.net/baccano/images/9/98/Melody.png/revision/latest?cb=20170620162638",
+      "tags": []
+    },
+    {
+      "name": "Melvi Dormentaire",
+      "img": "https://static.wikia.nocookie.net/baccano/images/0/04/Melvi.png/revision/latest?cb=20220529215933",
+      "tags": []
+    },
+    {
+      "name": "Molsa Martillo",
+      "img": "https://static.wikia.nocookie.net/baccano/images/6/6e/E05_Molsa.png/revision/latest?cb=20170203193443",
+      "tags": []
+    },
+    {
+      "name": "Monica Campanella",
+      "img": "https://static.wikia.nocookie.net/baccano/images/7/73/14_-_Monica_Campanella.jpg/revision/latest?cb=20161215180347",
+      "tags": []
+    },
+    {
+      "name": "Nader Schasschule",
+      "img": "https://static.wikia.nocookie.net/baccano/images/3/38/Neider_blond.png/revision/latest?cb=20160509123852",
+      "tags": []
+    },
+    {
+      "name": "Natalie Beriam",
+      "img": "https://static.wikia.nocookie.net/baccano/images/8/84/E05_Natalie.png/revision/latest?cb=20170124165620",
+      "tags": []
+    },
+    {
+      "name": "Nice Holystone",
+      "img": "https://static.wikia.nocookie.net/baccano/images/6/62/EK_Nice.jpg/revision/latest?cb=20170620163226",
+      "tags": []
+    },
+    {
+      "name": "Nicholas Wayne",
+      "img": "https://static.wikia.nocookie.net/baccano/images/9/91/Nicholaswayne.jpg/revision/latest?cb=20180523054402",
+      "tags": []
+    },
+    {
+      "name": "Nick",
+      "img": "https://static.wikia.nocookie.net/baccano/images/3/32/LN10_Nick.png/revision/latest?cb=20200628045904",
+      "tags": []
+    },
+    {
+      "name": "Nicola Casetti",
+      "img": "https://static.wikia.nocookie.net/baccano/images/0/0e/Nicola_Cassetti.png/revision/latest?cb=20161222104710",
+      "tags": []
+    },
+    {
+      "name": "Niki",
+      "img": "https://static.wikia.nocookie.net/baccano/images/4/4e/Niki.png/revision/latest?cb=20150713155623",
+      "tags": []
+    },
+    {
+      "name": "Nile",
+      "img": "https://static.wikia.nocookie.net/baccano/images/a/a1/Ep07_Nile.png/revision/latest?cb=20161231180936",
+      "tags": []
+    },
+    {
+      "name": "Pamela",
+      "img": "https://static.wikia.nocookie.net/baccano/images/d/da/Pamela.png/revision/latest?cb=20221111201344",
+      "tags": []
+    },
+    {
+      "name": "Placido Russo",
+      "img": "https://static.wikia.nocookie.net/baccano/images/6/6b/Wkpgjs.jpg/revision/latest?cb=20180411162704",
+      "tags": []
+    },
+    {
+      "name": "Rachel",
+      "img": "https://static.wikia.nocookie.net/baccano/images/8/8b/Rachel1.png/revision/latest?cb=20130719105939",
+      "tags": []
+    },
+    {
+      "name": "Rail",
+      "img": "https://static.wikia.nocookie.net/baccano/images/f/f4/LN09_Rail.png/revision/latest?cb=20181006221354",
+      "tags": []
+    },
+    {
+      "name": "Randy and Pezzo",
+      "img": "https://static.wikia.nocookie.net/baccano/images/c/c0/LN01_RandyPezzo.png/revision/latest?cb=20180829204147",
+      "tags": []
+    },
+    {
+      "name": "Renee Parmedes Branvillier",
+      "img": "https://static.wikia.nocookie.net/baccano/images/d/d2/Renee.png/revision/latest?cb=20170623060343",
+      "tags": []
+    },
+    {
+      "name": "Ricardo Russo",
+      "img": "https://static.wikia.nocookie.net/baccano/images/4/4e/LN09_Ricardo.png/revision/latest?cb=20181023043244",
+      "tags": []
+    },
+    {
+      "name": "Ronny Schiatto",
+      "img": "https://static.wikia.nocookie.net/baccano/images/a/a3/Ronny.png/revision/latest?cb=20170104081311",
+      "tags": []
+    },
+    {
+      "name": "Ronny Schiatto (Metallurgist)",
+      "img": "https://static.wikia.nocookie.net/baccano/images/a/a3/Ronny.png/revision/latest?cb=20170104081311",
+      "tags": []
+    },
+    {
+      "name": "Rosetta",
+      "img": "https://static.wikia.nocookie.net/baccano/images/c/c8/Rosetta.PNG/revision/latest?cb=20200528020828",
+      "tags": []
+    },
+    {
+      "name": "Roy Maddock",
+      "img": "https://static.wikia.nocookie.net/baccano/images/9/91/Roy.jpg/revision/latest?cb=20150118163911",
+      "tags": []
+    },
+    {
+      "name": "Rubik",
+      "img": "https://static.wikia.nocookie.net/baccano/images/2/2a/Rubik.png/revision/latest?cb=20170618212506",
+      "tags": []
+    },
+    {
+      "name": "Salomé Carpenter",
+      "img": "https://static.wikia.nocookie.net/baccano/images/b/b6/Sc.jpg/revision/latest?cb=20160131200019",
+      "tags": []
+    },
+    {
+      "name": "Sarges",
+      "img": "https://static.wikia.nocookie.net/baccano/images/1/1d/Serges.png/revision/latest?cb=20180819024909",
+      "tags": []
+    },
+    {
+      "name": "Seina",
+      "img": "https://static.wikia.nocookie.net/baccano/images/1/18/Senna.jpg/revision/latest?cb=20150818235205",
+      "tags": []
+    },
+    {
+      "name": "Shaft",
+      "img": "https://static.wikia.nocookie.net/baccano/images/4/41/That_Shaft_Guy.png/revision/latest?cb=20200902005115",
+      "tags": []
+    },
+    {
+      "name": "Sickle",
+      "img": "https://static.wikia.nocookie.net/baccano/images/a/a4/EK_Blog_Sickle.png/revision/latest?cb=20171016201921",
+      "tags": []
+    },
+    {
+      "name": "Sonia Bake",
+      "img": "https://static.wikia.nocookie.net/baccano/images/9/94/LN20_Sonja.png/revision/latest?cb=20170623213504",
+      "tags": []
+    },
+    {
+      "name": "Spike",
+      "img": "https://static.wikia.nocookie.net/baccano/images/f/f6/Spike1-0.PNG/revision/latest?cb=20210826070641",
+      "tags": []
+    },
+    {
+      "name": "Sylvie Lumiere",
+      "img": "https://static.wikia.nocookie.net/baccano/images/f/f9/Sylviel.jpg/revision/latest?cb=20150819002353",
+      "tags": []
+    },
+    {
+      "name": "Szilard Quates",
+      "img": "https://static.wikia.nocookie.net/baccano/images/9/96/LN01_Szilard.png/revision/latest?cb=20190310181547",
+      "tags": []
+    },
+    {
+      "name": "Tall",
+      "img": "https://static.wikia.nocookie.net/baccano/images/4/4b/LN12_Tall.png/revision/latest?cb=20200403171738",
+      "tags": []
+    },
+    {
+      "name": "The Poet",
+      "img": "https://static.wikia.nocookie.net/baccano/images/7/7f/LN09_Poet.png/revision/latest?cb=20181006201304",
+      "tags": []
+    },
+    {
+      "name": "The President of the Daily Days",
+      "img": "https://static.wikia.nocookie.net/baccano/images/1/1a/The_DD_President.jpg/revision/latest?cb=20160601041419",
+      "tags": []
+    },
+    {
+      "name": "Tick Jefferson",
+      "img": "https://static.wikia.nocookie.net/baccano/images/0/05/Tick_J.png/revision/latest?cb=20170106074317",
+      "tags": []
+    },
+    {
+      "name": "Tim",
+      "img": "https://static.wikia.nocookie.net/baccano/images/e/ea/Tim.png/revision/latest?cb=20180829203708",
+      "tags": []
+    },
+    {
+      "name": "Tony",
+      "img": "https://static.wikia.nocookie.net/baccano/images/9/9a/Tony.png/revision/latest?cb=20170905082852",
+      "tags": []
+    },
+    {
+      "name": "Troy",
+      "img": "https://static.wikia.nocookie.net/baccano/images/5/58/LN12_Troy.png/revision/latest?cb=20200403172233",
+      "tags": []
+    },
+    {
+      "name": "Turner",
+      "img": "https://static.wikia.nocookie.net/baccano/images/2/2f/Turner.png/revision/latest?cb=20170619020801",
+      "tags": []
+    },
+    {
+      "name": "Upham",
+      "img": "https://static.wikia.nocookie.net/baccano/images/a/a7/Upham2.png/revision/latest?cb=20220620203634",
+      "tags": []
+    },
+    {
+      "name": "Veld",
+      "img": "https://static.wikia.nocookie.net/baccano/images/0/04/Ch011_-_Veld.png/revision/latest?cb=20180817170642",
+      "tags": []
+    },
+    {
+      "name": "Vicky",
+      "img": "https://static.wikia.nocookie.net/baccano/images/d/de/Vicky.png/revision/latest?cb=20180515164527",
+      "tags": []
+    },
+    {
+      "name": "Victor Talbot",
+      "img": "https://static.wikia.nocookie.net/baccano/images/9/9d/Victortalbot.jpg/revision/latest?cb=20150811115252",
+      "tags": []
+    },
+    {
+      "name": "Who",
+      "img": "https://static.wikia.nocookie.net/baccano/images/7/73/Who_LN2.png/revision/latest?cb=20180523041325",
+      "tags": []
+    },
+    {
+      "name": "Zank Rowan",
+      "img": "https://static.wikia.nocookie.net/baccano/images/c/c4/Zank.png/revision/latest?cb=20190818084734",
+      "tags": []
+    }
+  ]
+}

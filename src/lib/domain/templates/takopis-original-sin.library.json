@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Takopi's Original Sin - Personagens",
+  "topics": [
+    {
+      "name": "Chappy",
+      "img": "https://static.wikia.nocookie.net/takopis-original-sin/images/6/6d/Chappy.webp/revision/latest?cb=20250727065851",
+      "tags": []
+    },
+    {
+      "name": "Junya Azuma",
+      "img": "https://static.wikia.nocookie.net/takopis-original-sin/images/d/d6/Junya_anime_full.PNG/revision/latest?cb=20250718173505",
+      "tags": []
+    },
+    {
+      "name": "Marina Kirarazaka",
+      "img": "https://static.wikia.nocookie.net/takopis-original-sin/images/1/1c/Marina_anime_full.PNG/revision/latest?cb=20250715165750",
+      "tags": []
+    },
+    {
+      "name": "Mother Happy",
+      "img": "https://static.wikia.nocookie.net/takopis-original-sin/images/e/e9/Happy_Gadgets_manga.PNG/revision/latest?cb=20250715134301",
+      "tags": []
+    },
+    {
+      "name": "Mrs. Azuma",
+      "img": "https://static.wikia.nocookie.net/takopis-original-sin/images/9/9c/Mrs._Azuma_manga.PNG/revision/latest?cb=20250808220434",
+      "tags": []
+    },
+    {
+      "name": "Naoki Azuma",
+      "img": "https://static.wikia.nocookie.net/takopis-original-sin/images/7/7a/Naoki_anime_full.PNG/revision/latest?cb=20250716161244",
+      "tags": []
+    },
+    {
+      "name": "Shizuka Kuze",
+      "img": "https://static.wikia.nocookie.net/takopis-original-sin/images/0/0b/Shizuka_anime.PNG/revision/latest?cb=20250712171938",
+      "tags": []
+    },
+    {
+      "name": "Takopi",
+      "img": "https://static.wikia.nocookie.net/takopis-original-sin/images/c/c1/Takopi_anime.PNG/revision/latest?cb=20250714182921",
+      "tags": []
+    }
+  ]
+}

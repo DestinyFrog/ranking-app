@@ -1,0 +1,247 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Cowboy Bebop - Personagens",
+  "topics": [
+    {
+      "name": "Abdul Hakim",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/8/83/2_Hakim.png/revision/latest?cb=20090316153907",
+      "tags": []
+    },
+    {
+      "name": "Alfredo",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/5/52/Alfredo.png/revision/latest?cb=20091016075813",
+      "tags": []
+    },
+    {
+      "name": "Alisa",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/9/93/10_Alisa.png/revision/latest?cb=20140418231055",
+      "tags": []
+    },
+    {
+      "name": "Anastasia",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/b/ba/5_Annie.png/revision/latest?cb=20090316022819",
+      "tags": []
+    },
+    {
+      "name": "Andy",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/f/fd/Andy.png/revision/latest?cb=20110302041815",
+      "tags": []
+    },
+    {
+      "name": "Appledelhi Siniz Hesap Lütfen",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/7/73/CL_Appledelhi.png/revision/latest?cb=20140404022327",
+      "tags": []
+    },
+    {
+      "name": "Asimov Solensan",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/b/bf/As_%283%29.PNG/revision/latest?cb=20131205134858",
+      "tags": []
+    },
+    {
+      "name": "Baker Panchorero",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/2/2a/10_Baker_Panchorero.png/revision/latest?cb=20140421001650",
+      "tags": []
+    },
+    {
+      "name": "Big Shot",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/9/9a/BigShot1.jpg/revision/latest?cb=20090510235104",
+      "tags": []
+    },
+    {
+      "name": "Bob",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/d/d2/4_Bob.png/revision/latest?cb=20091119172715",
+      "tags": []
+    },
+    {
+      "name": "Carlos",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/8/84/287168.jpg/revision/latest?cb=20171129182140",
+      "tags": []
+    },
+    {
+      "name": "Chessmaster Hex",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/1/12/Chessmaster_Hex.png/revision/latest?cb=20140405170940",
+      "tags": []
+    },
+    {
+      "name": "Coffee",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/3/3d/Screenshot_20161221-230357.png/revision/latest?cb=20161222052230",
+      "tags": []
+    },
+    {
+      "name": "Cosmetic doctor",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/4/49/2_Doctor.png/revision/latest?cb=20090316153812",
+      "tags": []
+    },
+    {
+      "name": "Dig",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/d/d9/16_Thug1.png/revision/latest?cb=20090806143137",
+      "tags": []
+    },
+    {
+      "name": "Doctor Londes",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/a/a7/Londes_Ad.jpg/revision/latest?cb=20130710141635",
+      "tags": []
+    },
+    {
+      "name": "Domino Walker",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/d/de/01_DominoWalker.png/revision/latest?cb=20140325124811",
+      "tags": []
+    },
+    {
+      "name": "Doohan",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/8/8b/Doohan.jpg/revision/latest?cb=20140423041829",
+      "tags": []
+    },
+    {
+      "name": "Edward",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/9/9d/9_EdFlyBebop2.png/revision/latest?cb=20090406042712",
+      "tags": []
+    },
+    {
+      "name": "Ein",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/d/d1/2_Ein2.png/revision/latest?cb=20090316153743",
+      "tags": []
+    },
+    {
+      "name": "Elektra Ovirowa",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/7/74/Elektra.jpg/revision/latest?cb=20140423042003",
+      "tags": []
+    },
+    {
+      "name": "Fad",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/b/b8/Fad.png/revision/latest?cb=20110311001013",
+      "tags": []
+    },
+    {
+      "name": "Fatty River",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/4/40/FattyRiver.jpg/revision/latest?cb=20150316162323",
+      "tags": []
+    },
+    {
+      "name": "Faye Valentine",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/b/b7/Faye_Valentine_Main.webp/revision/latest?cb=20250315012906",
+      "tags": []
+    },
+    {
+      "name": "Ganymede Chief Minister",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/d/d4/Chief_Minister_Command_Center.png/revision/latest?cb=20090301195914",
+      "tags": []
+    },
+    {
+      "name": "George",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/7/78/George.png/revision/latest?cb=20140423040336",
+      "tags": []
+    },
+    {
+      "name": "Giraffe",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/2/2b/Giraffe.jpg/revision/latest?cb=20140404062332",
+      "tags": []
+    },
+    {
+      "name": "Gordon",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/d/de/Gordon.jpg/revision/latest?cb=20140404063419",
+      "tags": []
+    },
+    {
+      "name": "Grencia Mars Elijah Guo Eckener",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/4/4a/Session12.jpg/revision/latest?cb=20080127070536",
+      "tags": []
+    },
+    {
+      "name": "Huey, Louie and Dewey",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/6/6a/8_Bounties2.png/revision/latest?cb=20090307050910",
+      "tags": []
+    },
+    {
+      "name": "Jamie Linn",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/d/d4/53D65C76492FA0002A.jpg/revision/latest?cb=20171211150226",
+      "tags": []
+    },
+    {
+      "name": "Jet Black",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/9/94/Jet_Head.jpg/revision/latest?cb=20130709230234",
+      "tags": []
+    },
+    {
+      "name": "Julia",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/d/da/53D2811C357E87000E.jpg/revision/latest?cb=20171210221255",
+      "tags": []
+    },
+    {
+      "name": "Julius",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/e/ef/JuliusJulia.png/revision/latest?cb=20140423040853",
+      "tags": []
+    },
+    {
+      "name": "Katerina Solensan",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/4/45/Ks_%2812%29.PNG/revision/latest?cb=20131205105441",
+      "tags": []
+    },
+    {
+      "name": "Laughing Bull",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/6/6d/1_LaughingBull.png/revision/latest?cb=20091118051524",
+      "tags": []
+    },
+    {
+      "name": "Lin",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/6/66/Lin.jpg/revision/latest?cb=20140404062747",
+      "tags": []
+    },
+    {
+      "name": "Mad Pierrot",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/b/b1/Session20.jpg/revision/latest?cb=20090511012955",
+      "tags": []
+    },
+    {
+      "name": "Mao Yenrai",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/3/3a/5_Mao.png/revision/latest?cb=20090316023218",
+      "tags": []
+    },
+    {
+      "name": "Maria Murdock",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/9/98/Twinkle_Maria_Singing_2.png/revision/latest?cb=20090301193336",
+      "tags": []
+    },
+    {
+      "name": "Mendelo al-Hedia",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/c/ce/CL_Rasheed.png/revision/latest?cb=20140403035925",
+      "tags": []
+    },
+    {
+      "name": "Miles",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/2/2e/Miles.jpg/revision/latest?cb=20140404062211",
+      "tags": []
+    },
+    {
+      "name": "MPU",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/1/1b/9_MPU1.png/revision/latest?cb=20090406042120",
+      "tags": []
+    },
+    {
+      "name": "Onyx",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/7/73/01_Onyx.PNG/revision/latest?cb=20140325064001",
+      "tags": []
+    },
+    {
+      "name": "Pao Meifa",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/3/37/Meifa_Pu-Zi.jpg/revision/latest?cb=20150305160129",
+      "tags": []
+    },
+    {
+      "name": "Piccaro Calvino",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/5/55/10_Piccaro_Calvino.png/revision/latest?cb=20140421003633",
+      "tags": []
+    },
+    {
+      "name": "Rhint Celonias",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/b/b4/Rhint_Celonius.png/revision/latest?cb=20140413020153",
+      "tags": []
+    },
+    {
+      "name": "Roco Bonnaro",
+      "img": "https://static.wikia.nocookie.net/cowboybebop/images/0/05/08_Rocco.jpg/revision/latest?cb=20140420234720",
+      "tags": []
+    }
+  ]
+}
