@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "La Casa de Papel - Personagens",
+  "topics": [
+    {
+      "name": "Alfonso Prieto",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/3/30/Prieto.jpg/revision/latest?cb=20200411013303",
+      "tags": []
+    },
+    {
+      "name": "Alicia Sierra",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/1/16/Alicia_Sierra_-_part_5_volume_2_poster.jpg/revision/latest?cb=20211210141624",
+      "tags": []
+    },
+    {
+      "name": "Alison Parker",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/0/00/Alison_Parker.jpeg/revision/latest?cb=20191026110852",
+      "tags": []
+    },
+    {
+      "name": "Almansa",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/3/39/Almansa.jpg/revision/latest?cb=20210908111349",
+      "tags": []
+    },
+    {
+      "name": "Arturo Román",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/8/82/Arturo_Rom%C3%A1n.jpg/revision/latest?cb=20200417071945",
+      "tags": []
+    },
+    {
+      "name": "Berlin",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/5/52/Berlin_character_poster_-_Berlin.jpg/revision/latest?cb=20260521084708",
+      "tags": []
+    },
+    {
+      "name": "Bogotá",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/e/ee/Bogot%C3%A1_-_part_5_volume_2_poster.jpg/revision/latest?cb=20211210141639",
+      "tags": []
+    },
+    {
+      "name": "Denver",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/9/98/Denver_-_part_5_volume_2_poster.jpg/revision/latest?cb=20211210141643",
+      "tags": []
+    },
+    {
+      "name": "Helsinki",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/9/97/Helsinki_-_part_5_volume_2_poster.jpg/revision/latest?cb=20211210141634",
+      "tags": []
+    },
+    {
+      "name": "Luis Tamayo",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/7/7e/Tamayo.jpg/revision/latest?cb=20200407204537",
+      "tags": []
+    },
+    {
+      "name": "Mariví Fuentes",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/d/de/Mariv%C3%AD.jpg/revision/latest?cb=20210113063231",
+      "tags": []
+    },
+    {
+      "name": "Marseille",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/c/c5/Marseille_-_part_5_volume_2_poster.jpg/revision/latest?cb=20211210141635",
+      "tags": []
+    },
+    {
+      "name": "Matías Caño",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/6/69/Mat%C3%ADas_Ca%C3%B1o.jpg/revision/latest?cb=20200511195143",
+      "tags": []
+    },
+    {
+      "name": "Moscow",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/f/fd/Moscow_-_part_5_volume_2_poster.jpg/revision/latest?cb=20211210141628",
+      "tags": []
+    },
+    {
+      "name": "Mónica Gaztambide",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/1/1e/Stockholm_-_part_5_volume_2_poster.jpg/revision/latest?cb=20211210141645",
+      "tags": []
+    },
+    {
+      "name": "Nairobi",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/c/ca/Nairobi_-_part_5_volume_2_poster.jpg/revision/latest?cb=20211210141631",
+      "tags": []
+    },
+    {
+      "name": "Oslo",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/f/ff/Oslo_-_part_5_volume_2_poster.jpg/revision/latest?cb=20211210141626",
+      "tags": []
+    },
+    {
+      "name": "Palermo",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/7/7f/Palermo_-_part_5_volume_2_poster.jpg/revision/latest?cb=20211210141641",
+      "tags": []
+    },
+    {
+      "name": "Raquel Murillo",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/9/97/Lisbon_-_part_5_volume_2_poster.jpg/revision/latest?cb=20211210141649",
+      "tags": []
+    },
+    {
+      "name": "René",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/2/25/Rene.jpg/revision/latest?cb=20210820162857",
+      "tags": []
+    },
+    {
+      "name": "Rio",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/e/ec/Rio_-_part_5_volume_2_poster.jpg/revision/latest?cb=20211210141647",
+      "tags": []
+    },
+    {
+      "name": "Suárez",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/5/51/Su%C3%A1rez.jpg/revision/latest?cb=20210114034602",
+      "tags": []
+    },
+    {
+      "name": "The Professor",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/3/3c/The_Professor_-_part_5_volume_2_poster.jpg/revision/latest?cb=20211210141651",
+      "tags": []
+    },
+    {
+      "name": "Tokyo",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/9/93/Tokyo_-_part_5_volume_2_poster.jpg/revision/latest?cb=20211210141633",
+      "tags": []
+    },
+    {
+      "name": "Ángel Rubio",
+      "img": "https://static.wikia.nocookie.net/money-heist/images/d/d6/Angelrubio.jpg/revision/latest?cb=20200430122240",
+      "tags": []
+    }
+  ]
+}

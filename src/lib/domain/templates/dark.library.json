@@ -1,0 +1,347 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Dark - Personagens",
+  "topics": [
+    {
+      "name": "Adam",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/0/03/Adam%E2%80%93Profile.png/revision/latest?cb=20220219133120",
+      "tags": []
+    },
+    {
+      "name": "Selma Ahrens",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/2/24/Selma_Ahrens.png/revision/latest?cb=20200525190303",
+      "tags": []
+    },
+    {
+      "name": "Helene Albers",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/0/0c/Screenshot_from_2020-07-03_01-53-24.png/revision/latest?cb=20200703065500",
+      "tags": []
+    },
+    {
+      "name": "Hermann Albers",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/6/63/1x03_0013_FarmerAlbers.jpg/revision/latest?cb=20190809235020",
+      "tags": []
+    },
+    {
+      "name": "Charlotte Tannhaus",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/2/2d/Charlotte_Tannhaus.jpg/revision/latest?cb=20201229064557",
+      "tags": []
+    },
+    {
+      "name": "Charlotte Tannhaus (mother of Gustav)",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/2/2d/Charlotte_Tannhaus.jpg/revision/latest?cb=20201229064557",
+      "tags": []
+    },
+    {
+      "name": "Clausen",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/c/c0/Clausen.PNG/revision/latest?cb=20190622155900",
+      "tags": []
+    },
+    {
+      "name": "Bernd Doppler",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/a/ad/Closeup_-_Bernd.jpg/revision/latest?cb=20171227115741",
+      "tags": []
+    },
+    {
+      "name": "Charlotte Doppler",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/1/11/Closeup_-_Charlotte.jpg/revision/latest?cb=20171227115258",
+      "tags": []
+    },
+    {
+      "name": "Franziska Doppler",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/5/56/Franziska_2019.png/revision/latest?cb=20200629220136",
+      "tags": []
+    },
+    {
+      "name": "Greta Doppler",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/e/e2/DARK_1x09_GretaDoppler1953.png/revision/latest?cb=20200819093740",
+      "tags": []
+    },
+    {
+      "name": "Helge Doppler",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/5/5a/Closeup_-_Helge.jpg/revision/latest?cb=20171227115301",
+      "tags": []
+    },
+    {
+      "name": "Peter Doppler",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/b/bf/Closeup_-_Peter.jpg/revision/latest?cb=20171227115305",
+      "tags": []
+    },
+    {
+      "name": "Regina Doppler",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/5/56/Original_Regina.jpg/revision/latest?cb=20200702183445",
+      "tags": []
+    },
+    {
+      "name": "Martin Döhring",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/f/fb/1x07_0018_Tronte.jpg/revision/latest?cb=20190810222541",
+      "tags": []
+    },
+    {
+      "name": "Elisabeth Doppler",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/f/fb/Elisabeth_in_2020.jpg/revision/latest?cb=20201215091929",
+      "tags": []
+    },
+    {
+      "name": "Erna",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/e/e4/2x0406Erna1921.jpg/revision/latest?cb=20190808012238",
+      "tags": []
+    },
+    {
+      "name": "Yasin Friese",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/4/4e/Yasin_friese.png/revision/latest?cb=20180114153654",
+      "tags": []
+    },
+    {
+      "name": "Gretchen",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/0/03/Gretchen.jpg/revision/latest?cb=20181209200031",
+      "tags": []
+    },
+    {
+      "name": "Gustav Tannhaus",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/c/c5/51999270.jpg-r_1280_720-f_jpg-q_x-xxyxx.jpg/revision/latest?cb=20200714001308",
+      "tags": []
+    },
+    {
+      "name": "Edda Heimann",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/a/a7/1x07_0013_Examiner.jpg/revision/latest?cb=20190810222311",
+      "tags": []
+    },
+    {
+      "name": "Heinrich Tannhaus",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/5/5c/Heinrich_tannhaus_light.png/revision/latest?cb=20200708033743",
+      "tags": []
+    },
+    {
+      "name": "Justyna Jankowski",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/8/84/1x0209Jankowski.jpg/revision/latest?cb=20190808174140",
+      "tags": []
+    },
+    {
+      "name": "Jonas Kahnwald",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/a/a6/Jonas_Kahnwald%E2%80%93Profile.png/revision/latest?cb=20220218082957",
+      "tags": []
+    },
+    {
+      "name": "Daniel Kahnwald",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/1/13/Daniel_Kahnwald_on_construction_site.png/revision/latest?cb=20181104232100",
+      "tags": []
+    },
+    {
+      "name": "Hannah Kahnwald",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/8/82/Closeup_-_Hannah.jpg/revision/latest?cb=20171227115300",
+      "tags": []
+    },
+    {
+      "name": "Ines Kahnwald",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/8/82/Closeup_-_Ines_1986.jpg/revision/latest?cb=20171227124102",
+      "tags": []
+    },
+    {
+      "name": "Katharina Nielsen",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/0/0c/Katharina_in_1987.jpg/revision/latest?cb=20201215083720",
+      "tags": []
+    },
+    {
+      "name": "Donata Kraus",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/f/f5/Donata_Kraus.png/revision/latest?cb=20200525181816",
+      "tags": []
+    },
+    {
+      "name": "Sebastian Krüger",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/c/ce/Sebastian_Kr%C3%BCger_01.png/revision/latest?cb=20190724014630",
+      "tags": []
+    },
+    {
+      "name": "Udo Meier",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/5/59/1x08_0021_UdoMeier.jpg/revision/latest?cb=20190813193035",
+      "tags": []
+    },
+    {
+      "name": "Mikkel Nielsen",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/d/d6/Young_Mikkel_Nielsen_%28Adam%27s_World%29%E2%80%93Profile.png/revision/latest?cb=20220218103444",
+      "tags": []
+    },
+    {
+      "name": "Agnes Nielsen",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/e/e0/DARK_1x09_AgnesNielsen.png/revision/latest?cb=20200819072912",
+      "tags": []
+    },
+    {
+      "name": "Hannah Nielsen",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/0/0c/Hannah_Nielsen_2019.jpg/revision/latest?cb=20201226215344",
+      "tags": []
+    },
+    {
+      "name": "Jana Nielsen",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/f/f2/Closeup_-_Jana.jpg/revision/latest?cb=20171227115302",
+      "tags": []
+    },
+    {
+      "name": "Magnus Nielsen",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/3/34/Closeup_-_Magnus.jpg/revision/latest?cb=20171227115303",
+      "tags": []
+    },
+    {
+      "name": "Martha Nielsen",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/1/15/Martha_Nielsen_%28Adam%27s_World%29%E2%80%93Profile.png/revision/latest?cb=20220218140819",
+      "tags": []
+    },
+    {
+      "name": "Tronte Nielsen",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/9/97/Closeup_-_Tronte.jpg/revision/latest?cb=20171227115421",
+      "tags": []
+    },
+    {
+      "name": "Mads Nielsen",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/8/8c/Mads_Nielsen_photo_at_his_1987_funeral.jpg/revision/latest?cb=20201231005148",
+      "tags": []
+    },
+    {
+      "name": "Erik Obendorf",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/4/43/Erik_Obendorf_Missing_Poster.jpg/revision/latest?cb=20171113012631",
+      "tags": []
+    },
+    {
+      "name": "Jürgen Obendorf",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/2/2b/J%C3%BCrgen_Obendorf.png/revision/latest?cb=20190724021127",
+      "tags": []
+    },
+    {
+      "name": "Kilian Obendorf",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/2/2c/Screenshot_from_2020-07-03_02-59-41.png/revision/latest?cb=20200703080013",
+      "tags": []
+    },
+    {
+      "name": "Ulla Obendorf",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/2/21/Ulla_Obendorf.png/revision/latest?cb=20190724023316",
+      "tags": []
+    },
+    {
+      "name": "Dr. Reimann",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/8/86/Doctor_Reinmann.png/revision/latest?cb=20200525184730",
+      "tags": []
+    },
+    {
+      "name": "Dr. Schaller",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/a/a2/1x03_0036_Veterinarian.jpg/revision/latest?cb=20190809235800",
+      "tags": []
+    },
+    {
+      "name": "Clara Schrage",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/6/61/Clara_Schrage.png/revision/latest?cb=20200525171337",
+      "tags": []
+    },
+    {
+      "name": "Sonja Tannhaus",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/f/f1/Sonja_Tannhaus.png/revision/latest?cb=20260531214748",
+      "tags": []
+    },
+    {
+      "name": "H.G. Tannhaus",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/c/cc/Closeup_-_Tannhaus.jpg/revision/latest?cb=20171227115306",
+      "tags": []
+    },
+    {
+      "name": "Marek Tannhaus",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/6/65/MarekParadise.png/revision/latest?cb=20200630155513",
+      "tags": []
+    },
+    {
+      "name": "Noah",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/f/f9/OlderNoah.png/revision/latest?cb=20230323164240",
+      "tags": []
+    },
+    {
+      "name": "Aleksander Tiedemann",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/1/11/Aleksander_2019.png/revision/latest?cb=20200629192348",
+      "tags": []
+    },
+    {
+      "name": "Bartosz Tiedemann",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/3/3a/Closeup_-_Bartosz.jpg/revision/latest?cb=20171227115258",
+      "tags": []
+    },
+    {
+      "name": "Claudia Tiedemann",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/1/18/Claudia_2019.png/revision/latest?cb=20200629193350",
+      "tags": []
+    },
+    {
+      "name": "Claudia Tiedemann (Eva's World)",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/7/7f/Alt_Claudia_1.jpg/revision/latest?cb=20201229012627",
+      "tags": []
+    },
+    {
+      "name": "Doris Tiedemann",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/3/37/DARK_1x09_DorisTiedemann.png/revision/latest?cb=20200819093647",
+      "tags": []
+    },
+    {
+      "name": "Doris Tiedemann (Eva's World)",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/3/37/DARK_1x09_DorisTiedemann.png/revision/latest?cb=20200819093647",
+      "tags": []
+    },
+    {
+      "name": "Doris Tiedemann (Original World)",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/3/37/DARK_1x09_DorisTiedemann.png/revision/latest?cb=20200819093647",
+      "tags": []
+    },
+    {
+      "name": "Egon Tiedemann",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/c/c4/Egon_1986.png/revision/latest?cb=20200629215452",
+      "tags": []
+    },
+    {
+      "name": "Egon Tiedemann (Eva's World)",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/f/f0/Alternate_Egon_Tiedemann_in_2019_1.jpg/revision/latest?cb=20201227035436",
+      "tags": []
+    },
+    {
+      "name": "Egon Tiedemann (Original World)",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/f/f0/Alternate_Egon_Tiedemann_in_2019_1.jpg/revision/latest?cb=20201227035436",
+      "tags": []
+    },
+    {
+      "name": "Regina Tiedemann",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/c/c3/Regina_2019.png/revision/latest?cb=20200629192734",
+      "tags": []
+    },
+    {
+      "name": "Silja Tiedemann",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/0/08/Silija.jpg/revision/latest?cb=20190624183655",
+      "tags": []
+    },
+    {
+      "name": "Jasmin Trewen",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/d/d6/1x03_0014_JasminTrewen.jpg/revision/latest?cb=20190809235044",
+      "tags": []
+    },
+    {
+      "name": "Ulrich Nielsen",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/a/a9/Adult_Ulrich_Nielsen%E2%80%93Profile.png/revision/latest?cb=20220221073746",
+      "tags": []
+    },
+    {
+      "name": "Unknown",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/f/fe/Adult_Unknown%E2%80%93Profile.png/revision/latest?cb=20220221131133",
+      "tags": []
+    },
+    {
+      "name": "Bernadette Wöller",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/0/0c/Bernadette.png/revision/latest?cb=20190703063040",
+      "tags": []
+    },
+    {
+      "name": "Hannah Wöller",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/b/b3/Hannah_Woeller_2019.jpg/revision/latest?cb=20201227033648",
+      "tags": []
+    },
+    {
+      "name": "Torben Wöller",
+      "img": "https://static.wikia.nocookie.net/dark-netflix/images/4/45/TorbenWoller_dark_netflix.jpg/revision/latest?cb=20190624155740",
+      "tags": []
+    }
+  ]
+}
