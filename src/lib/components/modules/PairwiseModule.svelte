@@ -89,6 +89,17 @@
 	const progress = $derived(Math.min(1, ranking.comparisons.length / Math.max(1, total)))
 </script>
 
+<svelte:window
+	onkeydown={(e) => {
+		const t = e.target as HTMLElement | null
+		if (t?.closest('input, textarea, [contenteditable]')) return
+		if ((e.ctrlKey || e.metaKey) && !e.shiftKey && e.key.toLowerCase() === 'z' && canBack) {
+			e.preventDefault()
+			goBack()
+		}
+	}}
+/>
+
 <div class="pairwise">
 	{#if ranking.topics.length < 2}
 		<p class="hint">Adicione pelo menos 2 tópicos na Source para comparar.</p>
@@ -97,7 +108,7 @@
 			<header>
 				<h2>Resultado</h2>
 				<span class="result-actions">
-					<button onclick={goBack} disabled={!canBack} title="Desfazer a última escolha e reabrir a comparação">↶ Voltar</button>
+					<button onclick={goBack} disabled={!canBack} title="Desfazer a última escolha e reabrir a comparação (Ctrl+Z)">↶ Voltar</button>
 					<button onclick={restart}>Refazer comparação</button>
 				</span>
 			</header>
@@ -137,7 +148,7 @@
 			{/if}
 		</div>
 		<div class="controls">
-			<button onclick={goBack} disabled={!canBack} title="Desfazer a última escolha">↶ Voltar</button>
+			<button onclick={goBack} disabled={!canBack} title="Desfazer a última escolha (Ctrl+Z)">↶ Voltar</button>
 			<button onclick={skip} disabled={!canSkip} title="Não sei escolher agora: pergunta este item de novo mais tarde">Pular</button>
 		</div>
 	{/if}
