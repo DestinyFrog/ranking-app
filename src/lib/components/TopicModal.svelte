@@ -9,18 +9,21 @@
 
 	let {
 		topic,
+		initial,
 		onSave,
 		onDelete,
 		onClose
 	}: {
 		topic: Topic | null
+		/** valores iniciais ao adicionar (ex.: link colado) */
+		initial?: { img?: string }
 		onSave: (input: { name: string; img: string; zoom?: number; ox?: number; oy?: number; tags?: string[] }) => void
 		onDelete?: () => void
 		onClose: () => void
 	} = $props()
 
 	let name = $state(topic?.name ?? '')
-	let img = $state(topic && !isPlaceholder(topic.img) ? topic.img : '')
+	let img = $state(topic ? (isPlaceholder(topic.img) ? '' : topic.img) : (initial?.img ?? ''))
 	let zoom = $state(topic?.zoom ?? 1)
 	let ox = $state(topic?.ox ?? 50)
 	let oy = $state(topic?.oy ?? 0)

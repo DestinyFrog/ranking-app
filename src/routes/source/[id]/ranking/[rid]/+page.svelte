@@ -18,6 +18,7 @@
 	import FreeModule from '#lib/components/modules/FreeModule.svelte'
 	import ListModule from '#lib/components/modules/ListModule.svelte'
 	import PairwiseModule from '#lib/components/modules/PairwiseModule.svelte'
+	import { isExternalUrl } from '#lib/domain/image'
 	import { RANKING_TYPE_LABEL } from '#lib/domain/types'
 	import type { Ranking } from '#lib/domain/types'
 
@@ -32,6 +33,7 @@
 	/** só biblioteca local é gravável; templates nativos ficam intactos (o tópico entra só no ranking) */
 	let sourceLocal = $state(false)
 	let addingTopic = $state(false)
+	let pastedTopic = $state<{ img: string } | undefined>()
 	let sync = $state<ReturnType<typeof startSync> | null>(null)
 	let sharing = $state(false)
 
@@ -88,6 +90,17 @@
 		const topic = buildTopic(input)
 		addTopicToRanking(ranking, topic)
 		if (sourceLocal) await addTopic(ranking.sourceId, input, topic.id).catch(() => {})
+	}
+
+	/** Colar um único link http(s) fora de qualquer campo abre o modal de novo tópico já com o link na imagem. */
+	function onPaste(ev: ClipboardEvent) {
+		if (!workspace || addingTopic || editingTopic) return
+		if ((ev.target as HTMLElement | null)?.closest('input, textarea, select, [contenteditable]')) return
+		const text = (ev.clipboardData?.getData('text') ?? '').trim()
+		if (!isExternalUrl(text) || /\s/.test(text)) return
+		ev.preventDefault()
+		pastedTopic = { img: text }
+		addingTopic = true
 	}
 
 	const editingTopic = $derived(workspace?.state.ranking.topics.find((t) => t.id === topicEdit.id) ?? null)
@@ -158,6 +171,8 @@
 	const showBar = $derived(workspace ? workspace.state.ranking.type === 'tier' || workspace.state.ranking.type === 'quadrant' || workspace.state.ranking.type === 'free' : true)
 </script>
 
+<svelte:window onpaste={onPaste} />
+
 {#if notFound}
 	<main class="empty-state">
 		<p>Ranking não encontrado.</p>
@@ -174,7 +189,7 @@
 {:else}
 	{@const ranking = workspace.state.ranking}
 	<div class="layout" class:sidebar-right={sidebar.side === 'right'}>
-		<Sidebar {workspace} {showBar} onAddTopic={() => (addingTopic = true)} shared={!!ranking.share} />
+		<Sidebar {workspace} {showBar} onAddTopic={() => ((pastedTopic = undefined), (addingTopic = true))} shared={!!ranking.share} />
 		<main>
 			<header>
 				<a class="back" href={backHref} title="Voltar para a biblioteca" aria-label="Voltar para a biblioteca">←<span class="long"> Biblioteca</span></a>
@@ -240,7 +255,7 @@
 		</main>
 	</div>
 	{#if addingTopic}
-		<TopicModal topic={null} onSave={saveTopic} onClose={() => (addingTopic = false)} />
+		<TopicModal topic={null} initial={pastedTopic} onSave={saveTopic} onClose={() => ((addingTopic = false), (pastedTopic = undefined))} />
 	{/if}
 	{#if editingTopic}
 		{#key editingTopic.id}
