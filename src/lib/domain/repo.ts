@@ -325,6 +325,16 @@ export async function renameRanking(id: string, title: string): Promise<void> {
 	await db.rankings.put(r)
 }
 
+/** Duplica um ranking (cópia independente, não compartilhada) para testar outra versão. */
+export async function duplicateRanking(id: string): Promise<Ranking | undefined> {
+	const r = await db.rankings.get(id)
+	if (!r) return
+	const { share: _share, ...rest } = structuredClone(r)
+	const copy = { ...rest, id: newId('r-'), title: `${r.title} (cópia)`.slice(0, 60), createdAt: now(), updatedAt: now() } as Ranking
+	await db.rankings.put(copy)
+	return copy
+}
+
 export async function deleteRanking(id: string): Promise<void> {
 	const r = await db.rankings.get(id)
 	await db.rankings.delete(id)

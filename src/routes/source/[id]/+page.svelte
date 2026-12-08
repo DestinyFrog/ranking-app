@@ -8,6 +8,7 @@
 		addTopic,
 		createRanking,
 		deleteRanking,
+		duplicateRanking,
 		getSource,
 		listRankings,
 		removeTopic,
@@ -142,6 +143,13 @@
 		})
 	}
 
+	async function duplicateTheRanking(r: Ranking) {
+		const copy = await duplicateRanking(r.id)
+		if (!copy) return
+		rankings = [...rankings, copy]
+		toast(`Ranking duplicado: "${copy.title}"`)
+	}
+
 	async function renameTheRanking(r: Ranking) {
 		const name = (await promptDialog({ title: 'Renomear ranking', label: 'Novo título', value: r.title, maxlength: 60 }))?.trim().slice(0, 60)
 		if (!name || name === r.title) return
@@ -206,6 +214,7 @@
 											label="Ações do ranking {r.title}"
 											items={[
 												{ label: 'Renomear', run: () => renameTheRanking(r) },
+												{ label: 'Duplicar', run: () => duplicateTheRanking(r) },
 												{ label: 'Excluir', run: () => removeRanking(r), danger: true }
 											]}
 										/>
