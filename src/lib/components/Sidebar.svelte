@@ -162,10 +162,9 @@
 		height: 100%;
 		padding: var(--padding);
 		background-color: var(--color-surface);
-		overflow-y: auto;
-		overflow-x: hidden;
-		scrollbar-width: thin;
-		scrollbar-color: var(--color-accent) transparent;
+		display: flex;
+		flex-direction: column;
+		min-height: 0;
 		order: 0;
 	}
 	.sidebar.right {
@@ -232,6 +231,7 @@
 		flex-direction: column;
 		gap: 6px;
 		margin-bottom: var(--gap);
+		flex-shrink: 0;
 	}
 	.sidebar-actions {
 		display: flex;
@@ -248,6 +248,7 @@
 	}
 	.search {
 		margin-bottom: var(--gap);
+		flex-shrink: 0;
 	}
 	.ul-topic {
 		display: flex;
@@ -255,6 +256,12 @@
 		align-content: flex-start;
 		gap: var(--gap);
 		width: 100%;
+		flex: 1;
+		min-height: 0;
+		overflow-y: auto;
+		overflow-x: hidden;
+		scrollbar-width: thin;
+		scrollbar-color: var(--color-accent) transparent;
 		list-style: none;
 	}
 	.ul-topic :global(.topic) {
