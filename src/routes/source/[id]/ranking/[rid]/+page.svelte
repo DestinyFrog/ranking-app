@@ -3,7 +3,7 @@
 	import { untrack } from 'svelte'
 	import { addTopic, addTopicToRanking, buildTopic, removeTopicFromRanking, getRanking, getSource, type TopicInput } from '#lib/domain/repo'
 	import TopicModal from '#lib/components/TopicModal.svelte'
-	import { shareRanking, shareUrl } from '#lib/collab/share'
+	import { shareRanking, shareUrl, viewLink } from '#lib/collab/share'
 	import { peers, startSync } from '#lib/collab/sync.svelte'
 	import { downloadBlob, exportRanking, fileSlug } from '#lib/domain/transfer'
 	import { rankingToPng } from '#lib/domain/export-image'
@@ -53,12 +53,14 @@
 
 	// Ranking compartilhado (tem `share.room`): mantém sincronizado enquanto a página estiver aberta.
 	// (`$derived` só notifica quando a sala muda: trocar o objeto `ranking` por um do servidor não pode reiniciar o sync)
+	/** aberto por um link somente leitura: só mostra, não edita nem envia nada */
+	const readOnly = $derived(!!workspace?.state.ranking.share?.readonly)
 	const shareRoom = $derived(workspace?.state.ranking.share?.room)
 	$effect(() => {
 		const ws = workspace
 		const room = shareRoom
 		if (!ws || !room) return
-		const s = untrack(() => startSync(ws, room))
+		const s = untrack(() => startSync(ws, room, readOnly))
 		sync = s
 		return () => {
 			s.destroy()
@@ -67,6 +69,21 @@
 	})
 
 	const copyLink = (room: string) => copyText(shareUrl(room), 'Link copiado! Quem abrir poderá editar este ranking.')
+
+	async function copyViewLink(room: string) {
+		try {
+			await copyText(await viewLink(room), 'Link somente leitura copiado! Quem abrir só poderá ver este ranking.')
+		} catch (e) {
+			toast(e instanceof Error ? e.message : 'Falha ao criar o link', { kind: 'error' })
+		}
+	}
+
+	/** modo leitura: nada dentro do ranking recebe clique, arrasto, teclado ou edição */
+	const blockEdit = (e: Event) => {
+		if (!readOnly) return
+		e.stopPropagation()
+		if (e.type !== 'keydown') e.preventDefault()
+	}
 
 	async function share() {
 		if (!workspace || sharing) return
@@ -94,7 +111,7 @@
 
 	/** Colar um único link http(s) fora de qualquer campo abre o modal de novo tópico já com o link na imagem. */
 	function onPaste(ev: ClipboardEvent) {
-		if (!workspace || addingTopic || editingTopic) return
+		if (!workspace || readOnly || addingTopic || editingTopic) return
 		if ((ev.target as HTMLElement | null)?.closest('input, textarea, select, [contenteditable]')) return
 		const text = (ev.clipboardData?.getData('text') ?? '').trim()
 		if (!isExternalUrl(text) || /\s/.test(text)) return
@@ -152,7 +169,7 @@
 	// registrado de forma síncrona aqui (nunca dentro do load async acima): $effect só pode ser
 	// criado durante a inicialização do componente.
 	setupAutosave(() => workspace)
-	setupHistory(() => workspace)
+	setupHistory(() => (readOnly ? null : workspace))
 
 	$effect(() => {
 		load(rankingId)
@@ -189,13 +206,15 @@
 {:else}
 	{@const ranking = workspace.state.ranking}
 	<div class="layout" class:sidebar-right={sidebar.side === 'right'}>
-		<Sidebar {workspace} {showBar} onAddTopic={() => ((pastedTopic = undefined), (addingTopic = true))} shared={!!ranking.share} />
+		{#if !readOnly}
+			<Sidebar {workspace} {showBar} onAddTopic={() => ((pastedTopic = undefined), (addingTopic = true))} shared={!!ranking.share} />
+		{/if}
 		<main>
 			<header>
 				<a class="back" href={backHref} title="Voltar para a biblioteca" aria-label="Voltar para a biblioteca">←<span class="long"> Biblioteca</span></a>
 				<span class="type">{RANKING_TYPE_LABEL[ranking.type]}</span>
-				<input bind:value={ranking.title} aria-label="Título do ranking" maxlength="60" />
-				{#if ranking.type !== 'pairwise'}
+				<input bind:value={ranking.title} aria-label="Título do ranking" maxlength="60" readonly={readOnly} />
+				{#if ranking.type !== 'pairwise' && !readOnly}
 					<span class="history">
 						<button onclick={undo} disabled={!history.canUndo} title="Desfazer (Ctrl+Z)" aria-label="Desfazer">↶</button>
 						<button onclick={redo} disabled={!history.canRedo} title="Refazer (Ctrl+Shift+Z)" aria-label="Refazer">↷</button>
@@ -204,7 +223,12 @@
 				<span class="saved" data-status={saveStatus.status} role="status" title={saveStatus.status === 'error' ? 'Não foi possível salvar neste navegador (armazenamento cheio ou bloqueado)' : 'As alterações são salvas automaticamente neste navegador'}>
 					<span class="saved-text">{saveStatus.status === 'saving' ? 'Salvando…' : saveStatus.status === 'error' ? 'Erro ao salvar' : 'Salvo ✓'}</span>
 				</span>
-				{#if ranking.share}
+				{#if readOnly}
+					<span class="readonly" title="Você abriu um link somente leitura: não é possível editar este ranking">Somente leitura</span>
+					<span class="sync" data-status={sync?.info.status ?? 'connecting'} role="status" title="{STATUS_LABEL[sync?.info.status ?? 'connecting']}">
+						<span class="sync-text">{STATUS_LABEL[sync?.info.status ?? 'connecting']}</span>
+					</span>
+				{:else if ranking.share}
 					<span class="sync" data-status={sync?.info.status ?? 'connecting'} role="status" title="Ranking compartilhado: as alterações aparecem para todos que têm o link — {STATUS_LABEL[sync?.info.status ?? 'connecting']}">
 						<span class="sync-text">{STATUS_LABEL[sync?.info.status ?? 'connecting']}</span>
 					</span>
@@ -226,6 +250,7 @@
 				{/if}
 				<ActionMenu
 					items={[
+						...(ranking.share && !readOnly ? [{ label: 'Copiar link somente leitura', run: () => copyViewLink(ranking.share!.room) }] : []),
 						{ label: 'Exportar como imagem (PNG)', run: exportImage },
 						{ label: 'Exportar dados (JSON)', run: () => exportRanking(ranking) },
 						{ label: 'Mostrar dicas de uso', run: () => (hints.dismissed = false) },
@@ -239,7 +264,17 @@
 					<button onclick={dismissHint} aria-label="Fechar dica">Entendi</button>
 				</div>
 			{/if}
-			<div class="body" data-frame="main" use:workspace.frame>
+			<div
+				class="body"
+				class:readonly={readOnly}
+				data-frame="main"
+				use:workspace.frame
+				onpointerdowncapture={blockEdit}
+				onmousedowncapture={blockEdit}
+				onkeydowncapture={blockEdit}
+				ondblclickcapture={blockEdit}
+				oncontextmenucapture={blockEdit}
+			>
 				{#if ranking.type === 'tier'}
 					<TierModule {workspace} />
 				{:else if ranking.type === 'quadrant'}
@@ -356,6 +391,13 @@
 		color: var(--color-danger);
 		opacity: 1;
 		font-weight: 600;
+	}
+	.readonly {
+		flex-shrink: 0;
+		padding: 2px 8px;
+		background-color: var(--color-surface-dark);
+		font-size: 12px;
+		white-space: nowrap;
 	}
 	.history {
 		display: flex;

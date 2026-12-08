@@ -33,6 +33,9 @@ export function db(): Promise<Client> {
 			],
 			'write'
 		)
+		// link somente leitura: coluna acrescentada depois (ignora o erro se já existir)
+		.then(() => turso().execute('ALTER TABLE rooms ADD COLUMN view_id TEXT').catch(() => undefined))
+		.then(() => turso().execute('CREATE UNIQUE INDEX IF NOT EXISTS rooms_view_id ON rooms (view_id)'))
 		.then(() => undefined)
 		.catch((e) => {
 			ready = undefined
@@ -48,6 +51,26 @@ export const MAX_UPDATE_B64 = 700_000
 
 export async function createRoom(id: string, snapshotB64: string): Promise<void> {
 	await (await db()).execute({ sql: 'INSERT INTO rooms (id, snapshot) VALUES (?, ?)', args: [id, snapshotB64] })
+}
+
+/** Id do link somente leitura da sala (criado na primeira vez). Só quem tem o id de edição chega aqui. */
+export async function viewIdFor(roomId: string): Promise<string | null> {
+	const c = await db()
+	const rs = await c.execute({ sql: 'SELECT view_id FROM rooms WHERE id = ?', args: [roomId] })
+	if (!rs.rows.length) return null
+	if (rs.rows[0].view_id) return String(rs.rows[0].view_id)
+	const b = crypto.getRandomValues(new Uint8Array(18))
+	const view = btoa(String.fromCharCode(...b)).replace(/\+/g, '-').replace(/\//g, '_')
+	// `view_id IS NULL`: se duas abas pedirem ao mesmo tempo, vale a primeira
+	await c.execute({ sql: 'UPDATE rooms SET view_id = ? WHERE id = ? AND view_id IS NULL', args: [view, roomId] })
+	const again = await c.execute({ sql: 'SELECT view_id FROM rooms WHERE id = ?', args: [roomId] })
+	return String(again.rows[0].view_id)
+}
+
+/** Sala a que um id de link somente leitura dá acesso (só para ler). */
+export async function roomByView(viewId: string): Promise<string | null> {
+	const rs = await (await db()).execute({ sql: 'SELECT id FROM rooms WHERE view_id = ?', args: [viewId] })
+	return rs.rows.length ? String(rs.rows[0].id) : null
 }
 
 export async function roomExists(id: string): Promise<boolean> {

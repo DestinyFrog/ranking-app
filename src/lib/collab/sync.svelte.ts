@@ -102,14 +102,15 @@ export const placementsOf = (pl: Y.Map<unknown>, by: string): Placements => {
 	return m instanceof Y.Map ? (m.toJSON() as Placements) : {}
 }
 
-export async function fetchRoom(room: string, after: number) {
-	const res = await fetch(`/api/rooms/${room}?after=${after}`, { cache: 'no-store' })
+export async function fetchRoom(room: string, after: number, readonly = false) {
+	const res = await fetch(`/api/${readonly ? 'view' : 'rooms'}/${room}?after=${after}`, { cache: 'no-store' })
 	if (res.status === 404) return null
 	if (!res.ok) throw new Error(`HTTP ${res.status}`)
 	return (await res.json()) as { snapshot?: string; updates: string[]; seq: number }
 }
 
-export function startSync(ws: Workspace, room: string) {
+/** `readonly`: link somente leitura — só busca; nunca envia nada nem entra na sala com cor/posições. */
+export function startSync(ws: Workspace, room: string, readonly = false) {
 	const doc = new Y.Doc()
 	const root = doc.getMap<unknown>('ranking')
 	/** posições de cada participante: by -> (topicId -> Placement) */
@@ -182,7 +183,7 @@ export function startSync(ws: Workspace, room: string) {
 	}
 
 	async function push() {
-		if (!pending.length) return
+		if (readonly || !pending.length) return
 		const body = pending
 		pending = []
 		const res = await fetch(`/api/rooms/${room}`, {
@@ -198,7 +199,7 @@ export function startSync(ws: Workspace, room: string) {
 	}
 
 	async function pullAll() {
-		const r = await fetchRoom(room, cursor)
+		const r = await fetchRoom(room, cursor, readonly)
 		if (!r) {
 			info.status = 'gone'
 			return false
@@ -206,7 +207,7 @@ export function startSync(ws: Workspace, room: string) {
 		if (r.snapshot) Y.applyUpdate(doc, fromB64(r.snapshot), 'remote')
 		for (const u of r.updates) Y.applyUpdate(doc, fromB64(u), 'remote')
 		cursor = Math.max(cursor, r.seq)
-		ensureColor()
+		if (!readonly) ensureColor()
 		applyRemoteToState()
 		return true
 	}
@@ -244,9 +245,9 @@ export function startSync(ws: Workspace, room: string) {
 			Y.applyUpdate(doc, saved.state, 'init')
 			cursor = saved.cursor
 			// reenvia tudo o que este dispositivo tem (inclusive edições feitas offline): o merge é idempotente
-			pending.push(Y.encodeStateAsUpdate(doc))
+			if (!readonly) pending.push(Y.encodeStateAsUpdate(doc))
 			ws.state.ranking = docToRanking(root, share(), mine())
-			ensureColor()
+			if (!readonly) ensureColor()
 		}
 		await tick(false)
 		if (dead) return
@@ -258,6 +259,7 @@ export function startSync(ws: Workspace, room: string) {
 	// espelha edições locais no documento (reage a qualquer mudança profunda do Ranking)
 	stopLocal = $effect.root(() => {
 		$effect(() => {
+			if (readonly) return
 			const snap = $state.snapshot(ws.state.ranking) as Ranking
 			if (cursor < 0 && root.size === 0) return // ainda não baixou a sala: não sobrescrever com estado local
 			const next = toDocShape(structuredClone(snap)) as unknown as Plain
@@ -282,6 +284,7 @@ export function startSync(ws: Workspace, room: string) {
 		info,
 		/** o próprio usuário escolhe a cor com que aparece nesta sala */
 		setColor(color: string) {
+			if (readonly) return
 			if (!/^#[0-9a-f]{6}$/i.test(color)) return
 			me.color = color
 			doc.transact(() => users.set(me.by, color), 'local')

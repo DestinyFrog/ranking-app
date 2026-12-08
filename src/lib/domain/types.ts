@@ -111,7 +111,7 @@ export interface RankingBase {
 	 */
 	topics: Topic[]
 	/** sala de compartilhamento deste Ranking neste dispositivo (metadado local, não é sincronizado) */
-	share?: { room: string }
+	share?: { room: string; /** link somente leitura: `room` é o id de leitura e nada é enviado */ readonly?: boolean }
 	createdAt: string
 	updatedAt: string
 }
