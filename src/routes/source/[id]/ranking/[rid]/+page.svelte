@@ -55,6 +55,17 @@
 	// (`$derived` só notifica quando a sala muda: trocar o objeto `ranking` por um do servidor não pode reiniciar o sync)
 	/** aberto por um link somente leitura: só mostra, não edita nem envia nada */
 	const readOnly = $derived(!!workspace?.state.ranking.share?.readonly)
+	/** participantes da sala (cor própria de cada um) e quantos tópicos cada um já posicionou */
+	const participants = $derived.by(() => {
+		const ranking = workspace?.state.ranking
+		if (!ranking?.share) return []
+		const mine = 'placements' in ranking ? Object.keys(ranking.placements).length : 0
+		const others = Object.entries(peers.colors).filter(([by]) => by !== peers.me)
+		return [
+			...(peers.me && !ranking.share.readonly ? [{ by: peers.me, color: peers.color, label: 'Você', count: mine }] : []),
+			...others.map(([by, color], i) => ({ by, color, label: `Pessoa ${i + 1}`, count: Object.keys(peers.placements[by] ?? {}).length }))
+		]
+	})
 	const shareRoom = $derived(workspace?.state.ranking.share?.room)
 	$effect(() => {
 		const ws = workspace
@@ -190,6 +201,16 @@
 
 <svelte:window onpaste={onPaste} />
 
+{#snippet people()}
+	{#if participants.length > 1}
+		<span class="people" aria-label="Participantes deste ranking">
+			{#each participants as p (p.by)}
+				<span class="avatar" style:--peer={p.color || 'gray'} title="{p.label} — {p.count} {p.count === 1 ? 'tópico posicionado' : 'tópicos posicionados'}">{p.label === 'Você' ? 'V' : p.label.slice(-1)}</span>
+			{/each}
+		</span>
+	{/if}
+{/snippet}
+
 {#if notFound}
 	<main class="empty-state">
 		<p>Ranking não encontrado.</p>
@@ -228,6 +249,7 @@
 					<span class="sync" data-status={sync?.info.status ?? 'connecting'} role="status" title="{STATUS_LABEL[sync?.info.status ?? 'connecting']}">
 						<span class="sync-text">{STATUS_LABEL[sync?.info.status ?? 'connecting']}</span>
 					</span>
+					{@render people()}
 				{:else if ranking.share}
 					<span class="sync" data-status={sync?.info.status ?? 'connecting'} role="status" title="Ranking compartilhado: as alterações aparecem para todos que têm o link — {STATUS_LABEL[sync?.info.status ?? 'connecting']}">
 						<span class="sync-text">{STATUS_LABEL[sync?.info.status ?? 'connecting']}</span>
@@ -242,6 +264,7 @@
 							aria-label="Sua cor neste ranking"
 						/>
 					{/if}
+					{@render people()}
 					<button class="primary" onclick={() => copyLink(ranking.share!.room)} title="Copiar o link de compartilhamento">Copiar link</button>
 				{:else}
 					<button class="primary" onclick={share} disabled={sharing} title="Gerar um link: quem abrir edita este ranking junto com você">
@@ -391,6 +414,26 @@
 		color: var(--color-danger);
 		opacity: 1;
 		font-weight: 600;
+	}
+	.people {
+		display: flex;
+		flex-shrink: 0;
+	}
+	.avatar {
+		display: grid;
+		place-items: center;
+		width: 22px;
+		height: 22px;
+		margin-left: -4px;
+		border: 2px solid var(--color-surface);
+		border-radius: 50%;
+		background-color: var(--peer);
+		color: #111;
+		font-size: 11px;
+		font-weight: 700;
+	}
+	.avatar:first-child {
+		margin-left: 0;
 	}
 	.readonly {
 		flex-shrink: 0;
