@@ -4,8 +4,8 @@
 	// leva para a tela dela, onde ficam os Topics e os Rankings feitos a partir deles.
 	import { tick } from 'svelte'
 	import { goto } from '$app/navigation'
-	import { addTopic, createLocalSource, createRanking, deleteSource, forkSource, listLibrary, updateSourceMeta, type LibraryEntry } from '#lib/domain/repo'
-	import { parseLibraryFile } from '#lib/domain/transfer'
+	import { addTopic, createLocalSource, importRanking, createRanking, deleteSource, forkSource, listLibrary, updateSourceMeta, type LibraryEntry } from '#lib/domain/repo'
+	import { parseImport } from '#lib/domain/transfer'
 	import { sourceMatches, topicMatches } from '#lib/domain/search'
 	import { RANKING_TYPE_ICON, RANKING_TYPE_LABEL } from '#lib/domain/types'
 	import { confirmDialog, promptDialog, toast } from '#lib/state/feedback.svelte'
@@ -105,16 +105,37 @@
 		const input = e.currentTarget as HTMLInputElement
 		const file = input.files?.[0]
 		input.value = ''
-		if (!file) return
+		if (file) await importFrom(file)
+	}
+
+	/** Biblioteca (`*.library.json`) ou ranking (`*.ranking.json`) exportados. */
+	async function importFrom(file: File) {
 		try {
-			const f = parseLibraryFile(await file.text())
-			const s = await createLocalSource(f.title)
-			for (const t of f.topics) await addTopic(s.id, t)
-			await refresh()
-			goto(`/source/${s.id}`)
+			const imp = parseImport(await file.text())
+			if (imp.kind === 'library') {
+				const s = await createLocalSource(imp.file.title)
+				for (const t of imp.file.topics) await addTopic(s.id, t)
+				await refresh()
+				goto(`/source/${s.id}`)
+			} else {
+				const { source, ranking } = await importRanking(imp.ranking)
+				await refresh()
+				goto(`/source/${source.id}/ranking/${ranking.id}`)
+			}
 		} catch (err) {
 			toast((err as Error).message, { kind: 'error' })
 		}
+	}
+
+	// arrastar o arquivo .json para a página também importa
+	let dropping = $state(false)
+	const hasFile = (e: DragEvent) => !!e.dataTransfer?.types.includes('Files')
+	function ondrop(e: DragEvent) {
+		if (!hasFile(e)) return
+		e.preventDefault()
+		dropping = false
+		const file = e.dataTransfer?.files[0]
+		if (file) void importFrom(file)
 	}
 
 	// ---- forkar a partir de uma Source existente, escolhendo Topics ----
@@ -150,7 +171,17 @@
 	}
 </script>
 
-<main>
+<svelte:window
+	ondragover={(e) => {
+		if (!hasFile(e)) return
+		e.preventDefault()
+		dropping = true
+	}}
+	ondragleave={(e) => !e.relatedTarget && (dropping = false)}
+	ondrop={ondrop}
+/>
+
+<main class:dropping>
 	{#if base}
 		<h1>Novo a partir de "{base.title}"</h1>
 		<form class="row-form" onsubmit={createFork}>
@@ -198,7 +229,7 @@
 		{:else}
 			<div class="row-form">
 				<button type="button" class="btn primary" onclick={startCreate}>+ Nova biblioteca</button>
-				<label class="btn" title="Importar uma biblioteca exportada em JSON">
+				<label class="btn" title="Importar uma biblioteca ou ranking exportado em JSON (ou arraste o arquivo para cá)">
 					Importar arquivo<input type="file" accept="application/json,.json" onchange={importFile} hidden />
 				</label>
 			</div>
@@ -279,6 +310,10 @@
 {/if}
 
 <style>
+	main.dropping {
+		outline: 3px dashed var(--color-accent);
+		outline-offset: -8px;
+	}
 	main {
 		flex: 1;
 		min-width: 0;

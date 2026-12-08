@@ -325,6 +325,28 @@ export async function renameRanking(id: string, title: string): Promise<void> {
 	await db.rankings.put(r)
 }
 
+/**
+ * Importa um ranking exportado: cria uma biblioteca local com os tópicos dele (mesmos ids, para as
+ * posições continuarem valendo) e um ranking novo apontando para ela. Nunca vem compartilhado.
+ */
+export async function importRanking(data: Ranking): Promise<{ source: Source; ranking: Ranking }> {
+	const { share: _share, ...rest } = structuredClone(data)
+	const source: Source = {
+		id: newId('s-'),
+		title: data.title.trim() || 'Ranking importado',
+		kind: 'local',
+		forkedFrom: null,
+		tags: [],
+		topics: rest.topics.map(cloneTopic),
+		createdAt: now(),
+		updatedAt: now()
+	}
+	const ranking = { ...rest, id: newId('r-'), sourceId: source.id, createdAt: now(), updatedAt: now() } as Ranking
+	await db.sources.put(source)
+	await db.rankings.put(ranking)
+	return { source, ranking }
+}
+
 /** Duplica um ranking (cópia independente, não compartilhada) para testar outra versão. */
 export async function duplicateRanking(id: string): Promise<Ranking | undefined> {
 	const r = await db.rankings.get(id)
