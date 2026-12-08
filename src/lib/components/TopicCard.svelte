@@ -22,7 +22,10 @@
 		framesTick,
 		nextZ,
 		onKeyMove,
-		agreed = false
+		agreed = false,
+		selected = false,
+		selecting = false,
+		onToggle
 	}: {
 		topic: Topic
 		display: TopicDisplay
@@ -42,6 +45,11 @@
 		onKeyMove?: (action: 'enter' | 'up' | 'down' | 'remove') => void
 		/** ranking compartilhado: todos os participantes colocaram este tópico na mesma linha */
 		agreed?: boolean
+		/** seleção múltipla (barra lateral): este cartão está selecionado */
+		selected?: boolean
+		/** já existe alguma seleção: um clique simples passa a alternar a seleção */
+		selecting?: boolean
+		onToggle?: () => void
 	} = $props()
 
 	function onkeydown(ev: KeyboardEvent) {
@@ -262,8 +270,11 @@
 		const target = ev.currentTarget as HTMLElement
 		clearTimeout(holdTimer)
 		if (pending && ev.type === 'pointerup') {
-			if (isPlaceholder(topic.img)) onArm()
-			registerTap()
+			if (selecting && onToggle) onToggle()
+			else {
+				if (isPlaceholder(topic.img)) onArm()
+				registerTap()
+			}
 		}
 		pending = null
 		if (dragging && ev.type === 'pointercancel') {
@@ -271,10 +282,19 @@
 			clearFeedback()
 		}
 		if (dragging && ev.type === 'pointerup') {
-			drop(ev)
 			const click = Math.hypot(ev.clientX - down_x, ev.clientY - down_y) < 5
-			if (click && isPlaceholder(topic.img)) onArm()
-			if (click && ev.pointerType === 'touch') registerTap()
+			const modifier = ev.ctrlKey || ev.metaKey || ev.shiftKey
+			if (click && onToggle && (modifier || selecting)) {
+				// clique de seleção: não é um arrasto, o cartão fica onde estava
+				clearInline()
+				clearFeedback()
+				if (pos) element.style.cssText = style
+				onToggle()
+			} else {
+				drop(ev)
+				if (click && isPlaceholder(topic.img)) onArm()
+				if (click && ev.pointerType === 'touch') registerTap()
+			}
 		}
 		dragging = false
 		if (target.hasPointerCapture(ev.pointerId)) target.releasePointerCapture(ev.pointerId)
@@ -286,6 +306,7 @@
 	class="topic"
 	class:is-sphere={display === 'sphere'}
 	class:armed
+	class:selected
 	class:floating={!!pos}
 	title={(agreed ? 'Todos concordam com esta linha — ' : '') + (armed
 		? `${topic.name} — cole uma imagem ou link (Ctrl+V)`
@@ -350,6 +371,11 @@
 		line-height: 1;
 		pointer-events: none;
 		filter: drop-shadow(0 1px 2px rgb(0 0 0 / 0.7));
+	}
+	.topic.selected {
+		outline: var(--border-width) solid var(--color-text);
+		outline-offset: 1px;
+		box-shadow: 0 0 0 3px var(--color-accent);
 	}
 	.topic.floating {
 		touch-action: none;

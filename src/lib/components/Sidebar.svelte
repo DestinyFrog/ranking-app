@@ -32,10 +32,44 @@
 	const unplacedCount = $derived(ranking.topics.filter((t) => !placements[t.id]?.place).length)
 	const visible = $derived(ranking.topics.filter((t) => !placements[t.id]?.place && topicMatches(t, query)))
 
-	function onPlace(topicId: string, p: Placement) {
+	// seleção múltipla: Ctrl/Cmd/Shift+clique alterna; com algo selecionado, o clique simples também.
+	// Arrastar um cartão selecionado leva todos os selecionados juntos.
+	let selected = $state<Record<string, true>>({})
+	const selectedIds = $derived(Object.keys(selected))
+	function toggle(id: string) {
+		if (selected[id]) delete selected[id]
+		else selected[id] = true
+	}
+	const clearSelection = () => (selected = {})
+
+	function place1(topicId: string, p: Placement) {
 		if (!hasPlacements(ranking)) return
 		if (p.pos || p.place) ranking.placements[topicId] = p
 		else delete ranking.placements[topicId]
+	}
+
+	function onPlace(topicId: string, p: Placement) {
+		if (!hasPlacements(ranking)) return
+		const group = selected[topicId] ? ranking.topics.map((t) => t.id).filter((id) => selected[id] && id !== topicId) : []
+		place1(topicId, p)
+		if (group.length) {
+			if (p.place) {
+				// os demais entram logo depois do cartão arrastado, antes do próximo vizinho da linha
+				const { row, rank } = p.place
+				const taken = new Set([topicId, ...group])
+				const next = ranking.topics
+					.filter((t) => !taken.has(t.id) && ranking.placements[t.id]?.place?.row === row)
+					.map((t) => ranking.placements[t.id].place!.rank)
+					.filter((r) => r > rank)
+				const hi = next.length ? Math.min(...next) : rank + 2 * (group.length + 1)
+				group.forEach((id, i) => place1(id, { place: { row, rank: rank + ((hi - rank) * (i + 1)) / (group.length + 1) } }))
+			} else if (p.pos) {
+				group.forEach((id, i) => place1(id, { pos: { fx: p.pos!.fx + 0.02 * (i + 1), fy: p.pos!.fy + 0.02 * (i + 1), z: nextZ() } }))
+			} else {
+				group.forEach((id) => place1(id, {}))
+			}
+		}
+		clearSelection()
 	}
 	const nextZ = () => ++workspace.state.z
 
@@ -72,6 +106,8 @@
 		persistSidebar()
 	}
 </script>
+
+<svelte:window onkeydown={(e) => e.key === 'Escape' && selectedIds.length && clearSelection()} />
 
 {#if sidebar.collapsed}
 	<div class="reopen" class:right={sidebar.side === 'right'}>
@@ -120,6 +156,12 @@
 
 		{#if showBar}
 			<div class="search"><SearchBox compact bind:value={query} placeholder="Buscar tópico…  ( / )" label="Buscar tópico pelo nome" count={query.trim() ? `${visible.length} de ${unplacedCount}` : `${unplacedCount} a colocar`} /></div>
+			{#if selectedIds.length}
+				<div class="selection">
+					<span>{selectedIds.length} selecionado{selectedIds.length > 1 ? 's' : ''} — arraste um para mover todos</span>
+					<button onclick={clearSelection}>Limpar</button>
+				</div>
+			{/if}
 			<ul class="ul-topic">
 				{#each visible as topic (topic.id)}
 					<TopicCard
@@ -128,6 +170,9 @@
 						placement={placements[topic.id]}
 						onPlace={(p) => onPlace(topic.id, p)}
 						onArm={() => {}}
+						selected={!!selected[topic.id]}
+						selecting={selectedIds.length > 0}
+						onToggle={() => toggle(topic.id)}
 						onEdit={() => (topicEdit.id = topic.id)}
 						frameEl={workspace.frameEl}
 						framesTick={workspace.state.frames}
@@ -249,6 +294,25 @@
 	.search {
 		margin-bottom: var(--gap);
 		flex-shrink: 0;
+	}
+	.selection {
+		display: flex;
+		align-items: center;
+		gap: 6px;
+		flex-shrink: 0;
+		margin-bottom: var(--gap);
+		font-size: 12px;
+	}
+	.selection span {
+		flex: 1;
+	}
+	.selection button {
+		min-height: 26px;
+		padding: 2px 8px;
+		border: var(--border-width) solid var(--color-accent);
+		background-color: var(--color-surface-dark);
+		color: var(--color-text);
+		cursor: pointer;
 	}
 	.ul-topic {
 		display: flex;
