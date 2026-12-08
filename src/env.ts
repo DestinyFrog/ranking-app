@@ -5,7 +5,11 @@ const required = (name: string) => (value: string | undefined) => {
 	return value
 }
 
+const optional = () => (value: string | undefined) => {
+	return value
+}
+
 export const variables = defineEnvVars({
 	TURSO_DATABASE_URL: { schema: required('TURSO_DATABASE_URL'), description: 'URL libsql:// do banco Turso' },
-	TURSO_AUTH_TOKEN: { schema: required('TURSO_AUTH_TOKEN'), description: 'Token de acesso do banco Turso' }
+	TURSO_AUTH_TOKEN: { schema: optional(), description: 'Token de acesso do banco Turso' }
 })
