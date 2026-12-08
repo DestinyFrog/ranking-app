@@ -30,7 +30,23 @@
 	// vira position:fixed e passa a aparecer sobre o módulo onde foi solto (mesmo padrão do
 	// protótipo antigo). Só os colocados numa linha de tier (place) somem da barra.
 	const unplacedCount = $derived(ranking.topics.filter((t) => !placements[t.id]?.place).length)
-	const visible = $derived(ranking.topics.filter((t) => !placements[t.id]?.place && topicMatches(t, query)))
+	// ordem da lista (só visual, não altera o ranking): original, A–Z, mais recentes (últimos adicionados primeiro) ou aleatória
+	type Order = 'original' | 'az' | 'recent' | 'random'
+	let order = $state<Order>('original')
+	let seed = $state(1)
+	/** embaralhamento estável por semente (a lista não pula de lugar a cada mudança do ranking) */
+	const hash = (id: string) => {
+		let h = seed
+		for (let i = 0; i < id.length; i++) h = Math.imul(h ^ id.charCodeAt(i), 0x45d9f3b) >>> 0
+		return h
+	}
+	function sorted<T extends { id: string; name: string }>(list: T[]): T[] {
+		if (order === 'az') return [...list].sort((a, b) => a.name.localeCompare(b.name, 'pt-BR', { sensitivity: 'base', numeric: true }))
+		if (order === 'recent') return [...list].reverse()
+		if (order === 'random') return [...list].sort((a, b) => hash(a.id) - hash(b.id))
+		return list
+	}
+	const visible = $derived(sorted(ranking.topics.filter((t) => !placements[t.id]?.place && topicMatches(t, query))))
 
 	// seleção múltipla: Ctrl/Cmd/Shift+clique alterna; com algo selecionado, o clique simples também.
 	// Arrastar um cartão selecionado leva todos os selecionados juntos.
@@ -156,6 +172,22 @@
 
 		{#if showBar}
 			<div class="search"><SearchBox compact bind:value={query} placeholder="Buscar tópico…  ( / )" label="Buscar tópico pelo nome" count={query.trim() ? `${visible.length} de ${unplacedCount}` : `${unplacedCount} a colocar`} /></div>
+			<div class="order">
+				<select
+					bind:value={order}
+					onchange={() => order === 'random' && (seed = (Math.random() * 2 ** 31) | 0)}
+					aria-label="Ordenar tópicos"
+					title="Ordem dos tópicos nesta barra"
+				>
+					<option value="original">Ordem original</option>
+					<option value="az">Nome (A–Z)</option>
+					<option value="recent">Mais recentes</option>
+					<option value="random">Aleatória</option>
+				</select>
+				{#if order === 'random'}
+					<button onclick={() => (seed = (Math.random() * 2 ** 31) | 0)} title="Embaralhar de novo" aria-label="Embaralhar de novo">🔀</button>
+				{/if}
+			</div>
 			{#if selectedIds.length}
 				<div class="selection">
 					<span>{selectedIds.length} selecionado{selectedIds.length > 1 ? 's' : ''} — arraste um para mover todos</span>
@@ -294,6 +326,29 @@
 	.search {
 		margin-bottom: var(--gap);
 		flex-shrink: 0;
+	}
+	.order {
+		display: flex;
+		gap: 4px;
+		flex-shrink: 0;
+		margin-bottom: var(--gap);
+	}
+	.order select {
+		flex: 1;
+		min-width: 0;
+		min-height: 28px;
+		border: var(--border-width) solid var(--color-accent);
+		background-color: var(--color-surface-dark);
+		color: var(--color-text);
+		font-size: 12px;
+	}
+	.order button {
+		min-height: 28px;
+		padding: 0 8px;
+		border: var(--border-width) solid var(--color-accent);
+		background-color: var(--color-surface-dark);
+		color: var(--color-text);
+		cursor: pointer;
 	}
 	.selection {
 		display: flex;
