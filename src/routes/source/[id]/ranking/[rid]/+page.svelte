@@ -8,7 +8,7 @@
 	import { downloadBlob, exportRanking, fileSlug } from '#lib/domain/transfer'
 	import { rankingToPng } from '#lib/domain/export-image'
 	import { createWorkspace, saveStatus, setupAutosave, type Workspace } from '#lib/state/workspace.svelte'
-	import { sidebar, topicEdit, hints, dismissHint, shortcuts } from '#lib/state/ui-prefs.svelte'
+	import { sidebar, topicEdit, hints, dismissHint, shortcuts, viewport } from '#lib/state/ui-prefs.svelte'
 	import { history, redo, setupHistory, undo } from '#lib/state/history.svelte'
 	import { copyText, dismissToast, toast } from '#lib/state/feedback.svelte'
 	import ActionMenu from '#lib/components/ActionMenu.svelte'
@@ -24,6 +24,9 @@
 
 	const sourceId = $derived(page.params.id!)
 	const rankingId = $derived(page.params.rid!)
+	// "embaixo" só existe no celular (ver Sidebar.svelte e ui-prefs.svelte.ts): fora dele, uma
+	// preferência salva como 'bottom' é tratada como 'left' para o layout da barra+módulo.
+	const sidebarEffectiveSide = $derived(sidebar.side === 'bottom' && !viewport.narrow ? 'left' : sidebar.side)
 
 	let workspace = $state<Workspace | null>(null)
 	let notFound = $state(false)
@@ -226,7 +229,7 @@
 	</div>
 {:else}
 	{@const ranking = workspace.state.ranking}
-	<div class="layout" class:sidebar-right={sidebar.side === 'right'}>
+	<div class="layout" class:sidebar-right={sidebarEffectiveSide === 'right'} class:sidebar-bottom={sidebarEffectiveSide === 'bottom'}>
 		{#if !readOnly}
 			<Sidebar {workspace} {showBar} onAddTopic={() => ((pastedTopic = undefined), (addingTopic = true))} shared={!!ranking.share} />
 		{/if}
@@ -339,14 +342,14 @@
 		height: 100%;
 		overflow: hidden;
 	}
-	@media (max-width: 760px) {
-		.layout {
-			flex-direction: column;
-		}
-		main {
-			height: auto !important;
-			min-height: 0;
-		}
+	.layout.sidebar-bottom {
+		flex-direction: column;
+	}
+	/* mesmo ajuste do breakpoint mobile: em coluna, "main" precisa ceder a altura explícita (ver
+	   comentário do Sidebar.svelte sobre a mesma pegadinha de cascata) para a barra embaixo caber. */
+	.layout.sidebar-bottom main {
+		height: auto;
+		min-height: 0;
 	}
 	main {
 		flex: 1;

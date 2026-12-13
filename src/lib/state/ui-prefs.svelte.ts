@@ -4,13 +4,19 @@ const KEY = 'ui:sidebar'
 
 interface SidebarPrefs {
 	width: number
-	side: 'left' | 'right'
+	/** altura da barra quando side === 'bottom' (análogo a width nos outros lados) */
+	height: number
+	side: 'left' | 'right' | 'bottom'
 	collapsed: boolean
 }
 
 function load(): SidebarPrefs {
-	// no celular a barra vira uma gaveta embaixo (ver Sidebar.svelte), então começa aberta também.
-	const defaults: SidebarPrefs = { width: 190, side: 'left', collapsed: false }
+	// no celular a barra começa como gaveta embaixo (mais fácil de usar numa tela estreita). 'bottom'
+	// só existe como opção no celular mesmo — em tela de computador não faz sentido (ver `viewport`
+	// e `effectiveSide` nos componentes que leem `sidebar.side`), então aqui é só o valor inicial.
+	// Também começa aberta (collapsed: false) por ser mais descobrível no primeiro acesso.
+	const narrow = typeof window !== 'undefined' && window.innerWidth <= 760
+	const defaults: SidebarPrefs = { width: 190, height: 220, side: narrow ? 'bottom' : 'left', collapsed: false }
 	try {
 		const raw = localStorage.getItem(KEY)
 		if (raw) return { ...defaults, ...JSON.parse(raw) }
@@ -29,6 +35,14 @@ export function persistSidebar() {
 		/* cota cheia / bloqueado: preferência só vale para esta sessão */
 	}
 }
+
+// Tela estreita (celular) ou não — só aqui existe a opção de barra embaixo (Sidebar.svelte e
+// +page.svelte do Ranking leem isso para "neutralizar" sidebar.side === 'bottom' fora do celular).
+const narrowQuery = typeof window !== 'undefined' ? window.matchMedia('(max-width: 760px)') : null
+export const viewport = $state({ narrow: narrowQuery?.matches ?? false })
+narrowQuery?.addEventListener('change', (e) => {
+	viewport.narrow = e.matches
+})
 
 /** Tópico do Ranking aberto no modal de edição/exclusão (duplo clique no cartão). */
 export const topicEdit = $state<{ id: string | null }>({ id: null })

@@ -10,13 +10,17 @@
 	import TopicCard from './TopicCard.svelte'
 	import SearchBox from './SearchBox.svelte'
 	import { topicEdit } from '#lib/state/ui-prefs.svelte'
-	import { sidebar, persistSidebar } from '#lib/state/ui-prefs.svelte'
+	import { sidebar, persistSidebar, viewport } from '#lib/state/ui-prefs.svelte'
 	import { topicMatches } from '#lib/domain/search'
 	import { dnd } from '#lib/state/dnd.svelte'
 	import type { Workspace } from '#lib/state/workspace.svelte'
 	import type { FreeRanking, Placement, QuadrantRanking, Ranking, TierRanking } from '#lib/domain/types'
 
 	let { workspace, showBar = true, onAddTopic, shared = false }: { workspace: Workspace; showBar?: boolean; onAddTopic: () => void; shared?: boolean } = $props()
+
+	// "embaixo" só existe no celular (ver comentário em ui-prefs.svelte.ts): em tela de computador,
+	// uma preferência salva como 'bottom' (ex.: trazida do celular) é tratada como 'left'.
+	const effectiveSide = $derived(sidebar.side === 'bottom' && !viewport.narrow ? 'left' : sidebar.side)
 
 	function hasPlacements(r: Ranking): r is TierRanking | QuadrantRanking | FreeRanking {
 		return r.type === 'tier' || r.type === 'quadrant' || r.type === 'free'
@@ -101,7 +105,7 @@
 		ranking.placements[topicId] = { place: { row: row.id, rank: maxRank + 2 } }
 	}
 
-	// redimensionar: arrastar a borda ajusta sidebar.width
+	// redimensionar: arrastar a borda ajusta sidebar.width (ou sidebar.height quando embaixo)
 	let resizing = false
 	function startResize(ev: PointerEvent) {
 		resizing = true
@@ -111,8 +115,14 @@
 		if (!resizing) return
 		const el = (ev.currentTarget as HTMLElement).closest('.sidebar') as HTMLElement
 		const rect = el.getBoundingClientRect()
-		const w = sidebar.side === 'left' ? ev.clientX - rect.left : rect.right - ev.clientX
-		// nunca deixa menos de ~140px pro módulo (onde os tópicos são soltos), mesmo numa tela estreita
+		if (effectiveSide === 'bottom') {
+			const h = rect.bottom - ev.clientY
+			// nunca deixa menos de ~140px pro módulo (onde os tópicos são soltos), mesmo numa tela baixa
+			const maxForViewport = window.innerHeight - 140
+			sidebar.height = Math.min(480, maxForViewport, Math.max(120, h))
+			return
+		}
+		const w = effectiveSide === 'left' ? ev.clientX - rect.left : rect.right - ev.clientX
 		const maxForViewport = window.innerWidth - 140
 		sidebar.width = Math.min(390, maxForViewport, Math.max(130, w))
 	}
@@ -121,12 +131,19 @@
 		resizing = false
 		persistSidebar()
 	}
+
+	// ciclo de posição: esquerda → direita → esquerda…; no celular ganha um 3º passo, embaixo
+	// (ver effectiveSide no topo: "embaixo" não existe em tela de computador).
+	function cycleSide() {
+		sidebar.side = effectiveSide === 'left' ? 'right' : effectiveSide === 'right' ? (viewport.narrow ? 'bottom' : 'left') : 'left'
+		persistSidebar()
+	}
 </script>
 
 <svelte:window onkeydown={(e) => e.key === 'Escape' && selectedIds.length && clearSelection()} />
 
 {#if sidebar.collapsed}
-	<div class="reopen" class:right={sidebar.side === 'right'}>
+	<div class="reopen" class:right={effectiveSide === 'right'} class:bottom={effectiveSide === 'bottom'}>
 		<button
 			onclick={() => {
 				sidebar.collapsed = false
@@ -135,27 +152,28 @@
 			title="Mostrar barra de tópicos"
 			aria-label="Mostrar barra de tópicos"
 		>
-			{sidebar.side === 'left' ? '»' : '«'}
+			{effectiveSide === 'left' ? '»' : effectiveSide === 'right' ? '«' : '▲'}
 		</button>
 		<button class="reopen-label" onclick={() => { sidebar.collapsed = false; persistSidebar() }} title="Mostrar barra de tópicos" aria-label="Mostrar barra de tópicos">Tópicos</button>
 		<button onclick={onAddTopic} title="Adicionar tópico" aria-label="Adicionar tópico">+</button>
 	</div>
 {:else}
-	<aside id="left-bar" class="sidebar" class:drop-target={dnd.overBar} class:right={sidebar.side === 'right'} style:width={`${sidebar.width}px`}>
+	<aside
+		id="left-bar"
+		class="sidebar"
+		class:drop-target={dnd.overBar}
+		class:right={effectiveSide === 'right'}
+		class:bottom={effectiveSide === 'bottom'}
+		style:width={effectiveSide === 'bottom' ? undefined : `${sidebar.width}px`}
+		style:--bottom-height={`${sidebar.height}px`}
+	>
 		<div class="toolbar">
 			<button class="add-topic" onclick={onAddTopic} title="Adicionar um tópico a este ranking{shared ? ' (todos que têm o link verão)' : ''}">+ Tópico</button>
 			<DisplaySelect bind:display={ranking.display} />
 			<SizeRange bind:size={ranking.size} />
 			<div class="sidebar-actions">
-				<button
-					onclick={() => {
-						sidebar.side = sidebar.side === 'left' ? 'right' : 'left'
-						persistSidebar()
-					}}
-					title="Mudar a barra de lado"
-					aria-label="Mudar a barra de lado"
-				>
-					⇄
+				<button onclick={cycleSide} title="Mudar posição da barra{viewport.narrow ? ' (esquerda/direita/embaixo)' : ' (esquerda/direita)'}" aria-label="Mudar posição da barra">
+					{effectiveSide === 'left' ? '→' : effectiveSide === 'right' ? (viewport.narrow ? '↓' : '←') : '←'}
 				</button>
 				<button
 					onclick={() => {
@@ -165,28 +183,30 @@
 					title="Ocultar barra"
 					aria-label="Ocultar barra"
 				>
-					{sidebar.side === 'left' ? '«' : '»'}
+					{effectiveSide === 'left' ? '«' : effectiveSide === 'right' ? '»' : '▼'}
 				</button>
 			</div>
 		</div>
 
 		{#if showBar}
-			<div class="search"><SearchBox compact bind:value={query} placeholder="Buscar tópico…  ( / )" label="Buscar tópico pelo nome" count={query.trim() ? `${visible.length} de ${unplacedCount}` : `${unplacedCount} a colocar`} /></div>
-			<div class="order">
-				<select
-					bind:value={order}
-					onchange={() => order === 'random' && (seed = (Math.random() * 2 ** 31) | 0)}
-					aria-label="Ordenar tópicos"
-					title="Ordem dos tópicos nesta barra"
-				>
-					<option value="original">Ordem original</option>
-					<option value="az">Nome (A–Z)</option>
-					<option value="recent">Mais recentes</option>
-					<option value="random">Aleatória</option>
-				</select>
-				{#if order === 'random'}
-					<button onclick={() => (seed = (Math.random() * 2 ** 31) | 0)} title="Embaralhar de novo" aria-label="Embaralhar de novo">🔀</button>
-				{/if}
+			<div class="search-order">
+				<div class="search"><SearchBox compact bind:value={query} placeholder="Buscar tópico…  ( / )" label="Buscar tópico pelo nome" count={query.trim() ? `${visible.length} de ${unplacedCount}` : `${unplacedCount} a colocar`} /></div>
+				<div class="order">
+					<select
+						bind:value={order}
+						onchange={() => order === 'random' && (seed = (Math.random() * 2 ** 31) | 0)}
+						aria-label="Ordenar tópicos"
+						title="Ordem dos tópicos nesta barra"
+					>
+						<option value="original">Ordem original</option>
+						<option value="az">Nome (A–Z)</option>
+						<option value="recent">Mais recentes</option>
+						<option value="random">Aleatória</option>
+					</select>
+					{#if order === 'random'}
+						<button onclick={() => (seed = (Math.random() * 2 ** 31) | 0)} title="Embaralhar de novo" aria-label="Embaralhar de novo">🔀</button>
+					{/if}
+				</div>
 			</div>
 			{#if selectedIds.length}
 				<div class="selection">
@@ -226,7 +246,7 @@
 		{/if}
 
 		<!-- svelte-ignore a11y_no_static_element_interactions -->
-		<div class="resize-handle" onpointerdown={startResize} onpointermove={onResizeMove} onpointerup={endResize} onpointercancel={endResize}></div>
+		<div class="resize-handle" class:bottom-handle={effectiveSide === 'bottom'} onpointerdown={startResize} onpointermove={onResizeMove} onpointerup={endResize} onpointercancel={endResize}></div>
 	</aside>
 {/if}
 
@@ -247,6 +267,11 @@
 	.sidebar.right {
 		order: 2;
 	}
+	.sidebar.bottom {
+		order: 2;
+		width: 100%;
+		height: var(--bottom-height, 220px);
+	}
 	/* durante um arrasto: soltar aqui devolve o tópico à barra */
 	.sidebar.drop-target {
 		outline: 3px dashed var(--color-text);
@@ -259,49 +284,6 @@
 		color: var(--color-text);
 		font-weight: 600;
 		cursor: pointer;
-	}
-	/* celular: a barra vira uma gaveta embaixo (a largura/lado salvos são do desktop e não comem a
-	   área do módulo onde o tópico é solto). O id #left-bar continua valendo para o hit-test do arrasto. */
-	@media (max-width: 760px) {
-		.sidebar {
-			order: 2;
-			width: 100% !important;
-			height: 38dvh;
-			padding: 8px var(--gap);
-			border-top: var(--border-width) solid var(--color-accent);
-		}
-		.sidebar.right {
-			order: 2;
-		}
-		.toolbar {
-			flex-direction: row;
-			flex-wrap: wrap;
-			align-items: center;
-		}
-		.toolbar > :global(*) {
-			flex: 1 1 110px;
-		}
-		.sidebar-actions {
-			flex: 0 0 auto !important;
-		}
-		.resize-handle {
-			display: none;
-		}
-		.reopen,
-		.reopen.right {
-			flex-direction: row;
-			order: 2;
-			width: 100%;
-			height: 44px;
-			border-top: var(--border-width) solid var(--color-accent);
-		}
-		.reopen .reopen-label {
-			writing-mode: horizontal-tb;
-			flex: 1;
-		}
-		.reopen button {
-			min-width: 56px;
-		}
 	}
 	.toolbar {
 		display: flex;
@@ -322,6 +304,11 @@
 		background-color: var(--color-surface-dark);
 		color: var(--color-text);
 		cursor: pointer;
+	}
+	.search-order {
+		display: flex;
+		flex-direction: column;
+		flex-shrink: 0;
 	}
 	.search {
 		margin-bottom: var(--gap);
@@ -421,6 +408,22 @@
 		right: auto;
 		left: -7px;
 	}
+	.resize-handle.bottom-handle {
+		top: -7px;
+		right: auto;
+		left: 0;
+		width: 100%;
+		height: 14px;
+		cursor: ns-resize;
+	}
+	.resize-handle.bottom-handle::after {
+		top: 5px;
+		bottom: auto;
+		left: 0;
+		right: 0;
+		width: auto;
+		height: 4px;
+	}
 	.reopen {
 		display: flex;
 		flex-direction: column;
@@ -448,5 +451,70 @@
 	}
 	.reopen.right {
 		order: 2;
+	}
+	.reopen.bottom {
+		flex-direction: row;
+		order: 2;
+		width: 100%;
+		height: 32px;
+		border-top: var(--border-width) solid var(--color-accent);
+	}
+	.reopen.bottom .reopen-label {
+		writing-mode: horizontal-tb;
+		flex: 1;
+	}
+	/* celular: só quando a posição é "embaixo" a barra vira uma gaveta compacta (full width, altura
+	   fixa, toolbar numa linha só) — esquerda/direita usam exatamente o mesmo layout do desktop
+	   (coluna estreita, altura cheia, redimensionável), então essas regras ficam todas escopadas em
+	   .sidebar.bottom / .reopen.bottom, nunca em .sidebar/.reopen "pelados". Fica no fim da folha de
+	   estilos de propósito: regras base com a mesma especificidade (ex.: .toolbar) vêm depois da
+	   media query no documento e a sobrescreveriam se ela viesse primeiro. */
+	@media (max-width: 760px) {
+		.sidebar.bottom {
+			/* !important: sem isso, a regra .sidebar.bottom lá em cima (mesma especificidade, porém
+			   antes no documento) venceria com a altura configurada no desktop. */
+			height: 44dvh !important;
+			padding: 8px var(--gap);
+			border-top: var(--border-width) solid var(--color-accent);
+		}
+		.sidebar.bottom .toolbar {
+			flex-direction: row;
+			flex-wrap: nowrap;
+			align-items: center;
+			overflow-x: auto;
+		}
+		.sidebar.bottom .toolbar > :global(*) {
+			flex: 0 0 120px;
+		}
+		.sidebar.bottom .add-topic {
+			flex: 0 0 auto !important;
+			padding: 0 14px;
+			white-space: nowrap;
+		}
+		.sidebar.bottom .sidebar-actions {
+			flex: 0 0 auto !important;
+		}
+		.sidebar.bottom .search-order {
+			flex-direction: row;
+			gap: var(--gap);
+		}
+		.sidebar.bottom .search {
+			flex: 1;
+			min-width: 0;
+			margin-bottom: 0;
+		}
+		.sidebar.bottom .order {
+			flex: 0 0 150px;
+			margin-bottom: 0;
+		}
+		.sidebar.bottom .resize-handle {
+			display: none;
+		}
+		.reopen.bottom {
+			height: 44px;
+		}
+		.reopen.bottom button {
+			min-width: 56px;
+		}
 	}
 </style>
