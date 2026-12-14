@@ -18,9 +18,12 @@
 
 	let { workspace, showBar = true, onAddTopic, shared = false }: { workspace: Workspace; showBar?: boolean; onAddTopic: () => void; shared?: boolean } = $props()
 
-	// "embaixo" só existe no celular (ver comentário em ui-prefs.svelte.ts): em tela de computador,
-	// uma preferência salva como 'bottom' (ex.: trazida do celular) é tratada como 'left'.
-	const effectiveSide = $derived(sidebar.side === 'bottom' && !viewport.narrow ? 'left' : sidebar.side)
+	// posições são mutuamente exclusivas por tipo de tela: no celular (tela estreita) só existe
+	// "embaixo" — esquerda/direita não fazem sentido numa coluna estreita de toque — e no
+	// computador só existem esquerda/direita. Uma preferência salva que não se aplica à tela atual
+	// (ex.: "esquerda" trazido do desktop pro celular, ou "embaixo" trazido do celular pro desktop)
+	// é neutralizada aqui, sem precisar migrar nada salvo.
+	const effectiveSide = $derived(viewport.narrow ? 'bottom' : sidebar.side === 'bottom' ? 'left' : sidebar.side)
 
 	function hasPlacements(r: Ranking): r is TierRanking | QuadrantRanking | FreeRanking {
 		return r.type === 'tier' || r.type === 'quadrant' || r.type === 'free'
@@ -28,12 +31,15 @@
 
 	const ranking = $derived(workspace.state.ranking)
 	const placements = $derived(hasPlacements(ranking) ? ranking.placements : ({} as Record<string, Placement>))
+	// lista ordenada: "colocado" = está em `order`; nos outros módulos = está numa linha (place)
+	const inList = $derived(ranking.type === 'list' ? new Set(ranking.order) : null)
+	const isPlaced = (id: string) => (inList ? inList.has(id) : !!placements[id]?.place)
 
 	let query = $state('')
 	// tópicos flutuantes (pos) continuam renderizados aqui: o <li> fica no DOM da barra, mas
 	// vira position:fixed e passa a aparecer sobre o módulo onde foi solto (mesmo padrão do
 	// protótipo antigo). Só os colocados numa linha de tier (place) somem da barra.
-	const unplacedCount = $derived(ranking.topics.filter((t) => !placements[t.id]?.place).length)
+	const unplacedCount = $derived(ranking.topics.filter((t) => !isPlaced(t.id)).length)
 	// ordem da lista (só visual, não altera o ranking): original, A–Z, mais recentes (últimos adicionados primeiro) ou aleatória
 	type Order = 'original' | 'az' | 'recent' | 'random'
 	let order = $state<Order>('original')
@@ -50,7 +56,7 @@
 		if (order === 'random') return [...list].sort((a, b) => hash(a.id) - hash(b.id))
 		return list
 	}
-	const visible = $derived(sorted(ranking.topics.filter((t) => !placements[t.id]?.place && topicMatches(t, query))))
+	const visible = $derived(sorted(ranking.topics.filter((t) => !isPlaced(t.id) && topicMatches(t, query))))
 
 	// seleção múltipla: Ctrl/Cmd/Shift+clique alterna; com algo selecionado, o clique simples também.
 	// Arrastar um cartão selecionado leva todos os selecionados juntos.
@@ -69,8 +75,19 @@
 	}
 
 	function onPlace(topicId: string, p: Placement) {
-		if (!hasPlacements(ranking)) return
 		const group = selected[topicId] ? ranking.topics.map((t) => t.id).filter((id) => selected[id] && id !== topicId) : []
+		if (ranking.type === 'list') {
+			// ListModule marca cada item com data-rank = índice; o TopicCard devolve um rank
+			// fracionário entre dois vizinhos (ex.: 2.5), e o teto dele é o índice de inserção.
+			// Soltar fora da lista (flutuando) não existe aqui: o tópico só fica na barra.
+			if (p.place) {
+				const at = Math.min(Math.max(0, Math.ceil(p.place.rank)), ranking.order.length)
+				ranking.order.splice(at, 0, topicId, ...group)
+			}
+			clearSelection()
+			return
+		}
+		if (!hasPlacements(ranking)) return
 		place1(topicId, p)
 		if (group.length) {
 			if (p.place) {
@@ -96,7 +113,12 @@
 	/** Alternativa por teclado ao arrasto (só "entrar" na primeira linha faz sentido aqui: os
 	 * tópicos já colocados numa linha somem desta lista e viram cartões do próprio TierModule). */
 	function onKeyMoveFromBar(topicId: string, action: 'enter' | 'up' | 'down' | 'remove') {
-		if (action !== 'enter' || ranking.type !== 'tier' || !ranking.rows.length) return
+		if (action !== 'enter') return
+		if (ranking.type === 'list') {
+			ranking.order.push(topicId)
+			return
+		}
+		if (ranking.type !== 'tier' || !ranking.rows.length) return
 		const row = ranking.rows[0]
 		const ranksInRow = ranking.topics
 			.filter((t) => ranking.placements[t.id]?.place?.row === row.id)
@@ -132,10 +154,10 @@
 		persistSidebar()
 	}
 
-	// ciclo de posição: esquerda → direita → esquerda…; no celular ganha um 3º passo, embaixo
-	// (ver effectiveSide no topo: "embaixo" não existe em tela de computador).
+	// ciclo de posição: só existe esquerda ↔ direita (computador). No celular não há o que
+	// escolher — é sempre embaixo (ver effectiveSide) — então o botão nem aparece lá.
 	function cycleSide() {
-		sidebar.side = effectiveSide === 'left' ? 'right' : effectiveSide === 'right' ? (viewport.narrow ? 'bottom' : 'left') : 'left'
+		sidebar.side = effectiveSide === 'left' ? 'right' : 'left'
 		persistSidebar()
 	}
 </script>
@@ -168,24 +190,28 @@
 		style:--bottom-height={`${sidebar.height}px`}
 	>
 		<div class="toolbar">
-			<button class="add-topic" onclick={onAddTopic} title="Adicionar um tópico a este ranking{shared ? ' (todos que têm o link verão)' : ''}">+ Tópico</button>
+			<div class="toolbar-top">
+				<div class="sidebar-actions">
+					<button
+						onclick={() => {
+							sidebar.collapsed = true
+							persistSidebar()
+						}}
+						title="Ocultar barra"
+						aria-label="Ocultar barra"
+					>
+						{effectiveSide === 'left' ? '«' : effectiveSide === 'right' ? '»' : '▼'}
+					</button>
+					{#if !viewport.narrow}
+						<button onclick={cycleSide} title="Mudar posição da barra (esquerda/direita)" aria-label="Mudar posição da barra">
+							{effectiveSide === 'left' ? '→' : '←'}
+						</button>
+					{/if}
+				</div>
+				<button class="add-topic" onclick={onAddTopic} title="Adicionar um tópico a este ranking{shared ? ' (todos que têm o link verão)' : ''}">+ Tópico</button>
+			</div>
 			<DisplaySelect bind:display={ranking.display} />
 			<SizeRange bind:size={ranking.size} />
-			<div class="sidebar-actions">
-				<button onclick={cycleSide} title="Mudar posição da barra{viewport.narrow ? ' (esquerda/direita/embaixo)' : ' (esquerda/direita)'}" aria-label="Mudar posição da barra">
-					{effectiveSide === 'left' ? '→' : effectiveSide === 'right' ? (viewport.narrow ? '↓' : '←') : '←'}
-				</button>
-				<button
-					onclick={() => {
-						sidebar.collapsed = true
-						persistSidebar()
-					}}
-					title="Ocultar barra"
-					aria-label="Ocultar barra"
-				>
-					{effectiveSide === 'left' ? '«' : effectiveSide === 'right' ? '»' : '▼'}
-				</button>
-			</div>
 		</div>
 
 		{#if showBar}
@@ -229,7 +255,7 @@
 						frameEl={workspace.frameEl}
 						framesTick={workspace.state.frames}
 						{nextZ}
-						onKeyMove={ranking.type === 'tier' ? (action) => onKeyMoveFromBar(topic.id, action) : undefined}
+						onKeyMove={ranking.type === 'tier' || ranking.type === 'list' ? (action) => onKeyMoveFromBar(topic.id, action) : undefined}
 					/>
 				{:else}
 					<p class="empty">
@@ -277,14 +303,6 @@
 		outline: 3px dashed var(--color-text);
 		outline-offset: -6px;
 	}
-	.add-topic {
-		min-height: 34px;
-		border: 0;
-		background-color: var(--color-accent);
-		color: var(--color-text);
-		font-weight: 600;
-		cursor: pointer;
-	}
 	.toolbar {
 		display: flex;
 		flex-direction: column;
@@ -292,18 +310,59 @@
 		margin-bottom: var(--gap);
 		flex-shrink: 0;
 	}
+	/* no desktop/esquerda/direita, essa área estreita (coluna) não cabe "+ Tópico" dividindo
+	   espaço com os ícones na mesma linha — fica em coluna (linha de ícones em cima, com o
+	   "ocultar" primeiro, e o botão cheio embaixo). Só no celular-embaixo (barra larga e baixa)
+	   tudo cabe numa linha só; ver .sidebar.bottom .toolbar-top na media query. */
+	.toolbar-top {
+		display: flex;
+		flex-direction: column;
+		align-items: stretch;
+		gap: 6px;
+	}
+	.add-topic {
+		flex: 1;
+		min-width: 44px;
+		min-height: 32px;
+		padding: 0 14px;
+		border: 0;
+		border-radius: 999px;
+		background-color: var(--color-accent);
+		color: var(--color-text);
+		font-weight: 600;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		cursor: pointer;
+	}
+	.add-topic:hover:not(:disabled) {
+		filter: brightness(1.1);
+	}
+	.add-topic:active:not(:disabled) {
+		filter: brightness(0.95);
+	}
 	.sidebar-actions {
 		display: flex;
+		justify-content: space-between;
 		gap: 4px;
+		flex-shrink: 0;
 	}
 	.sidebar-actions button {
-		flex: 1;
-		min-height: 30px;
-		padding: 4px;
-		border: var(--border-width) solid var(--color-accent);
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 32px;
+		height: 32px;
+		flex-shrink: 0;
+		border: 0;
+		border-radius: 50%;
 		background-color: var(--color-surface-dark);
 		color: var(--color-text);
+		font-size: 14px;
 		cursor: pointer;
+	}
+	.sidebar-actions button:hover {
+		background-color: var(--color-accent);
 	}
 	.search-order {
 		display: flex;
@@ -314,6 +373,13 @@
 		margin-bottom: var(--gap);
 		flex-shrink: 0;
 	}
+	.search :global(.field) {
+		border-radius: 999px;
+		padding-left: 12px;
+	}
+	.search :global(.count) {
+		padding-left: 12px;
+	}
 	.order {
 		display: flex;
 		gap: 4px;
@@ -323,19 +389,27 @@
 	.order select {
 		flex: 1;
 		min-width: 0;
-		min-height: 28px;
+		min-height: 30px;
+		padding: 0 8px 0 12px;
 		border: var(--border-width) solid var(--color-accent);
+		border-radius: 999px;
 		background-color: var(--color-surface-dark);
 		color: var(--color-text);
 		font-size: 12px;
 	}
 	.order button {
-		min-height: 28px;
-		padding: 0 8px;
-		border: var(--border-width) solid var(--color-accent);
+		width: 30px;
+		height: 30px;
+		flex-shrink: 0;
+		padding: 0;
+		border: 0;
+		border-radius: 50%;
 		background-color: var(--color-surface-dark);
 		color: var(--color-text);
 		cursor: pointer;
+	}
+	.order button:hover {
+		background-color: var(--color-accent);
 	}
 	.selection {
 		display: flex;
@@ -350,11 +424,15 @@
 	}
 	.selection button {
 		min-height: 26px;
-		padding: 2px 8px;
-		border: var(--border-width) solid var(--color-accent);
+		padding: 2px 12px;
+		border: 0;
+		border-radius: 999px;
 		background-color: var(--color-surface-dark);
 		color: var(--color-text);
 		cursor: pointer;
+	}
+	.selection button:hover {
+		background-color: var(--color-accent);
 	}
 	.ul-topic {
 		display: flex;
@@ -483,20 +561,32 @@
 			align-items: center;
 			overflow-x: auto;
 		}
-		.sidebar.bottom .toolbar > :global(*) {
-			flex: 0 0 120px;
+		.sidebar.bottom .toolbar > :global(select) {
+			flex: 0 0 130px;
+		}
+		/* o slider pega o que sobrar da linha (sem buraco vazio no fim) */
+		.sidebar.bottom .toolbar > :global(input[type='range']) {
+			flex: 1 1 100px;
+			min-width: 90px;
+			margin: 0 4px;
+		}
+		.sidebar.bottom .toolbar-top {
+			flex: 0 0 auto;
+			flex-direction: row;
+			align-items: center;
 		}
 		.sidebar.bottom .add-topic {
-			flex: 0 0 auto !important;
+			min-width: 0;
 			padding: 0 14px;
-			white-space: nowrap;
 		}
 		.sidebar.bottom .sidebar-actions {
-			flex: 0 0 auto !important;
+			align-self: center;
 		}
 		.sidebar.bottom .search-order {
 			flex-direction: row;
+			align-items: flex-start;
 			gap: var(--gap);
+			margin-bottom: var(--gap);
 		}
 		.sidebar.bottom .search {
 			flex: 1;

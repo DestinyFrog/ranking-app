@@ -24,9 +24,9 @@
 
 	const sourceId = $derived(page.params.id!)
 	const rankingId = $derived(page.params.rid!)
-	// "embaixo" só existe no celular (ver Sidebar.svelte e ui-prefs.svelte.ts): fora dele, uma
-	// preferência salva como 'bottom' é tratada como 'left' para o layout da barra+módulo.
-	const sidebarEffectiveSide = $derived(sidebar.side === 'bottom' && !viewport.narrow ? 'left' : sidebar.side)
+	// mesma regra do Sidebar.svelte: no celular a barra é sempre embaixo, no computador é sempre
+	// esquerda/direita — isso decide o flex-direction do .layout logo abaixo.
+	const sidebarEffectiveSide = $derived(viewport.narrow ? 'bottom' : sidebar.side === 'bottom' ? 'left' : sidebar.side)
 
 	let workspace = $state<Workspace | null>(null)
 	let notFound = $state(false)
@@ -189,17 +189,16 @@
 		load(rankingId)
 	})
 
-	// módulos que usam a barra lateral de "não posicionados / flutuantes" (tier/quadrant/free);
-	// list e pairwise mostram todos os tópicos direto no próprio módulo.
 	const HINTS: Record<Ranking['type'], string> = {
 		tier: 'Arraste os tópicos da barra para as linhas (no celular, toque e segure). Duplo clique edita; com o teclado: foque um tópico e use Enter, ↑, ↓ e Delete. Ctrl+Z desfaz.',
 		quadrant: 'Arraste os tópicos para o plano. Duplo clique edita um tópico. Ctrl+Z desfaz.',
 		free: 'Arraste os tópicos para onde quiser no quadro. Duplo clique edita um tópico. Ctrl+Z desfaz.',
-		list: 'Arraste pela alça (ou use ↑/↓) para reordenar a lista. Ctrl+Z desfaz.',
+		list: 'Arraste os tópicos da barra para a posição certa na lista (no celular, toque e segure). Na lista, arraste pela alça ou use ↑/↓ para reordenar e × para devolver à barra. Ctrl+Z desfaz.',
 		pairwise: 'Escolha o melhor de cada par; o app só pergunta o necessário. Dá para voltar uma escolha ou pular um par.'
 	}
 
-	const showBar = $derived(workspace ? workspace.state.ranking.type === 'tier' || workspace.state.ranking.type === 'quadrant' || workspace.state.ranking.type === 'free' : true)
+	// módulos que usam a barra lateral de "não posicionados": só pairwise mostra tudo no próprio módulo
+	const showBar = $derived(workspace ? workspace.state.ranking.type !== 'pairwise' : true)
 </script>
 
 <svelte:window onpaste={onPaste} />

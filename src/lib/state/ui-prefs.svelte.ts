@@ -11,9 +11,10 @@ interface SidebarPrefs {
 }
 
 function load(): SidebarPrefs {
-	// no celular a barra começa como gaveta embaixo (mais fácil de usar numa tela estreita). 'bottom'
-	// só existe como opção no celular mesmo — em tela de computador não faz sentido (ver `viewport`
-	// e `effectiveSide` nos componentes que leem `sidebar.side`), então aqui é só o valor inicial.
+	// no celular a barra é sempre gaveta embaixo (coluna lateral não funciona bem numa tela estreita
+	// de toque) e no computador é sempre esquerda/direita (ver `viewport` e `effectiveSide` nos
+	// componentes que leem `sidebar.side` — é lá que isso é forçado, não dá pra escolher o
+	// contrário em nenhuma das duas telas). Aqui embaixo é só o valor inicial.
 	// Também começa aberta (collapsed: false) por ser mais descobrível no primeiro acesso.
 	const narrow = typeof window !== 'undefined' && window.innerWidth <= 760
 	const defaults: SidebarPrefs = { width: 190, height: 220, side: narrow ? 'bottom' : 'left', collapsed: false }
@@ -36,8 +37,8 @@ export function persistSidebar() {
 	}
 }
 
-// Tela estreita (celular) ou não — só aqui existe a opção de barra embaixo (Sidebar.svelte e
-// +page.svelte do Ranking leem isso para "neutralizar" sidebar.side === 'bottom' fora do celular).
+// Tela estreita (celular) ou não — Sidebar.svelte e +page.svelte do Ranking leem isso pra forçar
+// a posição da barra: sempre "embaixo" no celular, sempre esquerda/direita no computador.
 const narrowQuery = typeof window !== 'undefined' ? window.matchMedia('(max-width: 760px)') : null
 export const viewport = $state({ narrow: narrowQuery?.matches ?? false })
 narrowQuery?.addEventListener('change', (e) => {

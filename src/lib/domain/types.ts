@@ -137,7 +137,7 @@ export interface FreeRanking extends RankingBase {
 
 export interface ListRanking extends RankingBase {
 	type: 'list'
-	/** ordem de todos os tópicos, do topo ao fim */
+	/** ordem dos tópicos já colocados na lista, do topo ao fim; os que não estão aqui ficam na barra lateral */
 	order: string[]
 }
 
@@ -188,6 +188,6 @@ export const RANKING_TYPE_DESC: Record<RankingType, string> = {
 	tier: 'Distribua os itens em níveis (S, A, B…). O formato clássico e mais rápido.',
 	quadrant: 'Posicione cada item num plano com dois eixos opostos, como “sério ↔ engraçado”.',
 	free: 'Quadro livre: solte os itens onde quiser e desenhe linhas, setas e textos.',
-	list: 'Uma lista numerada: arraste para definir a ordem exata, do 1º ao último.',
+	list: 'Uma lista numerada: arraste os itens para a posição exata, do 1º ao último.',
 	pairwise: 'Compare dois itens por vez; o app descobre a ordem sozinho, sem você precisar decidir tudo de uma vez.'
 }

@@ -1,11 +1,12 @@
 <script lang="ts">
-	// Lista ordenada simples: drag-to-reorder do topo ao fim, sem categorias, mais botões ↑/↓ por
-	// item (alternativa rápida/acessível ao arrasto, sem precisar de precisão de ponteiro). Diferente
-	// de Tier/Quadrant/Free, aqui não existe "barra lateral de não-posicionados" nem flutuação — todos
-	// os tópicos já estão sempre na lista, só a ordem muda. Por isso usa seu próprio mecanismo de
-	// arrasto (mais simples: reordena o array `order` diretamente), em vez de TopicCard.
+	// Lista ordenada: os tópicos começam na barra lateral e entram aqui arrastando um TopicCard da
+	// barra — a <ol> é um alvo de soltura como uma linha de tier (data-row-id + data-rank = índice),
+	// e o vizinho marcado pelo TopicCard (drop-before/after) abre um espaço onde o tópico vai cair.
+	// Dentro da lista a reordenação usa um arrasto próprio (só no eixo Y, reordena `order` direto),
+	// mais botões ↑/↓ e × (devolve à barra); soltar um item da lista sobre a barra também devolve.
 	import TopicImg from '#lib/components/TopicImg.svelte'
 	import { topicEdit } from '#lib/state/ui-prefs.svelte'
+	import { dnd } from '#lib/state/dnd.svelte'
 	import type { ListRanking } from '#lib/domain/types'
 	import type { Workspace } from '#lib/state/workspace.svelte'
 
@@ -37,7 +38,7 @@
 		lastClientY = ev.clientY
 		dragY = 0
 		window.addEventListener('pointermove', onWindowPointerMove)
-		window.addEventListener('pointerup', endDrag)
+		window.addEventListener('pointerup', onWindowPointerUp)
 		window.addEventListener('pointercancel', endDrag)
 		if (rafId === null) rafId = requestAnimationFrame(autoScrollTick)
 	}
@@ -70,11 +71,24 @@
 		}
 	}
 
+	const overBar = (ev: PointerEvent) => document.elementsFromPoint(ev.clientX, ev.clientY).some((e) => e.closest('#left-bar'))
+
 	function onWindowPointerMove(ev: PointerEvent) {
 		if (!dragId) return
 		lastClientY = ev.clientY
 		dragY = ev.clientY - startY
-		checkSwap()
+		dnd.overBar = overBar(ev)
+		if (!dnd.overBar) checkSwap()
+	}
+
+	function onWindowPointerUp(ev: PointerEvent) {
+		if (dragId && overBar(ev)) remove(dragId)
+		endDrag()
+	}
+
+	function remove(id: string) {
+		const i = ranking.order.indexOf(id)
+		if (i >= 0) ranking.order.splice(i, 1)
 	}
 
 	/**
@@ -94,7 +108,7 @@
 		let delta = 0
 		if (lastClientY < rect.top + edge) delta = -maxSpeed * ((rect.top + edge - lastClientY) / edge)
 		else if (lastClientY > rect.bottom - edge) delta = maxSpeed * ((lastClientY - (rect.bottom - edge)) / edge)
-		if (delta !== 0) {
+		if (delta !== 0 && !dnd.overBar) {
 			listEl.scrollTop += delta
 			checkSwap()
 		}
@@ -104,8 +118,9 @@
 	function endDrag() {
 		dragId = null
 		dragY = 0
+		dnd.overBar = false
 		window.removeEventListener('pointermove', onWindowPointerMove)
-		window.removeEventListener('pointerup', endDrag)
+		window.removeEventListener('pointerup', onWindowPointerUp)
 		window.removeEventListener('pointercancel', endDrag)
 		if (rafId !== null) {
 			cancelAnimationFrame(rafId)
@@ -120,7 +135,7 @@
 	}
 </script>
 
-<ol class="list" bind:this={listEl}>
+<ol class="list" class:drop-target={dnd.row === 'list'} data-row-id="list" bind:this={listEl}>
 	{#each ranking.order as id, i (id)}
 		{@const t = topicById.get(id)}
 		{#if t}
@@ -128,6 +143,7 @@
 				class="item"
 				class:dragging={dragId === id}
 				data-id={id}
+				data-rank={i}
 				ondblclick={() => (topicEdit.id = id)}
 				title="Duplo clique para editar ou excluir"
 				style={dragId === id ? `transform:translateY(${dragY}px)` : ''}
@@ -158,8 +174,11 @@
 						<span class="name">{t.name}</span>
 					{/if}
 				{/if}
+				<button class="remove" onclick={() => remove(id)} aria-label="Devolver {t.name} para a barra" title="Devolver para a barra">×</button>
 			</li>
 		{/if}
+	{:else}
+		<li class="placeholder" aria-hidden="true">{dnd.active ? 'Solte aqui' : 'Arraste os tópicos da barra para cá, na posição que quiser'}</li>
 	{/each}
 </ol>
 
@@ -175,13 +194,69 @@
 		list-style: none;
 		max-width: 480px;
 	}
+	.list.drop-target {
+		outline: 3px dashed var(--color-text);
+		outline-offset: -6px;
+	}
 	.item {
+		position: relative;
 		display: flex;
 		align-items: center;
 		gap: 10px;
+		flex-shrink: 0;
 		padding: 6px 10px;
 		border: var(--border-width) solid var(--color-accent);
 		background-color: var(--color-surface-dark);
+		transition: margin 0.15s;
+	}
+	/* arrastando um tópico da barra: o vizinho marcado pelo TopicCard abre uma vaga (os itens
+	   de baixo descem) no lugar exato onde ele vai entrar */
+	.item:global(.drop-before) {
+		margin-top: 56px;
+	}
+	.item:global(.drop-after) {
+		margin-bottom: 56px;
+	}
+	.item:global(.drop-before)::before,
+	.item:global(.drop-after)::after {
+		content: '';
+		position: absolute;
+		left: 0;
+		right: 0;
+		height: 46px;
+		border: var(--border-width) dashed var(--color-accent);
+		background-color: color-mix(in srgb, var(--color-accent) 15%, transparent);
+		pointer-events: none;
+	}
+	.item:global(.drop-before)::before {
+		top: -55px;
+	}
+	.item:global(.drop-after)::after {
+		bottom: -55px;
+	}
+	.placeholder {
+		display: grid;
+		place-items: center;
+		min-height: 120px;
+		padding: var(--gap);
+		border: var(--border-width) dashed var(--color-accent);
+		opacity: 0.8;
+		text-align: center;
+	}
+	.remove {
+		flex-shrink: 0;
+		width: 26px;
+		height: 26px;
+		margin-left: auto;
+		padding: 0;
+		border: 0;
+		border-radius: 50%;
+		background: rgb(255 255 255 / 0.08);
+		color: var(--color-text);
+		cursor: pointer;
+	}
+	.remove:hover {
+		background-color: var(--color-accent);
 	}
 	.item.dragging {
 		position: relative;
