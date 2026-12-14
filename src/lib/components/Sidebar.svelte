@@ -146,7 +146,7 @@
 		}
 		const w = effectiveSide === 'left' ? ev.clientX - rect.left : rect.right - ev.clientX
 		const maxForViewport = window.innerWidth - 140
-		sidebar.width = Math.min(390, maxForViewport, Math.max(130, w))
+		sidebar.width = Math.min(maxForViewport, Math.max(130, w))
 	}
 	function endResize() {
 		if (!resizing) return
