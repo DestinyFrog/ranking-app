@@ -299,7 +299,7 @@
 			grid-template-columns: 1fr;
 			grid-template-rows: auto 1fr;
 			align-items: stretch;
-			gap: 0;
+			gap: 20px;
 			height: 100%;
 			min-height: 0;
 		}

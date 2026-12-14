@@ -21,10 +21,11 @@
 	select {
 		box-sizing: border-box;
 		width: 100%;
-		padding: 6px 2px;
+		min-height: 32px;
+		padding: 4px 8px 4px 12px;
 		background-color: var(--color-surface-dark);
 		border: var(--border-width) solid var(--color-accent);
-		border-radius: var(--radius);
+		border-radius: 999px;
 		color: var(--color-text);
 		font-size: 11px;
 		cursor: pointer;

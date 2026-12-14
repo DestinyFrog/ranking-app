@@ -157,13 +157,12 @@ export async function addTopic(sourceId: string, input: TopicInput, id?: string)
 
 /**
  * Acrescenta um Topic a um Ranking já existente (aberto, possivelmente compartilhado). Sem entrada
- * em `placements` ele aparece na barra lateral; list/pairwise precisam entrar na ordem/fila.
+ * em `placements`/`order` ele aparece na barra lateral; pairwise precisa entrar na fila.
  */
 export function addTopicToRanking(ranking: Ranking, topic: Topic): void {
 	if (ranking.topics.some((t) => t.id === topic.id)) return
 	ranking.topics.push(topic)
-	if (ranking.type === 'list') ranking.order.push(topic.id)
-	else if (ranking.type === 'pairwise') {
+	if (ranking.type === 'pairwise') {
 		ranking.sortState.pending.push(topic.id)
 		ranking.result = null // reabre a comparação para encaixar o novo tópico
 	}
@@ -298,7 +297,7 @@ export async function createRanking(sourceId: string, type: RankingType, title: 
 	} else if (type === 'free') {
 		ranking = { ...base, type: 'free', shapes: [], placements: {} } satisfies FreeRanking
 	} else if (type === 'list') {
-		ranking = { ...base, type: 'list', order: topics.map((t) => t.id) } satisfies ListRanking
+		ranking = { ...base, type: 'list', order: [] } satisfies ListRanking
 	} else {
 		ranking = {
 			...base,
