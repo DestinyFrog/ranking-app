@@ -11,7 +11,9 @@
     {
       "name": "Sagiri",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137263-I2krXFEFOHjL.png",
-      "tags": []
+      "tags": [
+        "clã yamada asaemon"
+      ]
     },
     {
       "name": "Choubei Aza",
@@ -21,7 +23,9 @@
     {
       "name": "Touma",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137261-lWhxTwLOYLpO.png",
-      "tags": []
+      "tags": [
+        "clã yamada asaemon"
+      ]
     },
     {
       "name": "Yuzuriha",
@@ -31,7 +35,9 @@
     {
       "name": "Shion",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137267-D3mKSNS6H4o8.png",
-      "tags": []
+      "tags": [
+        "clã yamada asaemon"
+      ]
     },
     {
       "name": "Nurugai",
@@ -46,52 +52,72 @@
     {
       "name": "Fuchi",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137268-veVGOk95qa87.jpg",
-      "tags": []
+      "tags": [
+        "clã yamada asaemon"
+      ]
     },
     {
       "name": "Eizen",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b151774-BYqBHZU6mWAQ.jpg",
-      "tags": []
+      "tags": [
+        "clã yamada asaemon"
+      ]
     },
     {
       "name": "Shugen",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b148752-WkhrTfWC7kC8.png",
-      "tags": []
+      "tags": [
+        "clã yamada asaemon"
+      ]
     },
     {
       "name": "Jikka",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b148756-BRSo9v4Rzds2.png",
-      "tags": []
+      "tags": [
+        "clã yamada asaemon"
+      ]
     },
     {
       "name": "Mei",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b148755-KybQKJ8BPh1Q.jpg",
-      "tags": []
+      "tags": [
+        "guru celestial"
+      ]
     },
     {
       "name": "Tenza",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137265-seGQMLb69BKV.png",
-      "tags": []
+      "tags": [
+        "clã yamada asaemon"
+      ]
     },
     {
       "name": "Senta",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137266-5BQ0RQI2SXjs.png",
-      "tags": []
+      "tags": [
+        "clã yamada asaemon"
+      ]
     },
     {
       "name": "Isuzu",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b151770-kRchCoGLzflU.png",
-      "tags": []
+      "tags": [
+        "clã yamada asaemon"
+      ]
     },
     {
       "name": "Kiyomaru",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b151776-cSAXW38xkM5B.png",
-      "tags": []
+      "tags": [
+        "clã yamada asaemon"
+      ]
     },
     {
       "name": "Rien",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b148754-YBgD5DYoerY3.jpg",
-      "tags": []
+      "tags": [
+        "guru celestial"
+      ]
     },
     {
       "name": "Yui",
@@ -101,27 +127,37 @@
     {
       "name": "Ju Fa",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b151772-SvkrizvwLicX.png",
-      "tags": []
+      "tags": [
+        "guru celestial"
+      ]
     },
     {
       "name": "Ran",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b151773-THqI74IGmHsS.png",
-      "tags": []
+      "tags": [
+        "guru celestial"
+      ]
     },
     {
       "name": "Zhu Jin",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b151775-1f264MokbLYd.jpg",
-      "tags": []
+      "tags": [
+        "guru celestial"
+      ]
     },
     {
       "name": "Tao Fa",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b151778-eaLrGLvveKGL.png",
-      "tags": []
+      "tags": [
+        "guru celestial"
+      ]
     },
     {
       "name": "Gui Fa",
       "img": "https://s4.anilist.co/file/anilistcdn/character/large/b170488-3YyeY3FGm7Sn.jpg",
-      "tags": []
+      "tags": [
+        "guru celestial"
+      ]
     },
     {
       "name": "Shija",
