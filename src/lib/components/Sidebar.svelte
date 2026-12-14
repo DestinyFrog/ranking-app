@@ -36,6 +36,7 @@
 	const isPlaced = (id: string) => (inList ? inList.has(id) : !!placements[id]?.place)
 
 	let query = $state('')
+	const floating = $derived(ranking.topics.filter((t) => !!placements[t.id]?.pos))
 	// tópicos flutuantes (pos) continuam renderizados aqui: o <li> fica no DOM da barra, mas
 	// vira position:fixed e passa a aparecer sobre o módulo onde foi solto (mesmo padrão do
 	// protótipo antigo). Só os colocados numa linha de tier (place) somem da barra.
@@ -164,6 +165,24 @@
 
 <svelte:window onkeydown={(e) => e.key === 'Escape' && selectedIds.length && clearSelection()} />
 
+{#snippet card(topic: Ranking['topics'][number])}
+	<TopicCard
+		{topic}
+		display={ranking.display}
+		placement={placements[topic.id]}
+		onPlace={(p) => onPlace(topic.id, p)}
+		onArm={() => {}}
+		selected={!!selected[topic.id]}
+		selecting={selectedIds.length > 0}
+		onToggle={() => toggle(topic.id)}
+		onEdit={() => (topicEdit.id = topic.id)}
+		frameEl={workspace.frameEl}
+		framesTick={workspace.state.frames}
+		{nextZ}
+		onKeyMove={ranking.type === 'tier' || ranking.type === 'list' ? (action) => onKeyMoveFromBar(topic.id, action) : undefined}
+	/>
+{/snippet}
+
 {#if sidebar.collapsed}
 	<div class="reopen" class:right={effectiveSide === 'right'} class:bottom={effectiveSide === 'bottom'}>
 		<button
@@ -179,6 +198,13 @@
 		<button class="reopen-label" onclick={() => { sidebar.collapsed = false; persistSidebar() }} title="Mostrar barra de tópicos" aria-label="Mostrar barra de tópicos">Tópicos</button>
 		<button onclick={onAddTopic} title="Adicionar tópico" aria-label="Adicionar tópico">+</button>
 	</div>
+	<!-- com a barra recolhida os tópicos flutuantes (pos) precisam continuar montados: são eles que
+	     desenham os cartões sobre o módulo (position:fixed) -->
+	<ul class="floating-only">
+		{#each floating as topic (topic.id)}
+			{@render card(topic)}
+		{/each}
+	</ul>
 {:else}
 	<aside
 		id="left-bar"
@@ -242,21 +268,7 @@
 			{/if}
 			<ul class="ul-topic">
 				{#each visible as topic (topic.id)}
-					<TopicCard
-						{topic}
-						display={ranking.display}
-						placement={placements[topic.id]}
-						onPlace={(p) => onPlace(topic.id, p)}
-						onArm={() => {}}
-						selected={!!selected[topic.id]}
-						selecting={selectedIds.length > 0}
-						onToggle={() => toggle(topic.id)}
-						onEdit={() => (topicEdit.id = topic.id)}
-						frameEl={workspace.frameEl}
-						framesTick={workspace.state.frames}
-						{nextZ}
-						onKeyMove={ranking.type === 'tier' || ranking.type === 'list' ? (action) => onKeyMoveFromBar(topic.id, action) : undefined}
-					/>
+					{@render card(topic)}
 				{:else}
 					<p class="empty">
 						{#if query.trim()}
@@ -450,6 +462,11 @@
 	}
 	.ul-topic :global(.topic) {
 		margin-bottom: 0;
+	}
+	.floating-only {
+		margin: 0;
+		padding: 0;
+		list-style: none;
 	}
 	.empty {
 		font-size: 12px;
