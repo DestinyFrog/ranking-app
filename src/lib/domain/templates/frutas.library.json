@@ -181,7 +181,7 @@
     {
       "name": "Pitaya",
       "img": "https://images.tcdn.com.br/img/img_prod/450860/mudas_de_pitaya_branca_estacas_5037_1_326cbd7f6e406746a4fa049f59f445aa.jpg",
-      "tags": []
+      "tags": ["fruta-do-dragão"]
     },
     {
       "name": "Maçã Verde",
@@ -211,7 +211,7 @@
     {
       "name": "Tangerina",
       "img": "https://cdn.awsli.com.br/1982/1982052/produto/138705958/607c47a354.jpg",
-      "tags": []
+      "tags": ["bergamota", "mexerica"]
     },
     {
       "name": "Goiaba",
@@ -365,7 +365,7 @@
     },
     {
       "name": "Umbu",
-      "img": "https://i0.wp.com/labcoccina.com.br/wp-content/uploads/2026/10/umbu-fruta-caatinga-labcoccina.webp?fit=1536%2C1024&ssl=1",
+      "img": "https://www.cartacapital.com.br/wp-content/uploads/2025/10/umbu-1024x683-1024x683.jpg",
       "tags": []
     },
     {
