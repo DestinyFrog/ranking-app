@@ -199,6 +199,15 @@
 
 	// módulos que usam a barra lateral de "não posicionados": só pairwise mostra tudo no próprio módulo
 	const showBar = $derived(workspace ? workspace.state.ranking.type !== 'pairwise' : true)
+
+	// tamanho dos cartões: aplicado aqui (e não no controle da barra) para valer com a barra
+	// oculta e no modo somente leitura, onde a barra nem existe
+	$effect(() => {
+		const size = workspace?.state.ranking.size
+		if (!size) return
+		document.documentElement.style.setProperty('--cell-size', `${size}px`)
+		return () => document.documentElement.style.removeProperty('--cell-size')
+	})
 </script>
 
 <svelte:window onpaste={onPaste} />
