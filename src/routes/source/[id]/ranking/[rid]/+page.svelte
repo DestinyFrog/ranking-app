@@ -8,6 +8,7 @@
 	import { downloadBlob, exportRanking, fileSlug } from '#lib/domain/transfer'
 	import { rankingToPng } from '#lib/domain/export-image'
 	import { createWorkspace, saveStatus, setupAutosave, type Workspace } from '#lib/state/workspace.svelte'
+	import { animalsFor } from '#lib/collab/animals'
 	import { sidebar, hiddenPeers, togglePeer, topicEdit, hints, dismissHint, shortcuts, viewport } from '#lib/state/ui-prefs.svelte'
 	import { history, redo, setupHistory, undo } from '#lib/state/history.svelte'
 	import { copyText, dismissToast, toast } from '#lib/state/feedback.svelte'
@@ -58,6 +59,8 @@
 	// (`$derived` só notifica quando a sala muda: trocar o objeto `ranking` por um do servidor não pode reiniciar o sync)
 	/** aberto por um link somente leitura: só mostra, não edita nem envia nada */
 	const readOnly = $derived(!!workspace?.state.ranking.share?.readonly)
+	/** animal (emoji) de cada participante, estável por id */
+	const animals = $derived(animalsFor([...new Set([...Object.keys(peers.colors), ...(peers.me ? [peers.me] : [])])]))
 	/** participantes da sala (cor própria de cada um) e quantos tópicos cada um já posicionou */
 	const participants = $derived.by(() => {
 		const ranking = workspace?.state.ranking
@@ -217,7 +220,7 @@
 		<span class="people" aria-label="Participantes deste ranking">
 			{#each participants as p (p.by)}
 				{#if p.by === peers.me}
-					<span class="avatar" style:--peer={p.color || 'gray'} title="{p.label} — {p.count} {p.count === 1 ? 'tópico posicionado' : 'tópicos posicionados'}">V</span>
+					<span class="avatar" style:--peer={p.color || 'gray'} title="{p.label} {animals[p.by] ?? ''} — {p.count} {p.count === 1 ? 'tópico posicionado' : 'tópicos posicionados'}">{animals[p.by] ?? 'V'}</span>
 				{:else}
 					<button
 						class="avatar"
@@ -225,8 +228,8 @@
 						style:--peer={p.color || 'gray'}
 						aria-pressed={!hiddenPeers[p.by]}
 						onclick={() => togglePeer(p.by)}
-						title="{p.label} — {p.count} {p.count === 1 ? 'tópico posicionado' : 'tópicos posicionados'}. Clique para {hiddenPeers[p.by] ? 'mostrar' : 'ocultar'}"
-					>{p.label.slice(-1)}</button>
+						title="{p.label} {animals[p.by] ?? ''} — {p.count} {p.count === 1 ? 'tópico posicionado' : 'tópicos posicionados'}. Clique para {hiddenPeers[p.by] ? 'mostrar' : 'ocultar'}"
+					>{animals[p.by] ?? p.label.slice(-1)}</button>
 				{/if}
 			{/each}
 		</span>
@@ -453,7 +456,7 @@
 		border-radius: 50%;
 		background-color: var(--peer);
 		color: #111;
-		font-size: 11px;
+		font-size: 13px;
 		font-weight: 700;
 	}
 	/* `header button` (acima) é mais específico que .avatar: repete tudo que ele sobrescreveria */
@@ -463,7 +466,7 @@
 		border: 2px solid var(--color-surface);
 		background-color: var(--peer);
 		color: #111;
-		font-size: 11px;
+		font-size: 13px;
 		line-height: 1;
 		cursor: pointer;
 	}
