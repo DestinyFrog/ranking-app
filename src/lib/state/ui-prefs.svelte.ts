@@ -79,3 +79,10 @@ export const topicFocus = $state<{ id: string | null }>({ id: null })
 export function toggleFocus(id: string) {
 	topicFocus.id = topicFocus.id === id ? null : id
 }
+
+/** Participantes (de uma lista compartilhada) cujas posições estão ocultas para mim. */
+export const hiddenPeers = $state<Record<string, boolean>>({})
+export function togglePeer(by: string) {
+	if (hiddenPeers[by]) delete hiddenPeers[by]
+	else hiddenPeers[by] = true
+}

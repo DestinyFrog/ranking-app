@@ -8,7 +8,7 @@
 	import { downloadBlob, exportRanking, fileSlug } from '#lib/domain/transfer'
 	import { rankingToPng } from '#lib/domain/export-image'
 	import { createWorkspace, saveStatus, setupAutosave, type Workspace } from '#lib/state/workspace.svelte'
-	import { sidebar, topicEdit, hints, dismissHint, shortcuts, viewport } from '#lib/state/ui-prefs.svelte'
+	import { sidebar, hiddenPeers, togglePeer, topicEdit, hints, dismissHint, shortcuts, viewport } from '#lib/state/ui-prefs.svelte'
 	import { history, redo, setupHistory, undo } from '#lib/state/history.svelte'
 	import { copyText, dismissToast, toast } from '#lib/state/feedback.svelte'
 	import ActionMenu from '#lib/components/ActionMenu.svelte'
@@ -216,7 +216,18 @@
 	{#if participants.length > 1}
 		<span class="people" aria-label="Participantes deste ranking">
 			{#each participants as p (p.by)}
-				<span class="avatar" style:--peer={p.color || 'gray'} title="{p.label} — {p.count} {p.count === 1 ? 'tópico posicionado' : 'tópicos posicionados'}">{p.label === 'Você' ? 'V' : p.label.slice(-1)}</span>
+				{#if p.by === peers.me}
+					<span class="avatar" style:--peer={p.color || 'gray'} title="{p.label} — {p.count} {p.count === 1 ? 'tópico posicionado' : 'tópicos posicionados'}">V</span>
+				{:else}
+					<button
+						class="avatar"
+						class:off={hiddenPeers[p.by]}
+						style:--peer={p.color || 'gray'}
+						aria-pressed={!hiddenPeers[p.by]}
+						onclick={() => togglePeer(p.by)}
+						title="{p.label} — {p.count} {p.count === 1 ? 'tópico posicionado' : 'tópicos posicionados'}. Clique para {hiddenPeers[p.by] ? 'mostrar' : 'ocultar'}"
+					>{p.label.slice(-1)}</button>
+				{/if}
 			{/each}
 		</span>
 	{/if}
@@ -433,6 +444,8 @@
 	.avatar {
 		display: grid;
 		place-items: center;
+		box-sizing: content-box;
+		flex-shrink: 0;
 		width: 22px;
 		height: 22px;
 		margin-left: -4px;
@@ -442,6 +455,25 @@
 		color: #111;
 		font-size: 11px;
 		font-weight: 700;
+	}
+	/* `header button` (acima) é mais específico que .avatar: repete tudo que ele sobrescreveria */
+	header button.avatar {
+		min-height: 0;
+		padding: 0;
+		border: 2px solid var(--color-surface);
+		background-color: var(--peer);
+		color: #111;
+		font-size: 11px;
+		line-height: 1;
+		cursor: pointer;
+	}
+	.avatar.off,
+	header button.avatar.off {
+		background-color: transparent;
+		border-color: var(--peer);
+		color: var(--color-text);
+		opacity: 0.5;
+		text-decoration: line-through;
 	}
 	.avatar:first-child {
 		margin-left: 0;

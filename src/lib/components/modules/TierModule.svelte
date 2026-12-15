@@ -1,6 +1,6 @@
 <script lang="ts">
 	import TopicCard from '../TopicCard.svelte'
-	import { topicEdit, topicFocus, toggleFocus } from '#lib/state/ui-prefs.svelte'
+	import { topicEdit, topicFocus, hiddenPeers } from '#lib/state/ui-prefs.svelte'
 	import { peers } from '#lib/collab/sync.svelte'
 	import { nameFontSize } from '#lib/domain/image'
 	import { newId } from '#lib/domain/id'
@@ -19,7 +19,7 @@
 			.filter((t) => ranking.placements[t.id]?.place?.row === rowId)
 			.sort((a, b) => ranking.placements[a.id]!.place!.rank - ranking.placements[b.id]!.place!.rank)
 
-	const others = $derived(Object.entries(peers.placements))
+	const others = $derived(Object.entries(peers.placements).filter(([by]) => !hiddenPeers[by]))
 
 	/** Posições dos outros nesta linha: só aparecem (como fantasma) quando eu não pus o tópico nela. */
 	const ghostsIn = (rowId: string) =>
@@ -252,6 +252,8 @@
 	}
 	.ghost {
 		width: var(--cell-size);
+		height: min-content; /* como o .topic: sem isso o item estica até a altura do vizinho mais alto da linha */
+		align-self: flex-start;
 		border: var(--border-width) solid var(--peer);
 		border-radius: var(--radius);
 		overflow: hidden;
