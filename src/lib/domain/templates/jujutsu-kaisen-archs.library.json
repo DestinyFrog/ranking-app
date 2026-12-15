@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Arcos de Jujutsu Kaisen",
+  "topics": [
+    {
+      "name": "Arco da Criança Amaldiçoada",
+      "img": "https://static.wikia.nocookie.net/jujutsu-kaisen/images/a/ae/Jujutsu_Kaisen_Movie_Key_Visual_3_%28Cleaned%29.png/revision/latest?cb=20211027014614",
+      "tags": []
+    },
+    {
+      "name": "Arco do Útero Amaldiçoado",
+      "img": "https://static.wikia.nocookie.net/jujutsu-kaisen/images/9/9f/Anime_Key_Visual_5.png/revision/latest?cb=20220326073726",
+      "tags": []
+    },
+    {
+      "name": "Arco Contra Mahito",
+      "img": "https://static.wikia.nocookie.net/jujutsu-kaisen/images/1/19/Anime_Key_Visual_6.png/revision/latest?cb=20220522091747",
+      "tags": []
+    },
+    {
+      "name": "Arco do Evento de Intercâmbio de Kyoto",
+      "img": "https://static.wikia.nocookie.net/jujutsu-kaisen/images/2/2f/Anime_Key_Visual_4_%28Cleaned%29.png/revision/latest?cb=20201227001241",
+      "tags": []
+    },
+    {
+      "name": "Arco das Pinturas da Morte",
+      "img": "https://static.wikia.nocookie.net/jujutsu-kaisen/images/4/44/Anime_Key_Visual_8.png/revision/latest?cb=20220821194731",
+      "tags": []
+    },
+    {
+      "name": "Arco do Passado de Gojo",
+      "img": "https://static.wikia.nocookie.net/jujutsu-kaisen/images/a/a7/Anime_Key_Visual_11.png/revision/latest?cb=20230324143605",
+      "tags": []
+    },
+    {
+      "name": "Arco do Incidente de Shibuya",
+      "img": "https://static.wikia.nocookie.net/jujutsu-kaisen/images/e/e2/Anime_Key_Visual_12.png/revision/latest?cb=20230903230129",
+      "tags": []
+    },
+    {
+      "name": "Arco do Jogo do Abate",
+      "img": "https://static.wikia.nocookie.net/jujutsu-kaisen/images/d/da/Anime_Key_Visual_20.png/revision/latest?cb=20260108210750",
+      "tags": []
+    },
+    {
+      "name": "Arco do Confronto em Shinjuku",
+      "img": "https://static.wikia.nocookie.net/jujutsu-kaisen/images/e/e6/Chapter_246_%28Cleaned%29.png/revision/latest?cb=20260101195006",
+      "tags": []
+    }
+  ]
+}

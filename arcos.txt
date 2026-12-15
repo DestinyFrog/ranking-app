@@ -1,0 +1,40 @@
+Flamengo=Clube de Regatas do Flamengo
+Palmeiras
+Cruzeiro
+Fluminense=Fluminense Football Club
+Bahia
+Athletico-PR=Club Athletico Paranaense
+Santos
+Bragantino
+Vasco da Gama=Club de Regatas Vasco da Gama
+Atlético-MG=Clube Atlético Mineiro
+São Paulo
+Corinthians=Sport Club Corinthians Paulista 
+Coritiba
+EC Vitória=Esporte Clube Vitória
+Mirassol
+Grêmio
+Botafogo
+Internacional
+Remo
+Chapecoense
+Novorizontino=Fúria Novorizontino
+Juventude=Esporte Clube Juventude
+Vila Nova=Vila Nova Futebol Clube
+Fortaleza=Fortaleza Esporte Clube
+Criciúma=Criciúma Esporte Clube
+Atlético-GO=Atlético Clube Goianiense
+CRB=Clube de Regatas Brasil
+Goiás=Goiás Esporte Clube
+Sport Recife=Sport Club do Recife
+Operário=Operário Ferroviário Esporte Clube
+São Bernardo=São Bernardo Futebol Clube
+Botafogo SP=Botafogo Futebol Clube
+Athletic=Athletic Club
+Cuiabá=Cuiabá Esporte Clube
+Náutico=Clube Náutico Capibaribe
+Ceará SC=Ceará Sporting Club
+Avaí=Avaí Futebol Clube
+Londrina=Londrina Esporte Clube
+América-MG=América Futebol Clube
+Ponte Preta=Associação Atlética Ponte Preta

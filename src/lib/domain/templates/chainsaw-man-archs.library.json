@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Arcos de Chainsaw Man",
+  "topics": [
+    {
+      "name": "Introduction Arc",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/d/d7/Denji_decides_to_finish_off_the_zombies.png/revision/latest?cb=20230613101431",
+      "tags": []
+    },
+    {
+      "name": "Bat Devil Arc",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/9/98/Denji_splits_open_the_Bat_Devil%27s_guts.png/revision/latest?cb=20221025173516",
+      "tags": []
+    },
+    {
+      "name": "Arco de Introdução",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/d/d7/Denji_decides_to_finish_off_the_zombies.png/revision/latest?cb=20230613101431",
+      "tags": []
+    },
+    {
+      "name": "Arco do Demônio Morcego",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/9/98/Denji_splits_open_the_Bat_Devil%27s_guts.png/revision/latest?cb=20221025173516",
+      "tags": []
+    },
+    {
+      "name": "Arco do Demônio da Eternidade",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/2/29/Denji_fighting_Eternity_Devil.png/revision/latest?cb=20221122180017",
+      "tags": []
+    },
+    {
+      "name": "Arco do Katana Man",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/d/d5/Denji_faces_Katana_Man.png/revision/latest?cb=20221206173651",
+      "tags": []
+    },
+    {
+      "name": "Arco da Garota Bomba",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/d/d0/Chainsaw_Man_Movie_-_Reze_Arc_Key_Visual_5.png/revision/latest?cb=20250916181346",
+      "tags": []
+    },
+    {
+      "name": "Arco dos Assassinos Internacionais",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/e/ec/Chainsaw_Man_TV_Anime_Key_Visual_2.png/revision/latest?cb=20251221082749",
+      "tags": []
+    },
+    {
+      "name": "Arco do Demônio da Arma",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/a/a6/Chainsaw_vs_Gun_Fiend.png/revision/latest?cb=20220814160038",
+      "tags": []
+    },
+    {
+      "name": "Arco do Demônio da Justiça",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/f/fb/Asa_vs_Yuko_as_Justice_Devil.png/revision/latest?cb=20240311060701",
+      "tags": []
+    },
+    {
+      "name": "Arco do Encontro com Denji",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/c/cb/Dating_Denji_arc_infobox_picture.png/revision/latest?cb=20230422111728",
+      "tags": []
+    },
+    {
+      "name": "Arco do Demônio da Queda",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/c/ce/Denji_tears_through_the_Falling_Devil.png/revision/latest?cb=20240406055739",
+      "tags": []
+    },
+    {
+      "name": "Arco da Igreja do Chainsaw Man",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/1/17/Denji_and_Miri_impale_each_other.png/revision/latest?cb=20250107002320",
+      "tags": []
+    },
+    {
+      "name": "Arco do Demônio do Envelhecimento",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/f/f5/Chainsaw_vs_Aging.png/revision/latest?cb=20250705000251",
+      "tags": []
+    },
+    {
+      "name": "Arco do Demônio da Guerra",
+      "img": "https://static.wikia.nocookie.net/chainsaw-man/images/e/e6/Pochita_and_Yoru_trade_blows.png/revision/latest?cb=20260204093738",
+      "tags": []
+    }
+  ]
+}

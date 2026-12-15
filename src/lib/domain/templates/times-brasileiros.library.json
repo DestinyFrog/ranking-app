@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Times brasileiros",
+  "topics": [
+    {
+      "name": "Flamengo",
+      "img": "https://static.wikia.nocookie.net/futebol/images/a/a0/FlamengoRJ.png/revision/latest?cb=20260517210203",
+      "tags": []
+    },
+    {
+      "name": "Palmeiras",
+      "img": "https://static.wikia.nocookie.net/futebol/images/5/5c/PalmeirasSP.png/revision/latest?cb=20260517205813",
+      "tags": []
+    },
+    {
+      "name": "Cruzeiro",
+      "img": "https://static.wikia.nocookie.net/futebol/images/7/7e/CruzeiroMG.png/revision/latest?cb=20260517212320",
+      "tags": []
+    },
+    {
+      "name": "Fluminense",
+      "img": "https://static.wikia.nocookie.net/futebol/images/4/49/FluminenseRJ.png/revision/latest?cb=20260517210350",
+      "tags": []
+    },
+    {
+      "name": "Bahia",
+      "img": "https://static.wikia.nocookie.net/futebol/images/e/e6/Escudo_Bahia.png/revision/latest?cb=20240410041207",
+      "tags": []
+    },
+    {
+      "name": "Athletico-PR",
+      "img": "https://static.wikia.nocookie.net/futebol/images/5/54/AthleticoPR.png/revision/latest?cb=20260517210719",
+      "tags": []
+    },
+    {
+      "name": "Santos",
+      "img": "https://static.wikia.nocookie.net/futebol/images/f/f4/Escudo-do-santos.png/revision/latest?cb=20140718205646",
+      "tags": []
+    },
+    {
+      "name": "Bragantino",
+      "img": "https://static.wikia.nocookie.net/futebol/images/4/49/BragantinoSP.webp/revision/latest?cb=20260130010213",
+      "tags": []
+    },
+    {
+      "name": "Vasco da Gama",
+      "img": "https://static.wikia.nocookie.net/futebol/images/7/7b/VascoRJ.png/revision/latest?cb=20260418163143",
+      "tags": []
+    },
+    {
+      "name": "Atlético-MG",
+      "img": "https://static.wikia.nocookie.net/futebol/images/2/26/Atl%C3%A9ticoMG.png/revision/latest?cb=20260127231505",
+      "tags": []
+    },
+    {
+      "name": "São Paulo",
+      "img": "https://static.wikia.nocookie.net/futebol/images/3/39/S%C3%A3o_Paulo_2005.png/revision/latest?cb=20251226203200",
+      "tags": []
+    },
+    {
+      "name": "Corinthians",
+      "img": "https://static.wikia.nocookie.net/futebol/images/a/aa/CorinthiansSP.png/revision/latest?cb=20260517213718",
+      "tags": []
+    },
+    {
+      "name": "Coritiba",
+      "img": "https://static.wikia.nocookie.net/futebol/images/c/c4/CoritibaPR.png/revision/latest?cb=20260517210908",
+      "tags": []
+    },
+    {
+      "name": "EC Vitória",
+      "img": "https://static.wikia.nocookie.net/futebol/images/d/d7/Vit%C3%B3riaBA.png/revision/latest?cb=20260208011619",
+      "tags": []
+    },
+    {
+      "name": "Mirassol",
+      "img": "https://static.wikia.nocookie.net/futebol/images/c/cc/MirassolSP.png/revision/latest?cb=20260524234431",
+      "tags": []
+    },
+    {
+      "name": "Grêmio",
+      "img": "https://static.wikia.nocookie.net/futebol/images/b/b7/Gr%C3%AAmioRS.png/revision/latest?cb=20260517212918",
+      "tags": []
+    },
+    {
+      "name": "Botafogo",
+      "img": "https://static.wikia.nocookie.net/futebol/images/f/f7/BotafogoRJ.png/revision/latest?cb=20260517211056",
+      "tags": []
+    },
+    {
+      "name": "Internacional",
+      "img": "https://static.wikia.nocookie.net/futebol/images/5/51/InternacionalRS.png/revision/latest?cb=20260517211409",
+      "tags": []
+    },
+    {
+      "name": "Remo",
+      "img": "https://static.wikia.nocookie.net/futebol/images/d/d8/RemoPA.png/revision/latest?cb=20260517214314",
+      "tags": []
+    },
+    {
+      "name": "Chapecoense",
+      "img": "https://static.wikia.nocookie.net/futebol/images/b/b6/Chapecoense.png/revision/latest?cb=20161220151034",
+      "tags": []
+    },
+    {
+      "name": "Novorizontino",
+      "img": "https://static.wikia.nocookie.net/futebol/images/e/ed/NovorizontinoSP.png/revision/latest?cb=20260519231244",
+      "tags": []
+    },
+    {
+      "name": "Juventude",
+      "img": "https://static.wikia.nocookie.net/futebol/images/3/30/JuventudeRS.png/revision/latest?cb=20260913045156",
+      "tags": []
+    },
+    {
+      "name": "Vila Nova",
+      "img": "https://static.wikia.nocookie.net/futebol/images/6/68/Vilanovafc.png/revision/latest?cb=20250617213103",
+      "tags": []
+    },
+    {
+      "name": "Fortaleza",
+      "img": "https://static.wikia.nocookie.net/futebol/images/7/74/FortalezaCE.png/revision/latest?cb=20260518003315",
+      "tags": []
+    },
+    {
+      "name": "Criciúma",
+      "img": "https://static.wikia.nocookie.net/futebol/images/d/db/Crici%C3%BAma.png/revision/latest?cb=20260518003626",
+      "tags": []
+    },
+    {
+      "name": "Atlético-GO",
+      "img": "https://static.wikia.nocookie.net/futebol/images/4/47/Atl%C3%A9ticoGO.png/revision/latest?cb=20260518004159",
+      "tags": []
+    },
+    {
+      "name": "CRB",
+      "img": "https://static.wikia.nocookie.net/futebol/images/a/a6/CRB_AL.png/revision/latest?cb=20260208011249",
+      "tags": []
+    },
+    {
+      "name": "Goiás",
+      "img": "https://static.wikia.nocookie.net/futebol/images/7/72/Goi%C3%A1s.png/revision/latest?cb=20260518004748",
+      "tags": []
+    },
+    {
+      "name": "Sport Recife",
+      "img": "https://static.wikia.nocookie.net/futebol/images/6/60/Escudo_do_Sport.png/revision/latest?cb=20240410040443",
+      "tags": []
+    },
+    {
+      "name": "Operário",
+      "img": "https://static.wikia.nocookie.net/futebol/images/b/b4/Oper%C3%A1rioFerrovi%C3%A1rio.png/revision/latest?cb=20251217023152",
+      "tags": []
+    },
+    {
+      "name": "São Bernardo",
+      "img": "https://static.wikia.nocookie.net/futebol/images/e/e2/S%C3%A3oBernardoSP.png/revision/latest?cb=20260130010756",
+      "tags": []
+    },
+    {
+      "name": "Botafogo SP",
+      "img": "https://static.wikia.nocookie.net/futebol/images/0/0f/Botafogo_Futebol_Clube.svg.png/revision/latest?cb=20260520001145",
+      "tags": []
+    },
+    {
+      "name": "Athletic",
+      "img": "https://static.wikia.nocookie.net/futebol/images/3/37/AthleticMG.png/revision/latest?cb=20260127231348",
+      "tags": []
+    },
+    {
+      "name": "Cuiabá",
+      "img": "https://static.wikia.nocookie.net/futebol/images/4/4f/Cuiab%C3%A1MT.png/revision/latest?cb=20260518004556",
+      "tags": []
+    },
+    {
+      "name": "Náutico",
+      "img": "https://static.wikia.nocookie.net/futebol/images/4/44/N%C3%A1utico.png/revision/latest?cb=20251123233717",
+      "tags": []
+    },
+    {
+      "name": "Ceará SC",
+      "img": "https://static.wikia.nocookie.net/futebol/images/b/b3/Cear%C3%A1CE.png/revision/latest?cb=20260518003006",
+      "tags": []
+    },
+    {
+      "name": "Avaí",
+      "img": "https://static.wikia.nocookie.net/futebol/images/6/6e/Ava%C3%ADSC.png/revision/latest?cb=20260519233058",
+      "tags": []
+    },
+    {
+      "name": "Londrina",
+      "img": "https://static.wikia.nocookie.net/futebol/images/8/83/LondrinaEC.png/revision/latest?cb=20251217022912",
+      "tags": []
+    },
+    {
+      "name": "América-MG",
+      "img": "https://static.wikia.nocookie.net/futebol/images/5/5a/Am%C3%A9ricaMG.png/revision/latest?cb=20260520002505",
+      "tags": []
+    },
+    {
+      "name": "Ponte Preta",
+      "img": "https://static.wikia.nocookie.net/futebol/images/c/c4/PontePretaSP.png/revision/latest?cb=20260520002153",
+      "tags": []
+    }
+  ]
+}
