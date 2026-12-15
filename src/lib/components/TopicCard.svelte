@@ -8,6 +8,8 @@
 	import { isPlaceholder, nameFontSize } from '#lib/domain/image'
 	import TopicImg from './TopicImg.svelte'
 	import { dnd } from '#lib/state/dnd.svelte'
+	import { peers } from '#lib/collab/sync.svelte'
+	import { topicFocus, toggleFocus } from '#lib/state/ui-prefs.svelte'
 	import type { Placement, Topic, TopicDisplay } from '#lib/domain/types'
 
 	let {
@@ -51,6 +53,11 @@
 		selecting?: boolean
 		onToggle?: () => void
 	} = $props()
+
+	// lista compartilhada: com um tópico em destaque, os outros ficam escurecidos
+	const shared = $derived(Object.keys(peers.placements).length > 0)
+	const dimmed = $derived(shared && !!topicFocus.id && topicFocus.id !== topic.id)
+	const focusClick = () => shared && toggleFocus(topic.id)
 
 	function onkeydown(ev: KeyboardEvent) {
 		if (!onKeyMove) return
@@ -272,6 +279,7 @@
 		if (pending && ev.type === 'pointerup') {
 			if (selecting && onToggle) onToggle()
 			else {
+				focusClick()
 				if (isPlaceholder(topic.img)) onArm()
 				registerTap()
 			}
@@ -292,6 +300,7 @@
 				onToggle()
 			} else {
 				drop(ev)
+				if (click) focusClick()
 				if (click && isPlaceholder(topic.img)) onArm()
 				if (click && ev.pointerType === 'touch') registerTap()
 			}
@@ -307,6 +316,7 @@
 	class:is-sphere={display === 'sphere'}
 	class:armed
 	class:selected
+	class:dimmed
 	class:floating={!!pos}
 	title={(agreed ? 'Todos concordam com esta linha — ' : '') + (armed
 		? `${topic.name} — cole uma imagem ou link (Ctrl+V)`
@@ -376,6 +386,15 @@
 		outline: var(--border-width) solid var(--color-text);
 		outline-offset: 1px;
 		box-shadow: 0 0 0 3px var(--color-accent);
+	}
+	.topic {
+		transition:
+			opacity 0.15s,
+			filter 0.15s;
+	}
+	.topic.dimmed {
+		opacity: 0.25;
+		filter: brightness(0.5) grayscale(0.4);
 	}
 	.topic.floating {
 		touch-action: none;

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import TopicCard from '../TopicCard.svelte'
-	import { topicEdit } from '#lib/state/ui-prefs.svelte'
+	import { topicEdit, topicFocus, toggleFocus } from '#lib/state/ui-prefs.svelte'
 	import { peers } from '#lib/collab/sync.svelte'
 	import { nameFontSize } from '#lib/domain/image'
 	import { newId } from '#lib/domain/id'
@@ -30,6 +30,8 @@
 					.map((t) => ({ t, by, rank: pl[t.id].place!.rank }))
 			)
 			.sort((a, b) => a.rank - b.rank)
+
+	const focusOn = $derived(others.length > 0 && !!topicFocus.id)
 
 	/** Todos os outros participantes colocaram o tópico na mesma linha que eu. */
 	const agreed = (topicId: string) => {
@@ -81,7 +83,10 @@
 	}
 </script>
 
-<div class="tier">
+<svelte:window onkeydown={(e) => e.key === 'Escape' && (topicFocus.id = null)} />
+
+<!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
+<div class="tier" onclick={(e) => e.target === e.currentTarget && (topicFocus.id = null)}>
 	{#each ranking.rows as row, i (row.id)}
 		<div class="row">
 			<div class="label" style:background-color={row.color}>
@@ -116,7 +121,7 @@
 					<li class="placeholder" aria-hidden="true">{dnd.active ? 'Solte aqui' : 'Arraste tópicos para esta linha'}</li>
 				{/if}
 				{#each ghostsIn(row.id) as g (g.by + g.t.id)}
-					<li class="ghost" class:sphere={ranking.display === 'sphere'} style:--peer={peers.colors[g.by] ?? 'currentColor'} title="{g.t.name} — posição de outra pessoa">
+					<li class="ghost" class:focused={focusOn && topicFocus.id === g.t.id} class:dimmed={focusOn && topicFocus.id !== g.t.id} class:sphere={ranking.display === 'sphere'} style:--peer={peers.colors[g.by] ?? 'currentColor'} title="{g.t.name} — posição de outra pessoa">
 						{#if ranking.display !== 'image' && ranking.display !== 'sphere'}<header style:font-size="{nameFontSize(g.t.name)}px"><span class="clamp">{g.t.name}</span></header>{/if}
 						{#if ranking.display !== 'name'}
 							<div class="frame" class:round={ranking.display === 'sphere'}>
@@ -253,6 +258,14 @@
 		opacity: 0.4;
 		pointer-events: none; /* imutável: só quem colocou mexe */
 		user-select: none;
+		transition: opacity 0.15s;
+	}
+	.ghost.focused {
+		opacity: 1;
+		box-shadow: 0 0 0 2px var(--peer);
+	}
+	.ghost.dimmed {
+		opacity: 0.1;
 	}
 	.ghost header {
 		padding: 4px 0;

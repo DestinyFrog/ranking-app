@@ -70,3 +70,12 @@ export function dismissHint() {
 
 /** Painel de atalhos de teclado (abre com "?"). */
 export const shortcuts = $state({ open: false })
+
+/**
+ * Tópico em destaque numa lista compartilhada: clicar num cartão mostra onde cada participante o
+ * colocou e escurece os demais. Clicar de novo (ou Esc) limpa.
+ */
+export const topicFocus = $state<{ id: string | null }>({ id: null })
+export function toggleFocus(id: string) {
+	topicFocus.id = topicFocus.id === id ? null : id
+}
