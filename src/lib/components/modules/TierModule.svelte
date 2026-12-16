@@ -1,25 +1,35 @@
 <script lang="ts">
 	import TopicCard from '../TopicCard.svelte'
+	import PeerCard from '../PeerCard.svelte'
 	import { topicEdit, topicFocus, hiddenPeers } from '#lib/state/ui-prefs.svelte'
 	import { peers } from '#lib/collab/sync.svelte'
-	import { nameFontSize } from '#lib/domain/image'
 	import { newId } from '#lib/domain/id'
-	import TopicImg from '#lib/components/TopicImg.svelte'
 	import { dnd } from '#lib/state/dnd.svelte'
 	import { undo } from '#lib/state/history.svelte'
 	import { toast } from '#lib/state/feedback.svelte'
-	import type { TierRanking } from '#lib/domain/types'
+	import type { Placement, TierRanking } from '#lib/domain/types'
 	import type { Workspace } from '#lib/state/workspace.svelte'
 
-	let { workspace }: { workspace: Workspace } = $props()
+	/**
+	 * `viewBy` (ranking compartilhado): `null` = visão unida (as minhas posições + fantasmas dos outros);
+	 * o id de uma pessoa = só a tierlist dela (a de outra pessoa é somente leitura).
+	 */
+	let { workspace, viewBy = null }: { workspace: Workspace; viewBy?: string | null } = $props()
 	const ranking = $derived(workspace.state.ranking as TierRanking)
+
+	/** vendo a tierlist de outra pessoa: as posições dela, sem nada editável */
+	const peerPl = $derived(viewBy !== null && viewBy !== peers.me ? (peers.placements[viewBy] ?? {}) : null)
 
 	const topicsIn = (rowId: string) =>
 		ranking.topics
 			.filter((t) => ranking.placements[t.id]?.place?.row === rowId)
 			.sort((a, b) => ranking.placements[a.id]!.place!.rank - ranking.placements[b.id]!.place!.rank)
 
-	const others = $derived(Object.entries(peers.placements).filter(([by]) => !hiddenPeers[by]))
+	const peerTopicsIn = (pl: Record<string, Placement>, rowId: string) =>
+		ranking.topics.filter((t) => pl[t.id]?.place?.row === rowId).sort((a, b) => pl[a.id]!.place!.rank - pl[b.id]!.place!.rank)
+
+	// numa aba individual não há fantasmas: cada um vê só a própria tierlist
+	const others = $derived(viewBy !== null ? [] : Object.entries(peers.placements).filter(([by]) => !hiddenPeers[by]))
 
 	/** Posições dos outros nesta linha: só aparecem (como fantasma) quando eu não pus o tópico nela. */
 	const ghostsIn = (rowId: string) =>
@@ -31,7 +41,15 @@
 			)
 			.sort((a, b) => a.rank - b.rank)
 
-	const focusOn = $derived(others.length > 0 && !!topicFocus.id)
+	const focusOn = $derived((others.length > 0 || !!peerPl) && !!topicFocus.id)
+
+	/** Aba de outra pessoa: onde EU coloquei o tópico, quando é numa linha diferente da dela. */
+	function diffOf(topicId: string) {
+		const mine = ranking.placements[topicId]?.place?.row
+		if (mine === peerPl?.[topicId]?.place?.row) return undefined
+		const row = ranking.rows.find((r) => r.id === mine)
+		return row ? { label: row.label || '?', color: row.color } : { label: '∅', hint: 'Você ainda não posicionou este tópico' }
+	}
 
 	/** Todos os outros participantes colocaram o tópico na mesma linha que eu. */
 	const agreed = (topicId: string) => {
@@ -83,8 +101,36 @@
 	}
 </script>
 
-<svelte:window onkeydown={(e) => e.key === 'Escape' && (topicFocus.id = null)} />
-
+{#if peerPl}
+	<!-- tierlist de outra pessoa: só leitura (as linhas não têm data-row-id, então não recebem soltura) -->
+	<!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
+	<div class="tier" onclick={(e) => !(e.target as HTMLElement).closest('.peer-card') && (topicFocus.id = null)}>
+		{#each ranking.rows as row (row.id)}
+			{@const items = peerTopicsIn(peerPl, row.id)}
+			<div class="row">
+				<div class="label" style:background-color={row.color}>
+					<span class="label-text">{row.label}</span>
+				</div>
+				<ul class="area">
+					{#each items as t (t.id)}
+						<PeerCard
+							topic={t}
+							display={ranking.display}
+							color={peers.colors[viewBy!] ?? 'currentColor'}
+							focused={focusOn && topicFocus.id === t.id}
+							dimmed={focusOn && topicFocus.id !== t.id}
+							diff={diffOf(t.id)}
+							title="{t.name} — clique para destacar"
+						/>
+					{/each}
+					{#if !items.length}
+						<li class="placeholder" aria-hidden="true">Nada nesta linha</li>
+					{/if}
+				</ul>
+			</div>
+		{/each}
+	</div>
+{:else}
 <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
 <div class="tier" onclick={(e) => e.target === e.currentTarget && (topicFocus.id = null)}>
 	{#each ranking.rows as row, i (row.id)}
@@ -121,20 +167,22 @@
 					<li class="placeholder" aria-hidden="true">{dnd.active ? 'Solte aqui' : 'Arraste tópicos para esta linha'}</li>
 				{/if}
 				{#each ghostsIn(row.id) as g (g.by + g.t.id)}
-					<li class="ghost" class:focused={focusOn && topicFocus.id === g.t.id} class:dimmed={focusOn && topicFocus.id !== g.t.id} class:sphere={ranking.display === 'sphere'} style:--peer={peers.colors[g.by] ?? 'currentColor'} title="{g.t.name} — posição de outra pessoa">
-						{#if ranking.display !== 'image' && ranking.display !== 'sphere'}<header style:font-size="{nameFontSize(g.t.name)}px"><span class="clamp">{g.t.name}</span></header>{/if}
-						{#if ranking.display !== 'name'}
-							<div class="frame" class:round={ranking.display === 'sphere'}>
-								<TopicImg topic={g.t} />
-							</div>
-						{/if}
-					</li>
+					<PeerCard
+						topic={g.t}
+						display={ranking.display}
+						color={peers.colors[g.by] ?? 'currentColor'}
+						ghost
+						focused={focusOn && topicFocus.id === g.t.id}
+						dimmed={focusOn && topicFocus.id !== g.t.id}
+						title="{g.t.name} — posição de outra pessoa"
+					/>
 				{/each}
 			</ul>
 		</div>
 	{/each}
 	<button class="add" onclick={addRow}>+ Adicionar linha</button>
 </div>
+{/if}
 
 <style>
 	.tier {
@@ -250,61 +298,10 @@
 		pointer-events: none;
 		user-select: none;
 	}
-	.ghost {
-		width: var(--cell-size);
-		height: min-content; /* como o .topic: sem isso o item estica até a altura do vizinho mais alto da linha */
-		align-self: flex-start;
-		border: var(--border-width) solid var(--peer);
-		border-radius: var(--radius);
-		overflow: hidden;
-		opacity: 0.4;
-		pointer-events: none; /* imutável: só quem colocou mexe */
-		user-select: none;
-		transition: opacity 0.15s;
-	}
-	.ghost.focused {
-		opacity: 1;
-		box-shadow: 0 0 0 2px var(--peer);
-	}
-	.ghost.dimmed {
-		opacity: 0.1;
-	}
-	.ghost header {
-		padding: 4px 0;
-		background-color: var(--color-surface-dark);
-		color: var(--color-text);
+	.label-text {
+		font: 700 20px sans-serif;
 		text-align: center;
-		font-size: 13px;
-	}
-	.ghost .clamp {
-		display: -webkit-box;
-		-webkit-box-orient: vertical;
-		-webkit-line-clamp: 2;
-		line-clamp: 2;
-		overflow: hidden;
 		overflow-wrap: anywhere;
-		line-height: 1.2;
-	}
-	.ghost .frame {
-		aspect-ratio: 3 / 4;
-		background-color: var(--color-topic-bg);
-	}
-	.ghost.sphere {
-		border: 0;
-		border-radius: 50%;
-		overflow: visible;
-	}
-	.ghost .frame.round {
-		aspect-ratio: 1 / 1;
-		border: var(--border-width) solid var(--peer);
-		border-radius: 50%;
-		overflow: hidden; /* a imagem (e o zoom/enquadramento) fica recortada no círculo */
-	}
-	.ghost :global(img) {
-		display: block;
-		width: 100%;
-		height: 100%;
-		object-fit: cover;
 	}
 	.add {
 		flex-shrink: 0;
@@ -320,7 +317,8 @@
 		.label {
 			width: 64px;
 		}
-		.label > input {
+		.label > input,
+		.label-text {
 			font-size: 14px;
 		}
 	}

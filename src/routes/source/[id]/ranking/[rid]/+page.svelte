@@ -9,7 +9,7 @@
 	import { rankingToPng } from '#lib/domain/export-image'
 	import { createWorkspace, saveStatus, setupAutosave, type Workspace } from '#lib/state/workspace.svelte'
 	import { animalsFor } from '#lib/collab/animals'
-	import { sidebar, hiddenPeers, togglePeer, topicEdit, hints, dismissHint, shortcuts, viewport } from '#lib/state/ui-prefs.svelte'
+	import { sidebar, hiddenPeers, togglePeer, topicEdit, topicFocus, hints, dismissHint, shortcuts, viewport } from '#lib/state/ui-prefs.svelte'
 	import { history, redo, setupHistory, undo } from '#lib/state/history.svelte'
 	import { copyText, dismissToast, toast } from '#lib/state/feedback.svelte'
 	import ActionMenu from '#lib/components/ActionMenu.svelte'
@@ -73,6 +73,19 @@
 		]
 	})
 	const shareRoom = $derived(workspace?.state.ranking.share?.room)
+
+	/** Aba do ranking compartilhado (tier/quadrante): `null` = todos juntos; senão, só aquela pessoa. */
+	let tierView = $state<string | null>(null)
+	const showTabs = $derived(
+		(workspace?.state.ranking.type === 'tier' || workspace?.state.ranking.type === 'quadrant') && participants.length > 1
+	)
+	// se a pessoa da aba some da sala (ou a aba deixa de existir), volta para a visão unida
+	const activeView = $derived(showTabs && participants.some((p) => p.by === tierView) ? tierView : null)
+	const activePerson = $derived(participants.find((p) => p.by === activeView))
+	$effect(() => {
+		rankingId
+		tierView = null
+	})
 	$effect(() => {
 		const ws = workspace
 		const room = shareRoom
@@ -213,7 +226,7 @@
 	})
 </script>
 
-<svelte:window onpaste={onPaste} />
+<svelte:window onpaste={onPaste} onkeydown={(e) => e.key === 'Escape' && (topicFocus.id = null)} />
 
 {#snippet people()}
 	{#if participants.length > 1}
@@ -253,7 +266,7 @@
 	{@const ranking = workspace.state.ranking}
 	<div class="layout" class:sidebar-right={sidebarEffectiveSide === 'right'} class:sidebar-bottom={sidebarEffectiveSide === 'bottom'}>
 		{#if !readOnly}
-			<Sidebar {workspace} {showBar} onAddTopic={() => ((pastedTopic = undefined), (addingTopic = true))} shared={!!ranking.share} />
+			<Sidebar {workspace} {showBar} onAddTopic={() => ((pastedTopic = undefined), (addingTopic = true))} shared={!!ranking.share} viewBy={activeView} viewLabel={activePerson?.label} />
 		{/if}
 		<main>
 			<header>
@@ -312,6 +325,20 @@
 					<button onclick={dismissHint} aria-label="Fechar dica">Entendi</button>
 				</div>
 			{/if}
+			{#if showTabs}
+				<nav class="tabs" aria-label="Ver tierlist">
+					<button class:active={activeView === null} aria-pressed={activeView === null} onclick={() => (tierView = null)} title="Suas posições e as dos outros, juntas">Todos</button>
+					{#each participants as p (p.by)}
+						<button
+							class:active={activeView === p.by}
+							aria-pressed={activeView === p.by}
+							style:--peer={p.color || 'gray'}
+							onclick={() => (tierView = p.by)}
+							title="{p.by === peers.me ? 'Só a sua tierlist' : `Tierlist de ${p.label} (somente leitura)`} — {p.count} {p.count === 1 ? 'tópico posicionado' : 'tópicos posicionados'}"
+						><span class="dot">{animals[p.by] ?? ''}</span>{p.label}</button>
+					{/each}
+				</nav>
+			{/if}
 			<div
 				class="body"
 				class:readonly={readOnly}
@@ -324,9 +351,9 @@
 				oncontextmenucapture={blockEdit}
 			>
 				{#if ranking.type === 'tier'}
-					<TierModule {workspace} />
+					<TierModule {workspace} viewBy={activeView} />
 				{:else if ranking.type === 'quadrant'}
-					<QuadrantModule {workspace} />
+					<QuadrantModule {workspace} viewBy={activeView} />
 				{:else if ranking.type === 'free'}
 					<FreeModule {workspace} />
 				{:else if ranking.type === 'list'}
@@ -487,6 +514,48 @@
 		background-color: var(--color-surface-dark);
 		font-size: 12px;
 		white-space: nowrap;
+	}
+	.tabs {
+		display: flex;
+		gap: 2px;
+		flex-shrink: 0;
+		padding: 4px var(--gap) 0;
+		overflow-x: auto;
+		background-color: var(--color-surface);
+	}
+	.tabs button {
+		display: flex;
+		align-items: center;
+		gap: 6px;
+		flex-shrink: 0;
+		min-height: 32px;
+		padding: 4px 12px;
+		border: 0;
+		border-bottom: 3px solid transparent;
+		background: transparent;
+		color: var(--color-text);
+		font-size: 13px;
+		white-space: nowrap;
+		opacity: 0.7;
+		cursor: pointer;
+	}
+	.tabs button[style] {
+		border-bottom-color: color-mix(in srgb, var(--peer) 35%, transparent);
+	}
+	.tabs button.active {
+		background-color: var(--color-surface-dark);
+		border-bottom-color: var(--peer, var(--color-accent));
+		font-weight: 600;
+		opacity: 1;
+	}
+	.tabs .dot {
+		display: grid;
+		place-items: center;
+		width: 20px;
+		height: 20px;
+		border-radius: 50%;
+		background-color: var(--peer);
+		font-size: 12px;
 	}
 	.history {
 		display: flex;

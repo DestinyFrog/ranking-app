@@ -8,6 +8,9 @@
 	import DisplaySelect from './DisplaySelect.svelte'
 	import SizeRange from './SizeRange.svelte'
 	import TopicCard from './TopicCard.svelte'
+	import PeerCard from './PeerCard.svelte'
+	import { peers } from '#lib/collab/sync.svelte'
+	import { topicFocus } from '#lib/state/ui-prefs.svelte'
 	import SearchBox from './SearchBox.svelte'
 	import { topicEdit } from '#lib/state/ui-prefs.svelte'
 	import { sidebar, persistSidebar, viewport } from '#lib/state/ui-prefs.svelte'
@@ -16,7 +19,29 @@
 	import type { Workspace } from '#lib/state/workspace.svelte'
 	import type { FreeRanking, Placement, QuadrantRanking, Ranking, TierRanking } from '#lib/domain/types'
 
-	let { workspace, showBar = true, onAddTopic, shared = false }: { workspace: Workspace; showBar?: boolean; onAddTopic: () => void; shared?: boolean } = $props()
+	let {
+		workspace,
+		showBar = true,
+		onAddTopic,
+		shared = false,
+		viewBy = null,
+		viewLabel = ''
+	}: {
+		workspace: Workspace
+		showBar?: boolean
+		onAddTopic: () => void
+		shared?: boolean
+		/** aba de um ranking compartilhado (ver TierModule): `null` = visão unida */
+		viewBy?: string | null
+		/** nome da pessoa da aba, para o texto da barra */
+		viewLabel?: string
+	} = $props()
+
+	/**
+	 * Aba de OUTRA pessoa: a barra mostra (só para ver) os tópicos que ela ainda não posicionou, e os
+	 * meus cartões flutuantes (quadrante/livre), que são desenhados por esta barra, somem.
+	 */
+	const peerPl = $derived(viewBy !== null && viewBy !== peers.me ? (peers.placements[viewBy] ?? {}) : null)
 
 	// posições são mutuamente exclusivas por tipo de tela: no celular (tela estreita) só existe
 	// "embaixo" — esquerda/direita não fazem sentido numa coluna estreita de toque — e no
@@ -58,6 +83,8 @@
 		return list
 	}
 	const visible = $derived(sorted(ranking.topics.filter((t) => !isPlaced(t.id) && topicMatches(t, query))))
+	const peerUnplaced = $derived(peerPl ? ranking.topics.filter((t) => !peerPl[t.id]?.place && !peerPl[t.id]?.pos) : [])
+	const peerVisible = $derived(sorted(peerUnplaced.filter((t) => topicMatches(t, query))))
 
 	// seleção múltipla: Ctrl/Cmd/Shift+clique alterna; com algo selecionado, o clique simples também.
 	// Arrastar um cartão selecionado leva todos os selecionados juntos.
@@ -200,11 +227,13 @@
 	</div>
 	<!-- com a barra recolhida os tópicos flutuantes (pos) precisam continuar montados: são eles que
 	     desenham os cartões sobre o módulo (position:fixed) -->
-	<ul class="floating-only">
-		{#each floating as topic (topic.id)}
-			{@render card(topic)}
-		{/each}
-	</ul>
+	{#if !peerPl}
+		<ul class="floating-only">
+			{#each floating as topic (topic.id)}
+				{@render card(topic)}
+			{/each}
+		</ul>
+	{/if}
 {:else}
 	<aside
 		id="left-bar"
@@ -242,7 +271,13 @@
 
 		{#if showBar}
 			<div class="search-order">
-				<div class="search"><SearchBox compact bind:value={query} placeholder="Buscar tópico…  ( / )" label="Buscar tópico pelo nome" count={query.trim() ? `${visible.length} de ${unplacedCount}` : `${unplacedCount} a colocar`} /></div>
+				<div class="search">
+					{#if peerPl}
+						<SearchBox compact bind:value={query} placeholder="Buscar tópico…  ( / )" label="Buscar tópico pelo nome" count={query.trim() ? `${peerVisible.length} de ${peerUnplaced.length}` : `${peerUnplaced.length} sem posição`} />
+					{:else}
+						<SearchBox compact bind:value={query} placeholder="Buscar tópico…  ( / )" label="Buscar tópico pelo nome" count={query.trim() ? `${visible.length} de ${unplacedCount}` : `${unplacedCount} a colocar`} />
+					{/if}
+				</div>
 				<div class="order">
 					<select
 						bind:value={order}
@@ -260,12 +295,30 @@
 					{/if}
 				</div>
 			</div>
-			{#if selectedIds.length}
+			{#if peerPl}
+				<p class="peer-note">Não posicionados por <strong>{viewLabel}</strong></p>
+			{:else if selectedIds.length}
 				<div class="selection">
 					<span>{selectedIds.length} selecionado{selectedIds.length > 1 ? 's' : ''} — arraste um para mover todos</span>
 					<button onclick={clearSelection}>Limpar</button>
 				</div>
 			{/if}
+			{#if peerPl}
+				<ul class="ul-topic">
+					{#each peerVisible as topic (topic.id)}
+						<PeerCard
+							{topic}
+							display={ranking.display}
+							color={peers.colors[viewBy!] ?? 'currentColor'}
+							focused={!!topicFocus.id && topicFocus.id === topic.id}
+							dimmed={!!topicFocus.id && topicFocus.id !== topic.id}
+							title="{topic.name} — clique para destacar"
+						/>
+					{:else}
+						<p class="empty">{query.trim() ? 'Nenhum tópico encontrado.' : `${viewLabel} já posicionou todos os tópicos.`}</p>
+					{/each}
+				</ul>
+			{:else}
 			<ul class="ul-topic">
 				{#each visible as topic (topic.id)}
 					{@render card(topic)}
@@ -281,6 +334,7 @@
 					</p>
 				{/each}
 			</ul>
+			{/if}
 		{/if}
 
 		<!-- svelte-ignore a11y_no_static_element_interactions -->
@@ -391,6 +445,12 @@
 	}
 	.search :global(.count) {
 		padding-left: 12px;
+	}
+	.peer-note {
+		flex-shrink: 0;
+		margin: 0 0 var(--gap);
+		font-size: 12px;
+		opacity: 0.85;
 	}
 	.order {
 		display: flex;
