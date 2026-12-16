@@ -229,11 +229,14 @@
 <svelte:window onpaste={onPaste} onkeydown={(e) => e.key === 'Escape' && (topicFocus.id = null)} />
 
 {#snippet people()}
-	{#if participants.length > 1}
+	{#if participants.length > (readOnly ? 1 : 0)}
 		<span class="people" aria-label="Participantes deste ranking">
 			{#each participants as p (p.by)}
 				{#if p.by === peers.me}
-					<span class="avatar" style:--peer={p.color || 'gray'} title="{p.label} {animals[p.by] ?? ''} — {p.count} {p.count === 1 ? 'tópico posicionado' : 'tópicos posicionados'}">{animals[p.by] ?? 'V'}</span>
+					<label class="avatar me" style:--peer={p.color || 'gray'} title="{p.label} {animals[p.by] ?? ''} — {p.count} {p.count === 1 ? 'tópico posicionado' : 'tópicos posicionados'}. Clique para mudar sua cor">
+						{animals[p.by] ?? 'V'}
+						<input type="color" value={peers.color} oninput={(e) => sync?.setColor(e.currentTarget.value)} aria-label="Sua cor neste ranking" />
+					</label>
 				{:else}
 					<button
 						class="avatar"
@@ -292,16 +295,6 @@
 					<span class="sync" data-status={sync?.info.status ?? 'connecting'} role="status" title="Ranking compartilhado: as alterações aparecem para todos que têm o link — {STATUS_LABEL[sync?.info.status ?? 'connecting']}">
 						<span class="sync-text">{STATUS_LABEL[sync?.info.status ?? 'connecting']}</span>
 					</span>
-					{#if peers.color}
-						<input
-							type="color"
-							class="mycolor"
-							value={peers.color}
-							oninput={(e) => sync?.setColor(e.currentTarget.value)}
-							title="Sua cor neste ranking: identifica você para os outros participantes"
-							aria-label="Sua cor neste ranking"
-						/>
-					{/if}
 					{@render people()}
 					<button class="primary" onclick={() => copyLink(ranking.share!.room)} title="Copiar o link de compartilhamento">Copiar link</button>
 				{:else}
@@ -601,13 +594,19 @@
 			display: none;
 		}
 	}
-	header .mycolor {
-		flex-shrink: 0;
-		width: 28px;
-		height: 28px;
+	/* seletor de cor escondido dentro do próprio círculo: clicar nele abre o seletor nativo */
+	.avatar.me {
+		position: relative;
+		cursor: pointer;
+	}
+	.avatar.me input {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
 		padding: 0;
 		border: 0;
-		background: none;
+		opacity: 0;
 		cursor: pointer;
 	}
 	header .sync {
