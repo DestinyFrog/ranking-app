@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Seleções",
+  "topics": [
+    {
+      "name": "Seleção Alemã",
+      "img": "https://static.wikia.nocookie.net/futebol/images/e/e6/DFBEagle.svg.png/revision/latest?cb=20241218231625",
+      "tags": []
+    },
+    {
+      "name": "Seleção Argelina",
+      "img": "https://static.wikia.nocookie.net/futebol/images/2/2d/Algerian_NT_%28logo%29.png/revision/latest?cb=20241218232644",
+      "tags": []
+    },
+    {
+      "name": "Seleção Argentina",
+      "img": "https://static.wikia.nocookie.net/futebol/images/d/de/Logo_da_argentina_3_estrelas.png/revision/latest?cb=20221218200557",
+      "tags": []
+    },
+    {
+      "name": "Seleção Australiana",
+      "img": "https://static.wikia.nocookie.net/futebol/images/5/5f/Australia_national_football_team_badge.svg.png/revision/latest?cb=20241218235147",
+      "tags": []
+    },
+    {
+      "name": "Seleção Belga",
+      "img": "https://static.wikia.nocookie.net/futebol/images/b/b0/Royal_Belgian_FA_logo_2019.png/revision/latest?cb=20241220213600",
+      "tags": []
+    },
+    {
+      "name": "Seleção Boliviana",
+      "img": "https://static.wikia.nocookie.net/futebol/images/c/c9/Federa%C3%A7%C3%A3o_Boliviana_de_Futebol.png/revision/latest?cb=20211229181133",
+      "tags": []
+    },
+    {
+      "name": "Seleção Brasileira",
+      "img": "https://static.wikia.nocookie.net/futebol/images/f/fe/CBF_2019.png/revision/latest?cb=20211229181016",
+      "tags": []
+    },
+    {
+      "name": "Seleção Camaronesa",
+      "img": "https://static.wikia.nocookie.net/futebol/images/3/30/Sele%C3%A7%C3%A3o_Camaronesa_de_Futebol.png/revision/latest?cb=20140611143550",
+      "tags": []
+    },
+    {
+      "name": "Seleção Canadense",
+      "img": "https://static.wikia.nocookie.net/futebol/images/7/7a/Logotipo_Sele%C3%A7%C3%A3o_Canad%C3%A1.png/revision/latest?cb=20230727190445",
+      "tags": []
+    },
+    {
+      "name": "Seleção Chilena",
+      "img": "https://static.wikia.nocookie.net/futebol/images/5/52/Sele%C3%A7%C3%A3o_Chilena_de_Futebol.png/revision/latest?cb=20140623144611",
+      "tags": []
+    },
+    {
+      "name": "Seleção Colombiana",
+      "img": "https://static.wikia.nocookie.net/futebol/images/7/74/Colombia-Logo-2023.svg.png/revision/latest?cb=20250308152721",
+      "tags": []
+    },
+    {
+      "name": "Seleção Costa-Marfinense",
+      "img": "https://static.wikia.nocookie.net/futebol/images/9/9a/Sele%C3%A7%C3%A3o_Costamarfinense_de_Futebol.png/revision/latest?cb=20140530133803",
+      "tags": []
+    },
+    {
+      "name": "Seleção Croata",
+      "img": "https://static.wikia.nocookie.net/futebol/images/b/b3/Croacias.png/revision/latest?cb=20230504182450",
+      "tags": []
+    },
+    {
+      "name": "Seleção Dinamarquesa",
+      "img": "https://static.wikia.nocookie.net/futebol/images/1/13/Sele%C3%A7%C3%A3o_Dinamarca.jpg/revision/latest?cb=20170205194141",
+      "tags": []
+    },
+    {
+      "name": "Seleção Equatoriana",
+      "img": "https://static.wikia.nocookie.net/futebol/images/b/b5/Sele%C3%A7%C3%A3o_Equatoriana.png/revision/latest?cb=20211229184731",
+      "tags": []
+    },
+    {
+      "name": "Seleção Espanhola",
+      "img": "https://static.wikia.nocookie.net/futebol/images/c/c6/Sele%C3%A7%C3%A3oEspanholadeFutebol.png/revision/latest?cb=20140613002134",
+      "tags": []
+    },
+    {
+      "name": "Seleção Estadunidense",
+      "img": "https://static.wikia.nocookie.net/futebol/images/a/aa/Sele%C3%A7%C3%A3o_Estadunidense_de_Futebol.png/revision/latest?cb=20220119172816",
+      "tags": []
+    },
+    {
+      "name": "Seleção Francesa",
+      "img": "https://static.wikia.nocookie.net/futebol/images/6/61/Fran%C3%A7a_escudo_2_estrelas.png/revision/latest?cb=20221214214911",
+      "tags": []
+    },
+    {
+      "name": "Seleção Ganesa",
+      "img": "https://static.wikia.nocookie.net/futebol/images/7/72/Sele%C3%A7%C3%A3o_Ganesa_de_Futebol.png/revision/latest?cb=20140611143323",
+      "tags": []
+    },
+    {
+      "name": "Seleção Grega",
+      "img": "https://static.wikia.nocookie.net/futebol/images/5/50/Sele%C3%A7%C3%A3o_Grega_de_Futebol.png/revision/latest?cb=20140611142544",
+      "tags": []
+    },
+    {
+      "name": "Seleção Inglesa",
+      "img": "https://static.wikia.nocookie.net/futebol/images/4/4b/Sele%C3%A7%C3%A3o_Inglesa_de_Futebol.png/revision/latest?cb=20140611142914",
+      "tags": []
+    },
+    {
+      "name": "Seleção Italiana",
+      "img": "https://static.wikia.nocookie.net/futebol/images/b/b3/Sele%C3%A7%C3%A3o_Italiana_de_Futebol.png/revision/latest?cb=20131213160622",
+      "tags": []
+    },
+    {
+      "name": "Seleção Japonesa",
+      "img": "https://static.wikia.nocookie.net/futebol/images/b/b2/Sele%C3%A7%C3%A3o_Japonesa.png/revision/latest?cb=20211229190729",
+      "tags": []
+    },
+    {
+      "name": "Seleção Mexicana",
+      "img": "https://static.wikia.nocookie.net/futebol/images/9/9f/Sele%C3%A7%C3%A3o_Mexicana_de_Futebol.png/revision/latest?cb=20140611001930",
+      "tags": []
+    },
+    {
+      "name": "Seleção Neerlandesa",
+      "img": "https://static.wikia.nocookie.net/futebol/images/5/5e/Sele%C3%A7%C3%A3o_Holandesa_de_Futebol.png/revision/latest?cb=20140611142400",
+      "tags": []
+    },
+    {
+      "name": "Seleção Neozelandesa",
+      "img": "https://upload.wikimedia.org/wikipedia/pt/d/db/New_Zealand_Football.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original",
+      "tags": []
+    },
+    {
+      "name": "Seleção Nigeriana",
+      "img": "https://static.wikia.nocookie.net/futebol/images/7/75/Nigeria.jpg/revision/latest?cb=20140715205157",
+      "tags": []
+    },
+    {
+      "name": "Seleção Norueguesa",
+      "img": "https://static.wikia.nocookie.net/futebol/images/9/97/Sele%C3%A7%C3%A3o_Norueguesa_de_Futebol_Logo.png/revision/latest?cb=20230425193033",
+      "tags": []
+    },
+    {
+      "name": "Seleção Paraguaia",
+      "img": "https://static.wikia.nocookie.net/futebol/images/8/8a/Associa%C3%A7%C3%A3o_Paraguaia_de_Futebol.png/revision/latest?cb=20220402002926",
+      "tags": []
+    },
+    {
+      "name": "Seleção Peruana",
+      "img": "https://static.wikia.nocookie.net/futebol/images/c/c1/Federa%C3%A7%C3%A3o_Peruana_de_Futebol.png/revision/latest?cb=20220402002943",
+      "tags": []
+    },
+    {
+      "name": "Seleção Polonesa",
+      "img": "https://static.wikia.nocookie.net/futebol/images/7/70/Emblema_da_Pol%C3%B4nia.png/revision/latest?cb=20240303015319",
+      "tags": []
+    },
+    {
+      "name": "Seleção Portuguesa",
+      "img": "https://static.wikia.nocookie.net/futebol/images/7/75/Portugal_FPF.png/revision/latest?cb=20131218195538",
+      "tags": []
+    },
+    {
+      "name": "Seleção Russa",
+      "img": "https://static.wikia.nocookie.net/futebol/images/4/44/Sele%C3%A7%C3%A3o_Russa_de_Futebol.png/revision/latest?cb=20140618020427",
+      "tags": []
+    },
+    {
+      "name": "Seleção Saudita",
+      "img": "https://static.wikia.nocookie.net/futebol/images/a/a3/Emblema_da_Ar%C3%A1bia_Saudita.png/revision/latest?cb=20240303020718",
+      "tags": []
+    },
+    {
+      "name": "Seleção Senegalesa",
+      "img": "https://static.wikia.nocookie.net/futebol/images/4/41/Senegalese_Football_Federation_logo.png/revision/latest?cb=20241225232937",
+      "tags": []
+    },
+    {
+      "name": "Seleção Suíça",
+      "img": "https://static.wikia.nocookie.net/futebol/images/1/19/Sele%C3%A7%C3%A3o_Su%C3%AD%C3%A7a_de_Futebol.png/revision/latest?cb=20140610204428",
+      "tags": []
+    },
+    {
+      "name": "Seleção Tunisiana",
+      "img": "https://static.wikia.nocookie.net/futebol/images/8/8f/Emblema_da_Tun%C3%ADsia.png/revision/latest?cb=20240320230825",
+      "tags": []
+    },
+    {
+      "name": "Seleção Turca",
+      "img": "https://static.wikia.nocookie.net/futebol/images/5/5d/Sele%C3%A7%C3%A3o_Turca.png/revision/latest?cb=20241223160850",
+      "tags": []
+    },
+    {
+      "name": "Seleção Uruguaia",
+      "img": "https://static.wikia.nocookie.net/futebol/images/2/29/Uruguai_Escudo.png/revision/latest?cb=20211229181905",
+      "tags": []
+    },
+    {
+      "name": "Seleção Venezuelana",
+      "img": "https://static.wikia.nocookie.net/futebol/images/c/cf/Sele%C3%A7%C3%A3o_Venezuelana.png/revision/latest?cb=20211229173237",
+      "tags": []
+    }
+  ]
+}
