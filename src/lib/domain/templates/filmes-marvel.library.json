@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Filmes da Marvel",
+  "topics": [
+    {
+      "name": "Homem de Ferro",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/cb/Stark_Ultimato.jpg/revision/latest?cb=20211230004015&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Homem de Ferro 2",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/cb/Iron_Man_2_Official_Poster.jpg/revision/latest?cb=20150617214351&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Homem de Ferro 3",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/a/ac/Iron_Man_3_IMAX_poster.webp/revision/latest?cb=20220605191000&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "O Incrível Hulk",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/1/1b/The_Incredible_Hulk.jpg/revision/latest?cb=20150522003504&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Thor",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/00/Thor_LT.jpg/revision/latest?cb=20220624122815&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Capitão América: O Primeiro Vingador",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/8/81/CaptainAmericaTheFirstAvengerComicConPoster.jpg/revision/latest?cb=20150620141910&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Os Vingadores",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/d/d0/Theavengersnewposter.jpg/revision/latest?cb=20150705230227&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Thor: O Mundo Sombrio",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/c9/Thor_TDW_poster.webp/revision/latest?cb=20220526002110&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Capitão América: O Soldado Invernal",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/2/2e/Capit%C3%A3o_Am%C3%A9rica_2_O_Soldado_Invernal_Poster_Nacional.jpg/revision/latest?cb=20181223202343&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Guardiões da Galáxia",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/f/f8/GuardiansoftheGalaxyTheatricalPoster.jpg/revision/latest?cb=20150920155744&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Vingadores: Era de Ultron",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/cb/Era_de_Ultron.jpg/revision/latest?cb=20190511204056&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Homem-Formiga",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/1/19/Ant-Man-Quantumania-Infobox.png/revision/latest?cb=20230121232418&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Capitão América: Guerra Civil",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/8/82/Capit%C3%A3o_Am%C3%A9rica_Guerra_Civil_Poster_Final.jpg/revision/latest?cb=20181216002110&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Doutor Estranho",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/b/b1/Doctor_Strange_MoM_Profile.jpg/revision/latest?cb=20240725003027&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Guardiões da Galáxia Vol. 2",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/9/92/Guardi%C3%B5es_da_Gal%C3%A1xia_Vol._2_Poster_Nacional.jpg/revision/latest?cb=20181217023020&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Homem-Aranha: De Volta ao Lar",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/5/5c/Homem-Aranha_De_Volta_ao_Lar_Poster_Nacional.jpg/revision/latest?cb=20181218175117&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Thor: Ragnarok",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/78/Thor_Ragnarok_Poster_Nacional.jpg/revision/latest?cb=20181220030252&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Pantera Negra",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/1/19/Pantera_Negra_Poster_Nacional.jpg/revision/latest?cb=20181221200638&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Vingadores: Guerra Infinita",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/5/53/Vingadores_Guerra_Infinita_Poster.jpg/revision/latest?cb=20181027160942&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Homem-Formiga e a Vespa",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/cb/Homem-Formiga_e_a_Vespa_Poster.jpg/revision/latest?cb=20181222144129&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Capitã Marvel",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/8/82/Capit%C3%A3_Marvel_Poster_Internacional.jpg/revision/latest?cb=20190207003054&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Vingadores: Ultimato",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/b/b7/Images.jpg/revision/latest?cb=20190505233213&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Homem-Aranha: Longe de Casa",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/5/5b/Poster.jpg/revision/latest?cb=20190624192923&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Viúva Negra",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/3/38/Nat_BW.jpg/revision/latest?cb=20211229224720&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Shang-Chi e a Lenda dos Dez Anéis",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/6/6c/Shang-Chi_e_a_Lenda_dos_Dez_An%C3%A9is_-_P%C3%B4ster_Nacional_-_02.jpg/revision/latest?cb=20211126044951&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Eternos",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/8/8f/Eternos_-_P%C3%B4ster_Nacional.jpg/revision/latest?cb=20211126000513&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Homem-Aranha: Sem Volta Para Casa",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/3/38/Homem-Aranha_-_Sem_Volta_Para_Casa_-_P%C3%B4ster_Nacional_-_03.jpg/revision/latest?cb=20211127230334&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Doutor Estranho no Multiverso da Loucura",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/a/a9/Doutor_Estranho_no_Multiverso_da_Loucura_-_P%C3%B4ster_Nacional_-_02.jpg/revision/latest?cb=20220620041205&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Thor: Amor e Trovão",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/a/ad/Thor_-_Amor_e_Trov%C3%A3o_-_P%C3%B4ster_Nacional.jpg/revision/latest?cb=20220622041233&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Pantera Negra: Wakanda Para Sempre",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/4/43/Pantera_Negra_-_Wakanda_Para_Sempre_-_P%C3%B4ster_Nacional.jpg/revision/latest?cb=20221003232511&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Homem-Formiga e a Vespa: Quantumania",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/78/Homem-Formiga_e_a_Vespa_-_Quantumania_-_P%C3%B4ster_Nacional_-_02.jpg/revision/latest?cb=20230111000439&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Guardiões da Galáxia Vol. 3",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/9/99/Guardi%C3%B5es_da_Gal%C3%A1xia_-_Volume_3_-_P%C3%B4ster_Nacional.jpg/revision/latest?cb=20230216231101&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "As Marvels",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/e2/As_Marvels_-_P%C3%B4ster_Nacional.jpg/revision/latest?cb=20230722004441&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Deadpool & Wolverine",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/ef/Deadpool_e_Wolverine_-_P%C3%B4ster_Oficial_Nacional.jpg/revision/latest?cb=20240609011717&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Capitão América: Admirável Mundo Novo",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/1/19/Capit%C3%A3o_Am%C3%A9rica_-_Admir%C3%A1vel_Mundo_Novo_-_P%C3%B4ster_Final_Nacional.jpg/revision/latest?cb=20250114230714&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Thunderbolts*",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/b/b6/Thunderbolts_-_P%C3%B4ster_Oficial_Nacional.jpg/revision/latest?cb=20250413004637&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Quarteto Fantástico: Primeiros Passos",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/1/12/Quarteto_Fant%C3%A1stico_-_Primeiros_Passos_-_P%C3%B4ster_Oficial_Nacional.jpg/revision/latest?cb=20250707232357&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Homem-Aranha: Um Novo Dia",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/d/df/Homem-Aranha_-_Um_Novo_Dia_-_P%C3%B4ster_Nacional_2.jpg/revision/latest?cb=20260712230501&path-prefix=pt",
+      "tags": []
+    }
+  ]
+}

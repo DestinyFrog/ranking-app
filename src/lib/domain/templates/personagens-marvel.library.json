@@ -1,0 +1,957 @@
+{
+  "version": 1,
+  "kind": "library",
+  "title": "Personagens da Marvel",
+  "topics": [
+    {
+      "name": "Abominável",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/2/22/Emil_Blonsky_in_She-Hulk.jpg/revision/latest?cb=20220827042214&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Abraham Erskine",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/b/be/Doutor_Abraham_Erskine.webp/revision/latest?cb=20220701121247&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Abutre",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/cf/Abutre_HC.jpg/revision/latest?cb=20211231041702&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Agatha Harkness",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/a/a5/Agatha_Harkness_Infobox.jpg/revision/latest?cb=20241002004547&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Agente Americano",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/b/ba/U.S._Agent_Infobox.png/revision/latest?cb=20260124002220&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Ajak",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/f/fb/Ajak_Character_Poster.jpg/revision/latest?cb=20220814020601&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Aldrich Killian",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/02/Aldrich_Killian.jpg/revision/latest?cb=20220708232335&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Alexander Pierce",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/73/Alexander_Pierce.webp/revision/latest?cb=20220704150739&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Alice Wu-Gulliver",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/8/82/Alice.png/revision/latest?cb=20241002005314&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "America Chavez",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/a/a8/America_Chavez.png/revision/latest?cb=20240725002947&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Ammit",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/d/dc/Ammit.png/revision/latest?cb=20220915231147&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Anciã",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/4/46/DS_Ancient_One_Poster_cropped.png/revision/latest?cb=20220709232551&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Aneka",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/d/dc/Aneka.png/revision/latest?cb=20221107005357&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Ares",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/75/Ares_Monumento.jpg/revision/latest?cb=20220709182513&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Arishem, o Juiz",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/7e/Arishem.png/revision/latest?cb=20220716173407&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Arnim Zola",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/6/67/Arnim_Zola.png/revision/latest?cb=20220707235119&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Arthur Harrow",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/2/24/Arthur_Harrow_Promo.png/revision/latest?cb=20220715211859&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Att-Lass",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/6/60/Att-Lass.jpg/revision/latest?cb=20220709142147&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Augustus Pugliese",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/2/22/Augustus_Pugliese.png/revision/latest?cb=20220904005017&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Avatar de Hórus",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/04/Avatar_de_H%C3%B3rus.png/revision/latest?cb=20220709171855&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Avatar de Ísis",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/1/1f/Avatar_de_%C3%8Dsis.png/revision/latest?cb=20220709171903&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Avó de Peter Quill",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/08/Av%C3%B4_de_Peter_Quill.png/revision/latest?cb=20220709005728&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Avô de Peter Quill",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/08/Av%C3%B4_de_Peter_Quill.png/revision/latest?cb=20220709005728&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Ayo",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/8/87/Ayo_TF%26TWS_Profile.jpg/revision/latest?cb=20220808035954&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "B'sso",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/77/B%27sso.png/revision/latest?cb=20220709154643&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Biff",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/6/62/Biff.png/revision/latest?cb=20220709180859&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Bill Raio Beta",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/5/56/Monumento_Bill_Raio_Beta.jpg/revision/latest?cb=20220709180037&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Bron-Char",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/3/3b/Bron-Char_%28Infobox_-_002%29.jpg/revision/latest?cb=20221122035236&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Bruno Carrelli",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/9/9b/Bruno_Carrelli.png/revision/latest?cb=20220924003552&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Capitã Marvel",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/8/82/Capit%C3%A3_Marvel_Poster_Internacional.jpg/revision/latest?cb=20190207003054&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Capitão América",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/02/Sam_Wilson_Infobox.jpg/revision/latest?cb=20250128211610&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Capitão América (Ator)",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/5/53/Capit%C3%A3o_Am%C3%A9rica_%28Ator%29.png/revision/latest?cb=20220709155518&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Capitão Kree",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/3/35/Capit%C3%A3o_Kree.jpg/revision/latest?cb=20220709170612&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Cassandra Nova",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/a/ac/Cassandra_Nova.png/revision/latest?cb=20240724211054&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Cassie Lang",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/4/4b/Cassie_Lang_Infobox.jpg/revision/latest?cb=20230121233336&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Cavaleiro da Lua",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/08/Moon_Knight_Title_Card.png/revision/latest?cb=20220715210720&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Caveira Vermelha",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/1/11/Caveira_Vermelha_Vormir.png/revision/latest?cb=20220707225140&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Chester Phillips",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/02/Chester_Phillips.png/revision/latest?cb=20220707222806&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Chicote Negro",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/d/df/Chicote_Negro.png/revision/latest?cb=20220708230709&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Christine Everhart",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/03/Christine_Everhart_Vanity_Fair.png/revision/latest?cb=20220708225807&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Christine Palmer",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/4/4f/Christine_Palmer_in_DSitMoM.jpg/revision/latest?cb=20220628040119&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Chthon",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/7e/Est%C3%A1tua_de_Wundagore.png/revision/latest?cb=20220709183854&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Cientista da HIDRA",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/03/M%C3%A9dico_da_HIDRA.png/revision/latest?cb=20220709173402&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Clea",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/79/Clea.jpg/revision/latest?cb=20220628041440&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Colecionador",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/ea/Colecionador.jpg/revision/latest?cb=20220709004310&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Coração de Ferro",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/b/bf/RiriWilliaws_solo_posters_BPWK.jpg/revision/latest?cb=20221105032735&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Cosmo",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/8/80/Cosmo_Vol3_Infobox.jpg/revision/latest?cb=20230501224907&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Dane Whitman",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/2/2e/Black_Knight_Character_Poster.jpg/revision/latest?cb=20220716183149&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Daniel Drumm",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/a/a3/Daniel_Drumm.png/revision/latest?cb=20220709154649&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Darcy Lewis",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/78/Darcy_WV.jpg/revision/latest?cb=20220706124341&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Deadpool",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/ef/Deadpool_e_Wolverine_-_P%C3%B4ster_Oficial_Nacional.jpg/revision/latest?cb=20240609011717&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Demolidor",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/d/d7/Daredevil_Infobox.jpg/revision/latest?cb=20250328233921&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Dentes-de-Sabre",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/5/59/Sabretooth.png/revision/latest?cb=20240725004909&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Dinah Madani",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/75/DMadaniPromoPic.jpg/revision/latest?cb=20220715190227&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Dogpool",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/f/f0/Dogpool.png/revision/latest?cb=20240724012931&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Donny Blaze",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/05/Donny_Blaze_-_Infobox.jpg/revision/latest?cb=20220911171836&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Doug",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/e0/Doug_Ragnarok.png/revision/latest?cb=20220709180710&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Doutor Estranho",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/b/b1/Doctor_Strange_MoM_Profile.jpg/revision/latest?cb=20240725003027&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Doutor Kree",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/c1/Doutor_Kree.png/revision/latest?cb=20220709170637&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Doutor Octopus",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/a/a1/Otto_Octavius.jpg/revision/latest?cb=20220108154703&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Druig",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/6/6d/Druig_Character_Poster.jpg/revision/latest?cb=20220717225150&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Duende",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/d/d8/Sprite_Character_Poster.jpg/revision/latest?cb=20220717020445&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Duende Verde",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/2/2a/Duende_Verde.jpg/revision/latest?cb=20220108154545&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Dum Dum Dugan",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/2/26/Dum_Dum_Dugan.png/revision/latest?cb=20220707235337&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Eco",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/c2/Echo_Character_Poster.jpg/revision/latest?cb=20220712193259&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Eddie Brock",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/4/43/Eddie_Brock.jpg/revision/latest?cb=20220104235814&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Ego",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/06/Ego_Profile%281%29.png/revision/latest?cb=20220711204606&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Electro",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/72/Electro.jpg/revision/latest?cb=20220108154647&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Eli Bradley",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/f/fd/Eli_Bradley_Headshot.png/revision/latest?cb=20220628035135&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Ellen Brandt",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/b/b0/Ellen_Brandt.jpg/revision/latest?cb=20220708233529&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Embaixador Kree",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/e1/Embaixador_Kree.png/revision/latest?cb=20220709170710&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Entropia",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/c9/Entropia_Escultura.jpg/revision/latest?cb=20220709184423&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Eric Savin",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/b/bd/Eric_Savin.jpg/revision/latest?cb=20220708233722&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Erik Killmonger",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/8/83/Killmonger.jpg/revision/latest?cb=20220709010806&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Erik Selvig",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/2/23/Erik_Selvig.jpg/revision/latest?cb=20220708011948&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Escaravelho Escarlate",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/4/4a/Escaravelho_Escarlate.webp/revision/latest?cb=20220624122228&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Everett Ross",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/ef/Everett_Ross_Secret_Invasion.png/revision/latest?cb=20230621034323&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Fandral",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/cd/Fandral_%28Ator_Asgardiano%29.jpg/revision/latest?cb=20220709161551&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Fandral (Ator Asgardiano)",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/cd/Fandral_%28Ator_Asgardiano%29.jpg/revision/latest?cb=20220709161551&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Fantasma",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/4/4f/Ghost_Infobox.jpg/revision/latest?cb=20260124002945&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Fauce de Ébano",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/c0/Ebony_Maw_displeased.jpg/revision/latest?cb=20220807233046&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Fitzgibbon",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/4/44/Fitzgibbon.png/revision/latest?cb=20220709010220&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Frigga",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/e8/Frigga.png/revision/latest?cb=20220708222043&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "G'iah",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/08/Talos%27_Daughter.png/revision/latest?cb=20230621035514&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Gabe Jones",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/8/80/Gabe_Jones.jpg/revision/latest?cb=20220708000514&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Gamora",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/a/a9/Gamora_Gotg_Textless_Poster.jpg/revision/latest?cb=20190813174220&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Gavião Arqueiro",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/b/bb/Clint_Hawkeye.jpg/revision/latest?cb=20211229222209&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Gavião Arqueiro (Ator)",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/a/a4/Gavi%C3%A3o_Arqueiro_%28Ator%29.png/revision/latest?cb=20220709160047&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Gilgamesh",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/07/Gilgamesh_Character_Poster.jpg/revision/latest?cb=20220818195428&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Gorr, o Carniceiro dos Deuses",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/6/65/Gorr.webp/revision/latest?cb=20220628145926&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Gravik",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/5/58/Gravik_Infobox.png/revision/latest?cb=20230621041005&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Grem",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/5/50/Grem.png/revision/latest?cb=20220709154601&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Grão-Mestre",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/a/a2/Gr%C3%A3o-Mestre.jpg/revision/latest?cb=20220709175338&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Guang Bo",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/4/4c/Guang_Bo.png/revision/latest?cb=20220709151151&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Guardião Vermelho",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/a/a0/Red_Guardian_Infobox.jpg/revision/latest?cb=20260124000638&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Guerreiro Kree",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/d/d2/Guerreiro_Kree.png/revision/latest?cb=20220709170801&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Hajo",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/b/b3/Hajo.png/revision/latest?cb=20220709181313&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Hank Pym",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/0e/Hank_Pym_Quantumania.jpg/revision/latest?cb=20230215013601&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Happy Hogan",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/8/86/Happy_Hogan.jpg/revision/latest?cb=20211228211057&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Harley Keener",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/c2/Harley_Keener.png/revision/latest?cb=20220708234742&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Heimdall",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/1/18/Heimdall.jpg/revision/latest?cb=20220708014726&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Hela (Atriz Asgardiana)",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/3/34/Hela_%28Atriz_Asgardiana%29.png/revision/latest?cb=20220709174540&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Helen (Viúva)",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/e0/Helen_%28Vi%C3%BAva%29.png/revision/latest?cb=20220709145103&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Hogun",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/e0/Hogun_%28Ator_Asgardiano%29.jpg/revision/latest?cb=20220709161600&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Hogun (Ator Asgardiano)",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/e0/Hogun_%28Ator_Asgardiano%29.jpg/revision/latest?cb=20220709161600&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Homem Brócolis",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/f/f7/Broccoli_Man.png/revision/latest?cb=20230416222350&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Homem de Ferro",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/cb/Stark_Ultimato.jpg/revision/latest?cb=20211230004015&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Homem de Ferro (Ator)",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/5/5e/Homem_de_Ferro_%28Ator%29.png/revision/latest?cb=20220709160053&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Homem-Aranha",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/4/48/Spider-Man_No_Way_Home_poster_011_Textless.jpg/revision/latest?cb=20220513060242&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Homem-Areia",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/c7/Homem-Areia.jpg/revision/latest?cb=20220108153055&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Homem-Formiga (Ator)",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/6/6a/Homem-Formiga_%28Ator%29.png/revision/latest?cb=20220709155524&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Howard Stark",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/3/31/Howard_Stark.png/revision/latest?cb=20211229024802&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Howard, o Pato",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/3/34/Image.png/revision/latest?cb=20190506032715&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Hulk",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/79/Hulk_in_the_She-Hulk_series_-_Infobox.jpg/revision/latest?cb=20220821043718&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Hulk (Ator)",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/75/Hulk_%28Ator%29.png/revision/latest?cb=20220709160104&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Hórus",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/4/49/Horus.png/revision/latest?cb=20220916045337&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Ikaris",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/9/9b/Ikaris_Character_Poster.jpg/revision/latest?cb=20220714040041&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Infinito",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/02/Infinito_Escultura.jpg/revision/latest?cb=20220709184759&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Informante de Vigia",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/9/9e/Stan.png/revision/latest?cb=20220111234752&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Inteligência Suprema",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/3/3f/Intelig%C3%AAncia_Suprema.png/revision/latest?cb=20220709141251&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Jane Foster",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/4/43/Jane_LT.jpg/revision/latest?cb=20220624122828&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Jane Foster (Atriz Asgardiana)",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/b/b1/Jane_Foster_%28Atriz_Asgardiana%29.jpg/revision/latest?cb=20220709162103&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Jennifer Kale",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/9/95/Jennifer_Kale.png/revision/latest?cb=20241002005429&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Jentorra",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/7d/Jentorra.jpg/revision/latest?cb=20230416223614&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Jimmy Woo",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/ee/Jimmy_Woo_-_WandaVision.jpg/revision/latest?cb=20220803173237&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Justiceiro",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/1/1c/Punisher_Infobox.png/revision/latest?cb=20250329000142&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Kang, o Conquistador",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/3/30/Kang_Quantumania_Poster.jpg/revision/latest?cb=20230124002410&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Kate Bishop",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/3/31/Kate_Bishop_Character_Poster.jpg/revision/latest?cb=20220628042411&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Katy Chen",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/05/Katy_Chen.jpg/revision/latest?cb=20220709153521&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Khonshu",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/0a/Khonshu.png/revision/latest?cb=20220715213753&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Kingo",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/2/25/Kingo_Character_Poster.jpg/revision/latest?cb=20220716174957&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Korath, O Perseguidor",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/6/6b/Korath_Perseguidor.jpg/revision/latest?cb=20220709003956&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Korg",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/a/a9/Korg.webp/revision/latest?cb=20220628145911&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Kraglin Obfonteri",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/b/b5/Kraglin_Infobox.jpg/revision/latest?cb=20230501234629&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Krylar",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/9/9c/Krylar.jpg/revision/latest?cb=20230211012554&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Kurse",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/2/2a/Kurse.png/revision/latest?cb=20220708224739&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Lagarto",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/f/f4/Lagarto.jpg/revision/latest?cb=20220108154723&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Laufey",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/a/a5/Laufey.jpg/revision/latest?cb=20220708013420&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Lilia Calderu",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/ca/Lilia_Calderu.png/revision/latest?cb=20241002005500&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Lobisomem na Noite",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/3/33/Lobisomem_na_Noite_-_P%C3%B4ster_Nacional.jpg/revision/latest?cb=20220910224931&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Loki (Ator Asgardiano)",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/2/22/Loki_%28Ator_Asgardiano%29.png/revision/latest?cb=20220709160908&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Luke Cage",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/a/a5/Luke_Cage_S1_Title_Card.png/revision/latest?cb=20220710034625&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Luke Jacobson",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/6/61/Luke_Jacobson.jpg/revision/latest?cb=20220922004529&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Lulu",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/2/25/Lulu.jpg/revision/latest?cb=20220924002846&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Lutador Extremis",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/7b/Lutador_Extremis.png/revision/latest?cb=20220709145723&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "M'Baku",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/ea/M%27Baku_Infobox.jpg/revision/latest?cb=20221106234619&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "M.O.D.O.K.",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/c6/MODOK_%28Darren_Cross%29_Infobox.jpg/revision/latest?cb=20230417000333&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Madisynn King",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/ec/Madisynn.jpg/revision/latest?cb=20220911172805&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Magnum",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/9/91/Wonder_Man_Infobox.png/revision/latest?cb=20260123232753&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Makkari",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/78/Makkari_infobox.jpg/revision/latest?cb=20220716185700&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Malekith",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/1/15/Malekith.jpg/revision/latest?cb=20220708224438&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Mallory Book",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/1/1a/Mallory_Book_Infobox.jpg/revision/latest?cb=20220922005434&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Manto",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/9/96/TyroneS2Info.png/revision/latest?cb=20220709185420&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Mar-Vell",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/c7/Mar-Vell-Textless_Poster.jpg/revision/latest?cb=20230629232318&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Maria Hill",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/4/4c/Maria_Hill_Secret_Invasion_promo.jpg/revision/latest?cb=20230623034139&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Maya Hansen",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/b/b4/Maya_Hansen.jpg/revision/latest?cb=20220708233016&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Meredith Quill",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/5/56/Meredith_Quill.png/revision/latest?cb=20220709005341&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Michelle Jones",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/8/8b/Michelle_Jones_Infobox.jpg/revision/latest?cb=20260822151010&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Miek",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/1/1e/Miek.png/revision/latest?cb=20220709181711&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Minn-Erva",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/3/30/Minn-Erva_Textless_Poster.jpg/revision/latest?cb=20190705195405&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Monica Rambeau",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/d/dc/Monica_Rambeau_Profile.png/revision/latest?cb=20231112214945&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Morte",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/07/Death_Infobox.png/revision/latest?cb=20241105000939&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Ms. Marvel",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/5/50/Ms._Marvel_Title_Card.png/revision/latest?cb=20220620035505&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Mulher Invisível",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/6/69/Invisible_Woman_Infobox.png/revision/latest?cb=20250726015429&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Mulher-Hulk",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/5/5a/She-Hulk_-_Infobox.jpg/revision/latest?cb=20220818041416&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Mysterio",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/5/51/Myst%C3%A9rio.jpg/revision/latest?cb=20220105011847&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Máquina de Combate",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/6/64/Rhodes.jpg/revision/latest?cb=20220113231133&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Nakia",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/5/5e/Nakia_BPWF_Promo.png/revision/latest?cb=20221107004802&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Nakia Bahadir",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/2/2a/Nakia_Bahadir_-_Profile.png/revision/latest?cb=20220715192847&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Namor",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/8/89/Namor_Profile.png/revision/latest?cb=20221107003345&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Nebulosa",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/3/37/Nebula_Vol._3.jpg/revision/latest?cb=20230502010734&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Nick Fury",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/e4/Nick_Fury_Profile.png/revision/latest?cb=20231112215347&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Nikki Ramos",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/6/6c/Nikki.png/revision/latest?cb=20220818035532&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Norex",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/7b/Norex.png/revision/latest?cb=20220709012933&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Odin",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/8/85/Odin.jpg/revision/latest?cb=20220708010112&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Odin (Ator Asgardiano)",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/d/df/Odin_%28Ator_Asgardiano%29.png/revision/latest?cb=20220709160900&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Oficial da Fortaleza HIDRA",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/eb/Oficial_da_Fortaleza_HIDRA.png/revision/latest?cb=20220709173410&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Oficial da HIDRA",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/a/af/Oficial_da_HIDRA.png/revision/latest?cb=20220709173416&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Okoye",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/7/79/Okoye-EndgameProfile.jpg/revision/latest?cb=20220708033048&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Pagon",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/4/48/Pagon_Infobox.png/revision/latest?cb=20230621040427&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Paradoxo",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/b/b0/Paradox.png/revision/latest?cb=20240724041049&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Peggy Carter",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/8/88/Peggy_Carter.jpg/revision/latest?cb=20220707231414&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Pepper Potts",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/03/Pepper_Potts_Endgame_Textless.jpg/revision/latest?cb=20190707224812&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Phastos",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/3/39/Phastos_Character_Poster.jpg/revision/latest?cb=20220812044921&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Phil Coulson",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/05/Phil_Coulson.jpg/revision/latest?cb=20220126024131&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Pip, o Troll",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/6/6e/Pip.jpg/revision/latest?cb=20220716181616&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Prisioneiro da HIDRA",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/5/51/Prisioneiro_da_HIDRA.png/revision/latest?cb=20220709173422&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Próxima Meia-Noite",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/2/25/Pr%C3%B3xima_Meia-Noite.jpg/revision/latest?cb=20190119175111&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Punho de Ferro",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/8/80/Iron_Fist_S1_Title_Card.png/revision/latest?cb=20220709175605&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Pyro",
+      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/c8/Pyro.png/revision/latest?cb=20240724212002&path-prefix=pt",
+      "tags": []
+    }
+  ]
+}
