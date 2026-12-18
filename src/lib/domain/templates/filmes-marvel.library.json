@@ -7,7 +7,7 @@
       "name": "Homem de Ferro",
       "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/cb/Stark_Ultimato.jpg/revision/latest?cb=20211230004015&path-prefix=pt",
       "tags": []
-    },
+    },  
     {
       "name": "Homem de Ferro 2",
       "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/c/cb/Iron_Man_2_Official_Poster.jpg/revision/latest?cb=20150617214351&path-prefix=pt",
@@ -25,7 +25,7 @@
     },
     {
       "name": "Thor",
-      "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/0/00/Thor_LT.jpg/revision/latest?cb=20220624122815&path-prefix=pt",
+      "img": "https://thumb.wikimedia.org/wikipedia/pt/thumb/9/9f/Thor_Poster.jpg/250px-Thor_Poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "tags": []
     },
     {
@@ -166,6 +166,16 @@
     {
       "name": "As Marvels",
       "img": "https://static.wikia.nocookie.net/universocinematograficomarvel/images/e/e2/As_Marvels_-_P%C3%B4ster_Nacional.jpg/revision/latest?cb=20230722004441&path-prefix=pt",
+      "tags": []
+    },
+    {
+      "name": "Deadpool",
+      "img": "https://play-lh.googleusercontent.com/vdC-3zQ3K1133Qvcl-71O9ulLeu1IsehUWc_2phxEFfy3lo27R3LOa2rbr3xK5YUMY1s",
+      "tags": []
+    },
+    {
+      "name": "Deadpool 2",
+      "img": "https://m.media-amazon.com/images/S/pv-target-images/8964c1aac1246dc1e90ac66fef424b3b3e0fc6dfb590708651591ede87b64a07.jpg",
       "tags": []
     },
     {
